@@ -35,32 +35,9 @@
 * [Juan González-Gómez](https://github.com/Obijuan)
 
 
-
 # Estudiantes
 
-* [Mónica Gómez Ávila](https://github.com/monicagomezavila)
-* [Nieves Canas Martín](https://github.com/nievescanas)
-* [Álvaro del Hoyo Arias](https://github.com/alvarodh)
-* [Javier Benavente heras](https://github.com/jbenaventeheras)
-* [Isaac Merchan Blanco](https://github.com/im3r20)
-* [Marta Quintana Portales](https://github.com/martaquintana)
-* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)
-* [Álvaro Jiménez Carrillo](https://github.com/acarrill)
-* [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo)
-* [Felicidad Abad Quintanilla](https://github.com/felicidadaqm)
-* [Claudia Álvarez Bravo](https://github.com/claualbra)
-* [María Guadaño Nieto](https://github.com/mariagn95)
-* [Beatriz Vicario Guerrero](https://github.com/beavicario)
-* [Álvaro Martín Menacho](https://github.com/Martinnello)
-* [Ignacio Rueda Rodriguez](https://github.com/iruedar)
-* [Juan Manuel Soriano García](https://github.com/juanmasoriano)
-* [Pablo Arribas García-Maroto](https://github.com/pabloarribasgar)
-* [Pablo Esteban Martín](https://github.com/lanzarrocas)
-* [David Aguado Diánez](https://github.com/daguadod)
-* [Carlos Gaitán Gil](https://github.com/cgaitangil)
-* [Sergio Martín Corchón](https://github.com/sergiomc95)
-* [Julio Taeño Muñoz](https://github.com/jtaeno) 
-* [](https://github.com/)
+* [Nombre](https://github.com/lanzarrocas)
 
 # Cursos anteriores
 

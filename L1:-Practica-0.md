@@ -1,0 +1,91 @@
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L00/Portada/Portada.png)
+
+# Sesión Laboratorio 1: Práctica 0-1
+
+* **Tiempo**: 2h
+* **Fecha**: Martes, 9 de Febrero de 2021
+* **Objetivos de la sesión**: 
+  * Puesta en marcha del repositorio de Github
+  * Instalación de VSCode
+  * Toma de contacto con VSCode
+  * Manejar github desde VSCode
+
+## Contenido 
+
+* [Herramientas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#herramientas)  
+* [Preparando el entorno de Github](#preparando-el-entorno-de-github)  
+  * [Clonando el repositorio](#clonando-el-repositorio)  
+  * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Herramientas
+
+Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), [Github](https://github.com) y [Node.js](https://nodejs.org/es/) (V13.6)
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-01.png)
+
+## Preparando el entorno de Github
+
+* Deberás tener una cuenta en [Github](https://github.com/). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
+
+* **Prepara el respositorio de trabajo**. Este es el repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
+
+Como nombre del repositorio usa el **mismo** de la plantilla: **2019-2020-LTAW-Practicas**. Añade opcionalmente una descripción y pincha en el botón verde: **Create Repository from Template**
+
+En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
+
+* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2019-2020-LTAW-Practicas**
+
+### Clonando el repositorio
+
+Github lo podéis manejar como queráis. En esta **primera sesión** os haré en vivo un **mini-tutorial** de cómo manejar **Github desde el Atom**. Esto ya lo hicimos el año pasado en la asignatura de CSAAI, pero lo recordaremos. Podéis encontrar más información en este enlace: [CSAAI: Atom y Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1#atom-y-github)  
+
+### Haciendo una modificación
+
+Una vez **clonado** nuestro directorio de trabajo, el **Atom** abrirá el proyecto y se nos mostrará su estructura en la izquierda:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-02.png)
+
+Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo. Escribirmos una línea de texto y grabamos el fichero
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-03.png)
+
+En el Atom nos aparecerá en **color Naranja**, indicando que está modificado con respecto al que tenemos en la última versión de nuestro repo
+
+Pinchamos en el **botón** de la esquina inferior derecha, que dice **Git**, para desplegar el panel de acceso a Github
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-04.png)
+
+Hacemos **doble click** en el fichero **README.md** (en el panel de la derecha) para indicar que aceptamos las modificaciones del fichero. Escribimos un comentario en la caja que pone **Commit message**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-05.png)
+
+Pinchamos en **Commit to master** para introducir la modificación en el **respositorio local**. Ahora el fichero README.md dejará de estar en Naranja, porque es la última versión
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-06.png)
+
+Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. Si es la primera vez, nos pedirá el usuario y clave de github. El resto de veces lo recordará. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-07.png)
+
+¡Ya tenemos el entorno listo para empezar! 🙂
+
+# Autores
+
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

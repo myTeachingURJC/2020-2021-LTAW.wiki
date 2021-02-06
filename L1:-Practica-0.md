@@ -22,7 +22,7 @@
 
 ## Herramientas
 
-Las **herramientas** que usaremos serán el [entorno de desarrollo VSCode](https://code.visualstudio.com/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
+Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L00/herramientas-01.png)
 

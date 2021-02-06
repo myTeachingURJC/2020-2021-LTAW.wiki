@@ -34,7 +34,7 @@ Esta es una imagen de mi página de usuario de github:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
 
-* **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+* **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2020-2021-LTAW-Practicas](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
 

@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L00/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Portada/Portada.png)
 
 # Sesión Laboratorio 1: Práctica 0-1
 
@@ -24,11 +24,15 @@
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L00/herramientas-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/herramientas-01.png)
 
 ## Preparando el entorno de Github
 
 * Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi página en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
+
+Esta es una imagen de mi página de usuario de github:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
 
 * **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 

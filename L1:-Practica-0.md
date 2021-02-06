@@ -22,9 +22,9 @@
 
 ## Herramientas
 
-Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), [Github](https://github.com) y [Node.js](https://nodejs.org/es/) (V13.6)
+Las **herramientas** que usaremos serán el [entorno de desarrollo VSCode](https://code.visualstudio.com/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L00/herramientas-01.png)
 
 ## Preparando el entorno de Github
 

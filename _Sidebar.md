@@ -4,5 +4,7 @@
 
 # LABORATORIO
 
+Prácticas y sesiones de laboratorio
+
 ## Práctica 0: Herramientas
 

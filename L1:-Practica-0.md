@@ -28,9 +28,9 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 ## Preparando el entorno de Github
 
-* Deberás tener una cuenta en [Github](https://github.com/). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
+* Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi página en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
 
-* **Prepara el respositorio de trabajo**. Este es el repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+* **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
 

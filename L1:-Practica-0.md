@@ -243,7 +243,18 @@ Podemos trabajar en local todo lo que queramos, añadiendo los commits necesario
 
 ### Historial de aportaciones (commits)
 
-(Historial de commits)
+Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-1.png)
+
+Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-2.png)
+
+Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-3.png)
+
 (Un segundo commit)  
 (Sincronizando los repos la primera vez)  
 (Sincronizando los repos la demás veces)  

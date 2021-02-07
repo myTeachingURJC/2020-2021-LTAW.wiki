@@ -38,11 +38,17 @@ Esta es una imagen de mi página de usuario de github:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-02.png)
 
-Como nombre del repositorio usa el **mismo** de la plantilla: **2019-2020-LTAW-Practicas**. Añade opcionalmente una descripción y pincha en el botón verde: **Create Repository from Template**
+Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-03.png)
 
 En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
-* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2019-2020-LTAW-Practicas**
+* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2020-2021-LTAW-Practicas**
+
+Este es el que se me acaba de crear a mí, como usario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
 
 ### Clonando el repositorio
 

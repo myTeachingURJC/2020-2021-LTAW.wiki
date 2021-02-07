@@ -343,18 +343,14 @@ Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-13.png)
 
+¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
 
-
-TODO
-
-(Sincronizando los repos la demás veces)  
-Hacemos **click** con el ratón para **inciar el proceso**
+### Sincronizando los repositorios
 
 TODO
 
-Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. Si es la primera vez, nos pedirá el usuario y clave de github. El resto de veces lo recordará. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
+TODO
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-07.png)
 
 ¡Ya tenemos el entorno listo para empezar! 🙂
 

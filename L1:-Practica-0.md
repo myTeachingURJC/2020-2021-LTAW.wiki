@@ -36,7 +36,7 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 ## Preparando el entorno de Github
 
-* Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi página en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
+* Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi usuario en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
 
 Esta es una imagen de mi página de usuario de github:
 

@@ -219,7 +219,7 @@ Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-5.png)
 
-Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
+Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros que hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-6.png)
 

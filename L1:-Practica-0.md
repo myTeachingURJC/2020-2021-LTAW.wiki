@@ -195,6 +195,8 @@ Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo qu
 
 Podemos trabajar en local todo lo que queramos, añadiendo los commits necesarios. De vez en cuando, o al final de nuestra jornada de trabajo, será cuando **sincronicemos** y lo **subimos todo al repositorio remoto**. Yo normalmente por cada commit realizado en local lo subo también al directorio en remoto. Me gusta tenerlo en remoto para no perderlo (por si se me pierde el portátil o me falla el disco duro). Pero esto ya es elección de cada uno
 
+### Historial de aportaciones (commits)
+
 (Historial de commits)
 
 TODO

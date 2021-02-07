@@ -319,6 +319,32 @@ Para finalizar la autenticación, desde VSCode nos aparece una nueva ventana. Pi
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-8.png)
 
+¡Y ya está configurado! A partir de ahora ya no nos pedirá que nos autentiquemos. La ventana de VSCode tendrá esta pinta:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-9.png)
+
+En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. Y por tanto nuestros cambios los hemos subido al repositorio
+
+Si pinchamos en el **icono de acceso a la cuenta** vemos que ahora ya sí que aparece que estamos conectados:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-10.png)
+
+Aparecerá tu **nombre de usuario** y la web donde estás conectado (Github)
+
+Para comprobar que efectivamente los cambios se han subido a nuestro repositorio remoto nos vamos al navegador y vemos nuestro repo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-11.png)
+
+Aparece el **comentario** del último commit. En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. Si pinchamos ahí veremos los comentarios de todos ellos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-12.png)
+
+Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-13.png)
+
+
+
 TODO
 
 (Sincronizando los repos la demás veces)  

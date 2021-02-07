@@ -93,7 +93,7 @@ Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde 
 
 El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primer operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
 
-Para cloner el respositorio **necesitamos obtener su URL**. Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
+Para cloner el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
 
@@ -101,7 +101,13 @@ Para cloner el respositorio **necesitamos obtener su URL**. Nos vamos a la **pá
 
 y pinchamos en el botón verde que pone **CODE**:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-06-github-clone-2.png)
 
+La **URL** de nuestro repo se queda **copiada**.
+
+Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
+
+(Imagen)
 
 ### Haciendo una modificación
 

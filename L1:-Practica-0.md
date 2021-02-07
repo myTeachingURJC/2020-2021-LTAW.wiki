@@ -64,6 +64,13 @@ Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto os 
 
 Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcáis y lo sepáis manejar
 
+* Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-01.png)
+
+* Descárgate el Ejecutable para tu plataforma
+* Instala el entorno
+
 
 
 ### Clonando el repositorio

@@ -95,7 +95,9 @@ El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en a
 
 Para cloner el respositorio **necesitamos obtener su URL**. Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
+
+(**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
 
 y pinchamos en el botón verde que pone **CODE**:
 

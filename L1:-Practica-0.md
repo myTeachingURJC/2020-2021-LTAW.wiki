@@ -215,7 +215,7 @@ Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE 
 
 Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en el repositorio local, para que la nueva versión contenga lo que hemos añadido. Esto se hace **en dos fases**:
 
-* En una primera fase seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
+* En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-5.png)
 
@@ -223,7 +223,7 @@ Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde p
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-6.png)
 
-* En la segunda fase lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
+* En la **segunda fase** lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
 Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 

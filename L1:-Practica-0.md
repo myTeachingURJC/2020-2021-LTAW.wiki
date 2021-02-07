@@ -243,7 +243,9 @@ Podemos trabajar en local todo lo que queramos, añadiendo los commits necesario
 ### Historial de aportaciones (commits)
 
 (Historial de commits)
-
+(Un segundo commit)  
+(Sincronizando los repos la primera vez)  
+(Sincronizando los repos la demás veces)  
 TODO
 
 

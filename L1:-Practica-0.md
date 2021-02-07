@@ -60,7 +60,29 @@ Este será vuestro **repositorio OFICIAL donde hacer las prácticas**. En vuestr
 
 ## Instalando Git
 
-(TODO)
+Para manejar los repositorios tenemos que tener instalada la herramientas [Git](https://es.wikipedia.org/wiki/Git). Comprueba primero si ya la tienes instalada (seguramente ya la hayas usado en otras prácticas). Abre un **terminal de comandos** (en Linux, Mac o Windows) y escribe ```git --version```:
+
+```
+$ git --version
+git version 2.25.1
+```
+
+Si ya lo tienes instalado te aparecerá la versión (cualquier versión nos servirá. Esta es la que tengo yo instalada en mi equipo). Si no lo tienes instalado te aparecerá un **mensaje de error** diciendo algo así como que **El comando git es incorrecto o no se ah encontrado** 
+
+Para **instalarlo** descarga el instalador desde este enlace: [Instalación de GIT](https://git-scm.com/download) para tu plataforma (Linux, Mac, Linux)
+
+Si estás usando **Ubuntu** o **Debian**, lo puedes **instalar muy fácilmente** con el siguiente comando:
+
+```
+sudo apt install git
+```
+
+Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
+
+## Configurando git
+
+TODO
+
 
 ## Instalando VSCode
 

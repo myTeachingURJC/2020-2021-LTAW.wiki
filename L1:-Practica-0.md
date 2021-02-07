@@ -283,30 +283,24 @@ Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en 
 
 ### Sincronizando los repositorios la primera vez
 
+En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTOR. Es decir, que ambos repositorios no están sincronizados
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-1.png)
+
+La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
+
+Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
+
+
+
 
 
 TODO
 
-(Sincronizando los repos la primera vez)  
 (Sincronizando los repos la demás veces)  
 
-Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo. Escribirmos una línea de texto y grabamos el fichero
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-03.png)
-
-En el Atom nos aparecerá en **color Naranja**, indicando que está modificado con respecto al que tenemos en la última versión de nuestro repo
-
-Pinchamos en el **botón** de la esquina inferior derecha, que dice **Git**, para desplegar el panel de acceso a Github
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-04.png)
-
-Hacemos **doble click** en el fichero **README.md** (en el panel de la derecha) para indicar que aceptamos las modificaciones del fichero. Escribimos un comentario en la caja que pone **Commit message**
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-05.png)
-
-Pinchamos en **Commit to master** para introducir la modificación en el **respositorio local**. Ahora el fichero README.md dejará de estar en Naranja, porque es la última versión
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-06.png)
+TODO
 
 Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. Si es la primera vez, nos pedirá el usuario y clave de github. El resto de veces lo recordará. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
 

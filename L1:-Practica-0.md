@@ -264,6 +264,25 @@ No había ninguna línea (por eso está en rojo la línea 1: no existía) y se h
 
 ### Un segundo commit
 
+Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: READM.md de la práctica P0. Lo editamos y añadimos otra línea más líneas de texto:
+
+```
+***********************
+**  Mi segundo cambio....
+*************************
+```
+
+Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-1.gif)
+
+Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-2.png)
+
+### Sincronizando los repositorios la primera vez
+
+
 
 TODO
 

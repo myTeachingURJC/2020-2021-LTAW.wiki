@@ -17,6 +17,7 @@
 * [Herramientas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#herramientas)  
 * [Preparando el entorno de Github](#preparando-el-entorno-de-github)  
 * [Instalando Git](#instalando-git)  
+* [Configurando Git](#configurando-git)
 * [Instalando VSCode](#instalando-vscode)
 * [VSCode y Github](#vscode-y-github)  
   * [Clonando el repositorio](#clonando-el-repositorio)  

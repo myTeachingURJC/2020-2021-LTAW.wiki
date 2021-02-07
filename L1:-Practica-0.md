@@ -58,7 +58,13 @@ Este será vuestro **repositorio OFICIAL donde hacer las prácticas**. En vuestr
 
 ## Instalando VSCode
 
-TODO
+El entorno de desarrollo que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno
+
+Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto os permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitaréis ni pedir permiso ni adquirir licencias para usarlo.
+
+Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcáis y lo sepáis manejar
+
+
 
 ### Clonando el repositorio
 

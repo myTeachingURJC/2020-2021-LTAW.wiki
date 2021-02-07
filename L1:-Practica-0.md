@@ -255,11 +255,19 @@ Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-3.png)
 
-(Un segundo commit)  
-(Sincronizando los repos la primera vez)  
-(Sincronizando los repos la demás veces)  
+Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-4.png)
+
+No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
+
+### Un segundo commit
+
+
 TODO
 
+(Sincronizando los repos la primera vez)  
+(Sincronizando los repos la demás veces)  
 
 Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo. Escribirmos una línea de texto y grabamos el fichero
 

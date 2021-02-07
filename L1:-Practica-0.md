@@ -24,6 +24,7 @@
   * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
   * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
   * [Historial de aportaciones](#historial-de-aportaciones-commits)  
+  * [Un segundo commit](#un-segundo-commit)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

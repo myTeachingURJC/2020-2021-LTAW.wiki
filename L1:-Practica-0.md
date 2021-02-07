@@ -291,8 +291,9 @@ La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina 
 
 Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-2.png)
 
-
+Nos indica que hay dos commits pendientes de subir (push). Hacemos **click** con el ratón para **inciar el proceso**
 
 
 TODO

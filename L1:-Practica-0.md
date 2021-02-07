@@ -107,6 +107,32 @@ La **URL** de nuestro repo se queda **copiada**.
 
 Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
+
+Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
+
+Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
+
+La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-10-github-clone-5.png)
+
+Y pulsamos ENTER. Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
+
+Pulsa en la opción que dice "**Select Repository Location**"
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
+
+Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
+
 (Imagen)
 
 ### Haciendo una modificación

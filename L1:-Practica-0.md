@@ -83,11 +83,24 @@ Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el
 
 ## Configurando git
 
-TODO
+Indicaremos a git el nombre de tu usuario en github y la dirección de correo que tienes como principal en github. Puedes comprobar si ya lo tienes configura abierto un terminal y ejecutando el comando: ```git config --global -l```
 
-$ git config --global user.name "John Doe"
-$ git config --global user.email johndoe@example.com
+En mi caso, como ya lo tengo configura, obtengo lo siguiente:
 
+```
+$ git config --global -l
+user.email=obijuan.cube@gmail.com
+user.name=Obijuan
+```
+
+Si NO lo tienes configurado deberás **ejecutar estos comandos**, sustituyendo las cadenas **TU_USER** y **TU_MAIL** por tu usuario y tu correo respectivamente
+
+```
+$ git config --global user.name TU_USER
+$ git config --global user.email TU_MAIL
+```
+
+Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para confirmar que ahora ya sí que está todo OK
 
 ## Instalando VSCode
 

@@ -50,6 +50,8 @@ Este es el que se me acaba de crear a mí, como usario Obijuan, y es el que usar
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
 
+Este será vuestro **repositorio OFICIAL donde hacer las prácticas**. En vuestra cuenta de Github podéis tener los repositorios que queráis y podéis hacer todas las pruebas que queráis, pero es en ESTE REPOSITORIO donde deberéis desarrollar vuestras prácticas. Es el que se usará para **vuestra evaluación**
+
 ### Clonando el repositorio
 
 Github lo podéis manejar como queráis. En esta **primera sesión** os haré en vivo un **mini-tutorial** de cómo manejar **Github desde el Atom**. Esto ya lo hicimos el año pasado en la asignatura de CSAAI, pero lo recordaremos. Podéis encontrar más información en este enlace: [CSAAI: Atom y Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1#atom-y-github)  

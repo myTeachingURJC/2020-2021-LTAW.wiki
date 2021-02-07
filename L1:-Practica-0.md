@@ -223,16 +223,17 @@ Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde p
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-6.png)
 
+* En la segunda fase lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
-Ahora escribimos un mensaje en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada grupo de cambios introducidos (commit). Por ejemplo ponemos: "Mi primera modificación de un fichero"
+Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-7.png)
 
-Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana. Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado
+Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana: 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-8.png)
 
-Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
+Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado. Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-9.png)
 

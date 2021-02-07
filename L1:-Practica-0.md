@@ -9,6 +9,8 @@
   * Instalación de VSCode
   * Toma de contacto con VSCode
   * Manejar github desde VSCode
+  * Introducción a MarkDown
+  * Empezar tu primera wiki con documentación
 
 ## Contenido 
 

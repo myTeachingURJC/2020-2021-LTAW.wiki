@@ -68,16 +68,22 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-01.png)
 
-* Descárgate el Ejecutable para tu plataforma
-* Instala el entorno
+* **Descárgate** el Ejecutable para tu plataforma
+* **Instala** el entorno
 
 Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
 
+* **Arranca VScode**. Te aparecerá una pantalla similar a esta:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
 
+Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
+
+La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
 ### Clonando el repositorio
 

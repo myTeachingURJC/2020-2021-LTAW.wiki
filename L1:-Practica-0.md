@@ -71,6 +71,12 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 * Descárgate el Ejecutable para tu plataforma
 * Instala el entorno
 
+Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+
+
+
 
 
 ### Clonando el repositorio

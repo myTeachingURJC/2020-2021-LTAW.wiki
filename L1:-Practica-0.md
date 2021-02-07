@@ -58,6 +58,10 @@ Este es el que se me acaba de crear a mí, como usario Obijuan, y es el que usar
 
 Este será vuestro **repositorio OFICIAL donde hacer las prácticas**. En vuestra cuenta de Github podéis tener los repositorios que queráis y podéis hacer todas las pruebas que queráis, pero es en ESTE REPOSITORIO donde deberéis desarrollar vuestras prácticas. Es el que se usará para **vuestra evaluación**
 
+## Instalando Git
+
+(TODO)
+
 ## Instalando VSCode
 
 El **entorno de desarrollo** que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno

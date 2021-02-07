@@ -54,7 +54,7 @@ En unos segundos se te creará un repositorio en **tu cuenta de github** con la 
 
 * Entra en **tu página principal de github** y localiza el repositorio recién creado: **2020-2021-LTAW-Practicas**
 
-Este es el que se me acaba de crear a mí, como usario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
+Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
 

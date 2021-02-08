@@ -523,11 +523,16 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 ### Ejercicio 4
 
+* a) Añade en el fichero README.md de la carpeta P0 la siguiente línea al final:
 
+```
+![](Ejercicio2-img1.gif)
+``` 
+(El nombre del fichero debe ser el mismo que el del ejercicio 2)
 
-TODO
+* b) Haz el commit y súbelo al repositorio
 
-¡Ya tenemos el entorno listo para empezar! 🙂
+* c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
 
 ## Conclusiones
 

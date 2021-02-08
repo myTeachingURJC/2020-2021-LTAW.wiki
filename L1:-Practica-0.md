@@ -447,6 +447,8 @@ Desde el navegador vemos que el fichero ya está subido al **repositorio remoto*
 TODO
 (Fichero de texto)  
 
+### Eliminando ficheros del repositorio
+
 TODO
 
 ¡Ya tenemos el entorno listo para empezar! 🙂

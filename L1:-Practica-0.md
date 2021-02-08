@@ -39,6 +39,7 @@
   * [Ejercicio 3](#ejercicio-3)
   * [Ejercicio 4](#ejercicio-4)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

@@ -27,6 +27,7 @@
   * [Un segundo commit](#un-segundo-commit)  
   * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
+  * [Descartando cambios](#descartando-cambios)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

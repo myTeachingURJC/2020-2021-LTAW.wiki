@@ -444,6 +444,23 @@ Desde el navegador vemos que el fichero ya está subido al **repositorio remoto*
 
 #### Añadiendo un fichero de texto desde VSCode
 
+VSCode es un **editor de texto**, por lo que podemos crear ficheros fácilmente. Nos vamos al menú **File/New** y nos aparece una pestaña en la derecha, con el título de **Untitled-1**, donde podemos escribir. Introducimos un **texto** cualquiera
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-12.png)
+
+Lo guardamos en el fichero **prueba.txt**, desde el **menú File/Save** o pulsando el atajo **Ctrl-S**. Nos pedirá que introduzcamos el nombre del fichero: **prueba.txt**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-13.png)
+
+Pinchamos en **Save**. Nos aparece el nuevo fichero **prueba.txt** en verde, dentro de la carpeta P0:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-14.png)
+
+Ahora lo incluimos en el repositorio siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el commit y luego el push (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el repositorio remoto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-15.png)
+
+
 TODO
 (Fichero de texto)  
 

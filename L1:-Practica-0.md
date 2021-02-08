@@ -437,9 +437,14 @@ Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como n
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-10.png)
 
+Desde el navegador vemos que el fichero ya está subido al **repositorio remoto**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-11.png)
+
+#### Añadiendo un fichero de texto desde VSCode
+
 TODO
 (Fichero de texto)  
-(Imagen)  
 
 TODO
 

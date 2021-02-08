@@ -367,8 +367,15 @@ TODO
 
 TODO
 
-
 ¡Ya tenemos el entorno listo para empezar! 🙂
+
+## Actividades NO guiadas
+
+TODO
+
+## Conclusiones
+
+TODO
 
 # Autores
 

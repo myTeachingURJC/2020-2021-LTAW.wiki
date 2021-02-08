@@ -139,7 +139,7 @@ Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde 
 
 ### Clonando el repositorio
 
-El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primer operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
+El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
 
 Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 

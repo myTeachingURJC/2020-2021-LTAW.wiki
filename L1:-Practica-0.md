@@ -463,6 +463,24 @@ Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de
 
 ### Eliminando ficheros del repositorio
 
+La **eliminación** de ficheros del repositorio se trata exactametne igual que cuando se añaden o se modifican. **Una eliminación es un cambio**: un fichero que en la versión anterior estaba y que en la nueva NO. Como cualquier cambio, tendremos que aceptarlo, hacer el **commit** y luego el **push**
+
+Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. Hacemos **commit** y **push**. Partimos de este estado:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-01.png)
+
+El fichero **tmp.txt** lo borramos. Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-02.png)
+
+Si lo hemos hecho desde VSCode nos pide **confirmación** de que queremos **borrar el fichero**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-03.png)
+
+Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-04.png)
+
 TODO
 
 ¡Ya tenemos el entorno listo para empezar! 🙂

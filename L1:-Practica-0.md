@@ -456,13 +456,9 @@ Pinchamos en **Save**. Nos aparece el nuevo fichero **prueba.txt** en verde, den
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-14.png)
 
-Ahora lo incluimos en el repositorio siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el commit y luego el push (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el repositorio remoto:
+Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el **commit** y luego el **push** (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el **repositorio remoto**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-15.png)
-
-
-TODO
-(Fichero de texto)  
 
 ### Eliminando ficheros del repositorio
 

@@ -347,7 +347,23 @@ Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
 ### Sincronizando los repositorios
 
+Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
+
+ ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-01.gif)
+
+El proceso es muy rápido. Así es como ha quedado nuestro proyecto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-02.png)
+
+### Descartando cambios
+
 TODO
+
+### Añadiendo ficheros al proyecto
+
+TODO
+(Fichero de texto)  
+(Imagen)  
 
 TODO
 

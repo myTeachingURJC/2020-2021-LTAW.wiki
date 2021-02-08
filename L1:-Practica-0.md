@@ -28,6 +28,7 @@
   * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
   * [Descartando cambios](#descartando-cambios)  
+  * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

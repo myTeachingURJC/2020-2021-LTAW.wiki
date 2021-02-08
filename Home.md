@@ -24,6 +24,7 @@
 * **Tema 9**: [Interacción: Websockets](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/websockets-kaazing.pdf)
 
 ## Laboratorio
+* **Práctica 0**: Herramientas: Github, VSCode, wiki y Markdown
 * **Práctica 1**: Node.js
 * **Práctica 2**: Django
 * **Práctica 3**: Interacción Cliente-Servidor

@@ -33,6 +33,7 @@
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
   * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
+* [Actividades NO guiadas](#actividades-no-guiadas)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

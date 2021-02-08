@@ -481,13 +481,23 @@ Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos apa
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-04.png)
 
-TODO
+Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparede una **D roja** a su derecha. Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
 
-¡Ya tenemos el entorno listo para empezar! 🙂
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-05.png)
+
+Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-06.png)
+
+Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-07.png)
 
 ## Actividades NO guiadas
 
 TODO
+
+¡Ya tenemos el entorno listo para empezar! 🙂
 
 ## Conclusiones
 

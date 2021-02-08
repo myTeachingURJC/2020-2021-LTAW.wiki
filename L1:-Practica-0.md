@@ -373,9 +373,14 @@ Entramos en el **Source Control** y localizamos la opción de **rechazar** el ca
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-06.png)
 
-Si 
+Hacemos click. Nos aparece un mensaje de confirmación
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-07.png)
+
+Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-08.png)
+
 
 ### Añadiendo ficheros al proyecto
 

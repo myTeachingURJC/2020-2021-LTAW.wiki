@@ -538,14 +538,29 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 * c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
 
+## Resumen de tareas a realizar
+
+- [ ] Instalar **Git**
+- [ ] Instalar **VSCode**
+- [ ] Crearte **cuenta** en Github
+- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
+- [ ] Crearte el repositorio **2020-2021-LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas) )
+- [ ] Hacer las actividades guiadas de la sesión, para aprender
+- [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
+
 ## Conclusiones
 
-TODO
+Tras esta sesión deberías **saber hacer** lo siguiente desde **VSCode** en tu ordenador:
+
+* Añadir ficheros a tu repositorio de prácticas
+* Eliminar ficheros del repo
+* Mover ficheros entre carpetas del repo
+* Modificar ficheros y subir las modificacionese al repo
 
 # Autores
 
-* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
 

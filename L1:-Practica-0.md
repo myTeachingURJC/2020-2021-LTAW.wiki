@@ -74,7 +74,7 @@ Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usa
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
 
-Este será vuestro **repositorio OFICIAL donde hacer las prácticas**. En vuestra cuenta de Github podéis tener los repositorios que queráis y podéis hacer todas las pruebas que queráis, pero es en ESTE REPOSITORIO donde deberéis desarrollar vuestras prácticas. Es el que se usará para **vuestra evaluación**
+Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
 ## Instalando Git
 

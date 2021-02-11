@@ -14,6 +14,7 @@
 
 * [Introducción](#introducci%C3%B3n)
   * [Documentación de las prácticas de LTAW](#documentaci%C3%B3n-de-las-pr%C3%A1cticas-de-ltaw)  
+* TODO
 * [Creando la wiki](#creando-la-wiki)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
@@ -68,6 +69,12 @@ La wiki se hará usando **Markdown**. La página principal deberá incluir los s
 * Enlaces
 * Texto en negrita y en cursiva
 * Al menos una tabla
+
+## Elementos de un repositorio
+
+Si nos vamos a nuestro repositorio **2020-2021-LWAT-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros
+
+(Imagen)
 
 ## Creando la wiki
 

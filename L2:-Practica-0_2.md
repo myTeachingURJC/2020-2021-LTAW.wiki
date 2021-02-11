@@ -6,7 +6,7 @@
 * **Fecha**: Martes, 16 de Febrero de 2021
 * **Objetivos de la sesión**: 
   * Puesta en marcha de la wiki del repo de prácticas
-  * Practicar con Markdone
+  * Practicar con Markdown
   * Hacer la página de la wiki de la práctica 0
   * Seguir practicando con VSCody y Github
 

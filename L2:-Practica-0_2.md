@@ -168,9 +168,30 @@ Mientras que la **última versión** de la **página principal** estará siempre
  
 ## Colocando una imagen de prueba
 
-## Creando la plantilla para la práctica P0
+Las imágenes en la wiki se añaden en **dos pasos**:
+
+* **Paso 1**: Subir la imagen a tu repositorio
+* **Paso 2**: Enlazar la imagen usando markdown desde la wiki
+
+Como ejemplo de colocar una imagen en la wiki utilizaremos la que ya hemos previamente subido en el [Ejercicio 2 de la Sesión L1](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L1:-Practica-0#ejercicio-2) de laboratorio: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+
+El **paso 1** ya está, por tanto, completado: la imagen se encuentra ya en nuestro repositorio. Nos vamos al repositorio en la web y localizamos el fichero: copiamos su URL
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-01.gif)
+
+Ahora **editamos la wiki** y ponemos el enlace a la imagen utilizando la notación markdown (también podemos usar la barra de formato)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-02.gif)
+
+Y así es como queda la wiki de momento
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-03.png)
 
 ## Creando la plantilla de la barra lateral
+
+## Creando la plantilla para la práctica P0
+
+
 
 ## Actividades NO guiadas
 

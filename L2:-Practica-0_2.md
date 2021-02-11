@@ -29,6 +29,15 @@
 
 ## Enunciado Práctica 0
 
+TODO
+
+* Breve CV
+* Descripción técnica del equipo
+* Software
+* Enlaces
+* Bitácora
+* Panel lateral
+
 
 
 ## Actividades NO guiadas

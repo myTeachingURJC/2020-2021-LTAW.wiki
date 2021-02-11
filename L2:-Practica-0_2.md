@@ -138,9 +138,15 @@ En la **barra de formato** tenemos más opciones: encabezados (h1, h2, h3), itá
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-08.png)
 
-Una vez terminada la edición, pinchamos en el botón de **Save Page**
+Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es el aspecto actual de nuestra wiki:
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-09.png)
+
+## Historial de la wiki
+
+Debajo del título (*Home* en mi caso) nos aparece el **número de ediciones** que hemos realizado hasta el momento: 2. Si pinchamos en ese enlace vemos el **historial de la wiki**: todos los cambios que se han realizado hasta llegar a la versión actual
+
+(Dibujo)
 
 ## Actividades NO guiadas
 

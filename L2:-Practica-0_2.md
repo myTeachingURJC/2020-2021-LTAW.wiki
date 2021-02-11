@@ -74,7 +74,7 @@ La wiki se hará usando **Markdown**. La página principal deberá incluir los s
 
 Si nos vamos a nuestro repositorio **2020-2021-LWAT-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/github-01.png)
 
 ## Creando la wiki
 

@@ -212,7 +212,11 @@ Vamos a dejar indicado en el **borrador** de la página principal TODO lo que no
 
 **Editamos** la página principal y hacemos **copy&paste** de las especificaciones, y las ponemos como una lista de items. La barra lateral ya está hecha (a falta de los enlaces) por lo que no la ponemos
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-13-plantilla-01.png)
 
+**Guardamos** la página. Así es como nos ha quedado el **borrador**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-13-plantilla-02.png)
 
 
 ## Actividades NO guiadas

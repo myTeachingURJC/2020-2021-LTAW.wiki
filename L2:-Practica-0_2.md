@@ -147,7 +147,20 @@ Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es 
 
 Debajo del título (*Home* en mi caso) nos aparece el **número de ediciones** que hemos realizado hasta el momento: 2. Si pinchamos en ese enlace vemos el **historial de la wiki**: todos los cambios que se han realizado hasta llegar a la versión actual
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-10-rev-01.png)
+
+En la **izquierda** están los comentarios de los cambios (por defecto, nos añade un nombre si nosotros no hemos escrito ningún comentario). En la derecha aparece un **código** que enlaza a la wiki que había en esa versión. Vamos a pinchar para ver **cómo estaba**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-10-rev-02.png)
+
+En la **URL** que aparece en el navegador podemos ver si estamos accediendo a la última versión o bien a alguna anterior. Por ejemplo, la URL de la primera versión es:
+
+[https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633)
+
+Mientras que la **última versión** de la **página principal** estará siempre en esta URL:
+
+[https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
+ 
 
 ## Actividades NO guiadas
 

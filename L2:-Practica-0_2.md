@@ -134,6 +134,12 @@ Github nos ofrece la posiblidad de hacerlo a través de la **interfaz web**, sel
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-07.gif)
 
+En la **barra de formato** tenemos más opciones: encabezados (h1, h2, h3), itálica, enlace, imágenes...
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-08.png)
+
+Una vez terminada la edición, pinchamos en el botón de **Save Page**
+
 TODO
 
 ## Actividades NO guiadas

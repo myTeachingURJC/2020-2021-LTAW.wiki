@@ -28,7 +28,7 @@
 
 Cualquier proyecto realizado en ingeniería tiene una parte muy importante: la **documentación**. La mayoría de las veces, la realizacion de una **buena documentación** requiere más tiempo que el propio proyecto
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/doc-01.jpg)
 
 En un **primer nivel** diferenciamos **dos tipos** de documentación:
 

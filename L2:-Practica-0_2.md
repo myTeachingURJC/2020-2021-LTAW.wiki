@@ -107,6 +107,8 @@ Por defecto la página está configurada para admitir **markdown**, que es el qu
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-03.png)
+
 TODO
 
 ## Actividades NO guiadas

@@ -18,6 +18,7 @@
 * [Elementos de un repositorio](#elementos-de-un-repositorio)  
 * [Creando la wiki](#creando-la-wiki)  
 * [Editando una página de la wiki](#editando-una-p%C3%A1gina-de-la-wiki)  
+* [Historial de la wiki](#historial-de-la-wiki)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)

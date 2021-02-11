@@ -128,6 +128,12 @@ En cualquier momento podemos pinchar en la **pestaña Preview** para ver una **p
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-06.png)
 
+Volvemos a la pestaña **Write** para continuar escribiendo. Vamos a escribir un texto en **Negrita**. Ya hemos visto en la clase de teoría que para resaltar un texto en negrita utilizamos los **dos asterioscos** colocados delante y detrás de la frase a convertir en negrita: `**Texto en negrita**`
+
+Github nos ofrece la posiblidad de hacerlo a través de la **interfaz web**, seleccionando el texto y pinchando en el botón **B**. Nos añade automáticamente los dos asteriscos. En esta **animación** se muestra el proceso: Se añade el texto en negrita, se previualiza y se vuelve al **modo write**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-07.gif)
+
 TODO
 
 ## Actividades NO guiadas

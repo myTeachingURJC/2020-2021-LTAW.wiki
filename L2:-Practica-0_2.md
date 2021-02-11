@@ -222,16 +222,22 @@ Vamos a dejar indicado en el **borrador** de la página principal TODO lo que no
 
 ## Actividades NO guiadas
 
-
-
+Ya tienes todo lo necesario para **completar la página principal** de tu wiki. Lee las especificaciones. Entiéndelas y ponte a trabajar
 
 ## Resumen de tareas a realizar
 
-- [ ] xxx
+- [ ] Crear una wiki en tu repositorio **2020-2021-LTAW-Practias**
+- [ ] Haz un borrador de la página principal con todo lo que debe tener (según las especificaciones)
+- [ ] Haz los ejemplos de esta sesión para aprender a manejar la wiki
+- [ ] ¡Haz la wiki!
 
 ## Conclusiones
 
-TODO
+Tras finalizar la práctica P0, deberías saber lo siguiente:
+
+* Crear una wiki desde cero, asociada a tu repositorio
+* Saber hacer documentos con markdown
+* Manejo más fluido de VSCode para subir ficheros a tu repositorio
 
 # Autores
 

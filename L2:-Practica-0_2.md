@@ -73,6 +73,8 @@ La wiki se hará usando **Markdown**. La página principal deberá incluir los s
 * Texto en negrita y en cursiva
 * Al menos una tabla
 
+Las **imágenes** usadas en la documentación de cada prácticas se situarán en la **carpeta wiki** que se creará dentro de cada práctica. Así, las imágenes a utilizar en la página principal de la wiki (que estamos creando en la práctica 0), estarán alojadas en la **carpeta P0/wiki**. Las de la práctica 1 estarán en **P1/wiki**, las de la 2 en **P2/wiki**, etc...
+
 ## Elementos de un repositorio
 
 Si nos vamos a nuestro repositorio **2020-2021-LWAT-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros

@@ -78,6 +78,18 @@ Si nos vamos a nuestro repositorio **2020-2021-LWAT-Practicas**, vemos las **car
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/github-01.png)
 
+Pero existen más elementos:
+
+* **Issues**: Comentarios o problemas detectados por otras personas que usado mi proyecto. Se utilizan para dejar constancia de errores (bug), nuevas características a implementar, etc.
+* **Pull request**: Contribuciones a tu proyecto. El propieratorio del repositorio evalúa estas aportaciones, y decide si integrarlas (Merge) o no en el proyecto principal 
+* **Actions**: Automatización de tareas en el repo. Por ejemplo, cada vez que se hace un commit se puede configurar para que se analicen los ficheros aportados y comprobar si son correctos o tienen errores
+* **Project**: Herramientas para planificar y organizar mejor tu proyecto
+* **Wiki**: Documentación de tu proyecto
+* **Security**: Políticas de seguridad
+* **nsights**: Estadísticas de tu proyectos
+
+En las prácticas de LTAW sólo utilizaremos la pestaña de **Código** (Code) y la de **documentación** (Wiki)
+
 ## Creando la wiki
 
 

@@ -44,6 +44,8 @@ Cada **práctica de LTAW** es un **mini-proyecto**. Para poder realizarlo primer
 
 La **documentación** la realizaremos en la **wiki de github** asociada a nuestro repositorio de prácticas (2020-2021-LTAW-Practicas), y la escribiremos usando **Markdown**
 
+En esta práctica 0 crearemos el **esqueleto de nuestra wiki** donde documentaremos cada una de las prácticas del curso. Sólo mirando esta wiki, cualquier ingeniero deberá entender vuestras prácticas, y ponerlas en marcha
+
 ## Enunciado Práctica 0
 
 TODO

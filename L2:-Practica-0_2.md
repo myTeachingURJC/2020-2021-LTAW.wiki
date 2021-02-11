@@ -20,6 +20,7 @@
 * [Editando una página de la wiki](#editando-una-p%C3%A1gina-de-la-wiki)  
 * [Historial de la wiki](#historial-de-la-wiki)  
 * [Colocando una imagen de prueba](#colocando-una-imagen-de-prueba)  
+* [Creando la plantilla de la barra lateral](#creando-la-plantilla-de-la-barra-lateral)
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)

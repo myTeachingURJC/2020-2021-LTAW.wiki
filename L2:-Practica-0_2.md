@@ -28,12 +28,21 @@
 
 Cualquier proyecto realizado en ingeniería tiene una parte muy importante: la **documentación**. La mayoría de las veces, la realizacion de una **buena documentación** requiere más tiempo que el propio proyecto
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/Portada/Portada.png)
+
 En un **primer nivel** diferenciamos **dos tipos** de documentación:
 
 * **Documentación técnica** (Memoria del proyecto). Es información técnica, escrita por Ingenieros para Ingenieros. Se deben incluir todos los detalles técnicos necesarios para que otro ingeniero pueda entender nuestro trabajo y continuarlo
 
 * **Manual de usuario**. Cómo se usa lo que hemos generado en el proyecto. Aquí por usuario nos referimos a la que **persona** que va a **usar nuestro diseño**. No para modificarlo, entenderlo o ampliarlo, sino sólo para usarlo. Este usuario puede a su ver ser otro ingeniero o persona que requiera de conocimientos técnicos. Por ejemplo, en el manual de usuario de un servidor web indicaremos cómo se hace para arrancarlo, paralo, configurarlo, etc.
- 
+
+En un **segundo nivel** está la documentación que amplía lo anterior con la idea de **formación**. Esta es una documentación más extensa y más elaborada para que otros aprendan: Tutoriales, vídeos, demostraciones, ejemplos de uso... ¡La documentación es infinita! 
+
+### Documentación de las prácticas de LTAW
+
+Cada **práctica de LTAW** es un **mini-proyecto**. Para poder realizarlo primero tendremos que aprender cosas, practicarlas, asimilarlas y después implementar el proyecto pedido. Y por supuesto, como todo proyecto, tendremos que **documentarlo**
+
+La **documentación** la realizaremos en la **wiki de github** asociada a nuestro repositorio de prácticas (2020-2021-LTAW-Practicas), y la escribiremos usando **Markdown**
 
 ## Enunciado Práctica 0
 

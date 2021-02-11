@@ -26,6 +26,14 @@
 
 ## Introducción
 
+Cualquier proyecto realizado en ingeniería tiene una parte muy importante: la **documentación**. La mayoría de las veces, la realizacion de una **buena documentación** requiere más tiempo que el propio proyecto
+
+En un primer nivel diferenciamos todos tipos de documentación:
+
+* **Documentación técnica** (Memoria del proyecto). Es información técnica, escrita por Ingenieros para Ingenieros. Se deben incluir todos los detalles técnicos necesarios para que otro ingeniero pueda entender nuestro trabajo y continuarlo
+
+* **Manual de usuario**. Cómo se usa lo que hemos generado en el proyecto. Aquí por usuario nos referimos a la que **persona** que va a **usar nuestro diseño**. No para modificarlo, entenderlo o ampliarlo, sino sólo para usarlo. Este usuario puede a su ver ser otro ingeniero o persona que requiera de conocimientos técnicos. Por ejemplo, en el manual de usuario de un servidor web indicaremos cómo se hace para arrancarlo, paralo, configurarlo, etc.
+ 
 
 ## Enunciado Práctica 0
 

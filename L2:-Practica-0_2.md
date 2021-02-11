@@ -95,10 +95,19 @@ Pinchamos en la pestaña **Wiki** del repositorio de prácticas. Nos aparecerá 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-01.png)
 
-Por defecto la wiki está desactivada, y sin ninguna página. Para activarla pinchamos el botón verde **Create the First page**:
+Por defecto la wiki está desactivada, y sin ninguna página. Para **activarla** pinchamos el botón verde **Create the First page**:
 
-(Image)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-02.png)
 
+Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
+
+![aa](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-02.png)
+
+Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the 2020-2021-LTAW-Practicas wiki!**
+
+En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
+
+TODO
 
 ## Actividades NO guiadas
 

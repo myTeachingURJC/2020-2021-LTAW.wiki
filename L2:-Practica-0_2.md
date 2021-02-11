@@ -14,6 +14,7 @@
 
 * [Introducción](#introducci%C3%B3n)
   * [Documentación de las prácticas de LTAW](#documentaci%C3%B3n-de-las-pr%C3%A1cticas-de-ltaw)  
+* [Enunciado práctica 0 (ESPECIFICACIONES)](#enunciado-pr%C3%A1ctica-0-especificaciones)
 * TODO
 * [Creando la wiki](#creando-la-wiki)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  

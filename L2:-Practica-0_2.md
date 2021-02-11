@@ -111,6 +111,8 @@ Nos aparece el aspecto actual de la página. En la parte superior del navegador 
 
 La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
 
+En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto nos indica que actualmente la wiki contiene sólo 1 página. Es la que acabamos de crear
+
 TODO
 
 ## Actividades NO guiadas

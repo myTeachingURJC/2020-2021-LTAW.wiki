@@ -27,6 +27,8 @@
 ## Introducción
 
 
+## Enunciado Práctica 0
+
 
 
 ## Actividades NO guiadas

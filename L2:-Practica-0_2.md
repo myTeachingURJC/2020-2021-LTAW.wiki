@@ -113,6 +113,20 @@ La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Ob
 
 En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto nos indica que actualmente la wiki contiene sólo 1 página. Es la que acabamos de crear
 
+## Editando una página de la wiki
+
+Para **modificar** una página de la wiki pinchamos en el botón superior derecho que pone **Edit**. Vamos a editar nuestra página principal:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-04.png)
+
+Al apretar el botón de **EDIT** entramos en el **modo edición** y podemos añadir más textos. Por defecto estamos en la pestaña que pone **Write**: modo de escritura
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-05.png)
+
+En cualquier momento podemos pinchar en la **pestaña Preview** para ver una **previsualización** del texto markdown actual. Como de momento sólo hemos introducido texto normal, no notaremos mucha diferencia (salvo que en el modo de previsualización NO nos permite escribir)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-06.png)
+
 TODO
 
 ## Actividades NO guiadas

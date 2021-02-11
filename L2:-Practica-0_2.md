@@ -91,6 +91,13 @@ En las prácticas de LTAW sólo utilizaremos la pestaña de **Código** (Code) y
 
 ## Creando la wiki
 
+Pinchamos en la pestaña **Wiki** del repositorio de prácticas. Nos aparecerá una pantalla como la siguiente:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-01.png)
+
+Por defecto la wiki está desactivada, y sin ninguna página. Para activarla pinchamos el botón verde **Create the First page**:
+
+(Image)
 
 
 ## Actividades NO guiadas

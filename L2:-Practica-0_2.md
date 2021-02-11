@@ -28,7 +28,7 @@
 
 Cualquier proyecto realizado en ingeniería tiene una parte muy importante: la **documentación**. La mayoría de las veces, la realizacion de una **buena documentación** requiere más tiempo que el propio proyecto
 
-En un primer nivel diferenciamos todos tipos de documentación:
+En un **primer nivel** diferenciamos **dos tipos** de documentación:
 
 * **Documentación técnica** (Memoria del proyecto). Es información técnica, escrita por Ingenieros para Ingenieros. Se deben incluir todos los detalles técnicos necesarios para que otro ingeniero pueda entender nuestro trabajo y continuarlo
 

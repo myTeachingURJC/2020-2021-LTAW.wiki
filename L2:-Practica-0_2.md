@@ -8,7 +8,7 @@
   * Puesta en marcha de la wiki del repo de prácticas
   * Practicar con Markdown
   * Hacer la página de la wiki de la práctica 0
-  * Seguir practicando con VSCody y Github
+  * Seguir practicando con VSCode y Github
 
 ## Contenido 
 

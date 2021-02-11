@@ -163,21 +163,15 @@ Mientras que la **última versión** de la **página principal** estará siempre
 
 [https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
  
+## Colocando una imagen de prueba
+
+## Creando la plantilla para la práctica P0
+
+## Creando la plantilla de la barra lateral
 
 ## Actividades NO guiadas
 
 
-
-### Ejercicio 1
-
-
-### Ejercicio 2
-
-
-### Ejercicio 3
-
-
-### Ejercicio 4
 
 
 ## Resumen de tareas a realizar

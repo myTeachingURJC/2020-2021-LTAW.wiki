@@ -68,7 +68,7 @@ La wiki se hará usando **Markdown**. La página principal deberá incluir los s
 * Texto en negrita y en cursiva
 * Al menos una tabla
 
-
+## Creando la wiki
 
 
 

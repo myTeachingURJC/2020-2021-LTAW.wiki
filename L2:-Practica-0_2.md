@@ -107,7 +107,7 @@ En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambi
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-03.png)
 
-Nos aparece el aspecto actual de la página. En la parte superior del navegador tenemos la **URL completa** de nuestra página principal de la wiki. Esta es la dirección que utilizaremos para dar acceso directo a otras personas a nuestra documentación
+Nos aparece el aspecto actual de la página. En la parte superior del navegador tenemos la **URL completa** de nuestra **página principal de la wiki**. Esta es la dirección que utilizaremos para dar **acceso directo** a otras personas a nuestra **documentación**
 
 La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
 

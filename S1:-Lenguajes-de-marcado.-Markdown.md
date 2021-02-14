@@ -414,12 +414,31 @@ Abrimos la **previsualización** y **ocultamos** la parte izquierda donde está 
 
 El previsualizador se **actualiza** según añadimos el código markdown, lo que resulta muy útil. Empezamos definiendo un **encabezado** y **escribiendo** un texto
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-05.gif)
 
+y ahora vamos **añadiendo** todos los elementos descritos en la sección anterior, para **aprender** y **practicar** (Se deja como ejercicio). El documento final será parecido a este:
 
-(extensión mark-down to PDF)  
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-06.gif)
+
+## Generar un fichero PDF a partir de Markdown
+
+A partir de un documento en **markdown** se pueden generar documentos en **PDF** y **html**. Desde VSCode hay muchas extensiones que nos permiten trabajar con markdown. Para realizar conversiones podemos usar por ejemplo la extensión [Markdown PDF](https://github.com/yzane/vscode-markdown-pdf)
+
+Para instalarla nos vamos a parte de las **extensiones** en VSCode y escribirmos **Markdown** en el buscador. Seleccionamos **Markdown PDF** y le damos a **install**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-07.gif)
+
+Abrimos el documento S1.md y pulsamos con el botón derecho del ratón. Se nos desplegará un menú que tiene las opciones para exportar a los diferentes formatos. Pinchamos en **Export (PDF)**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-08.gif)
+
+Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-09.gif)
 
 ## Actividades no guiadas
 
+TODO
 
 
 # Autor

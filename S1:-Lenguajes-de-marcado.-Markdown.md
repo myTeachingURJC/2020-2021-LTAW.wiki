@@ -24,6 +24,7 @@
   * [Enlaces internos y externos](#enlaces-internos-y-externos)  
   * [Imágenes](#im%C3%A1genes)  
   * [Citas](#citas)  
+* [Practicando markdown con VSCode](#practicando-markdown-con-vscode)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

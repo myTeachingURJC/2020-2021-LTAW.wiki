@@ -412,6 +412,10 @@ Abrimos la **previsualización** y **ocultamos** la parte izquierda donde está 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-04.gif)
 
+El previsualizador se **actualiza** según añadimos el código markdown, lo que resulta muy útil. Empezamos definiendo un **encabezado** y **escribiendo** un texto
+
+
+
 (extensión mark-down to PDF)  
 
 ## Actividades no guiadas

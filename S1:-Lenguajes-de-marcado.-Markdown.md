@@ -23,6 +23,7 @@
   * [Código](#c%C3%B3digo)  
   * [Enlaces internos y externos](#enlaces-internos-y-externos)  
   * [Imágenes](#im%C3%A1genes)  
+  * [Citas](#citas)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

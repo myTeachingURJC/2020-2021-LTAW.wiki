@@ -437,7 +437,7 @@ Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-09.gif)
 
-## Actividades no guiadas
+## Ejercicios
 
 TODO
 

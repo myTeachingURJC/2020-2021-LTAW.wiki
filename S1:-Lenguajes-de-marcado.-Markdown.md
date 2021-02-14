@@ -5,7 +5,10 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 15-Febrero-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender porqué hay lenguajes de marcado
+  * SGML y definición de lenguajes de marcado
+  * Lenguaje simplificado: markdown
+  * Aprender markdown y practicarlo con VSCode
 
 ## Contenido
 

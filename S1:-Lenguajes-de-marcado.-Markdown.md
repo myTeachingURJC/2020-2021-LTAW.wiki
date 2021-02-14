@@ -391,10 +391,17 @@ Este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-11.png)
 
-
 ## Practicando Markdown con VSCode
 
-(Renderizando markdown con VSCode)  
+En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **2020-2021-LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-01.png)
+
+En la superior derecha vemos un icono (Open preview to the side) para abrir una **previsualización** del fichero markdown que está abierto. Lo pulsamos y vemos el **renderizado del REAME.md**. Si hemos hemos los ejercicios de la **práctica 0-1**, saldrá algo parecido a esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-02.png)
+
+
 (extensión mark-down to PDF)  
 
 ## Actividades no guiadas

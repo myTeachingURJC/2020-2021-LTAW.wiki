@@ -374,6 +374,23 @@ Si tenemos el fichero **Logo-urjc.png** en la misma carpeta donde está guardado
 
 ### Citas
 
+Las citas se pone con el carácter `>` al comienzo:
+
+```markdown
+# Citas
+
+Un par de citas de Isaac Asimov:
+
+> Escribo por la misma razón por la que respiro, porque si no lo hiciera, moriría
+
+> Estoy convencido de que la autoeducación es el único tipo de educación que existe
+```
+
+Este es el **renderizado**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-11.png)
+
+
 ## Practicando Markdown con VSCode
 
 (Renderizando markdown con VSCode)  

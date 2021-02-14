@@ -401,13 +401,13 @@ En la superior derecha vemos un icono (Open preview to the side) para abrir una 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-02.png)
 
-Creamos un archivo nuevo: **S1.md**, dentro de la **carpeta P0**, donde practicaremos con el markdown. En él vamos a escribir los ejemplos que se han visto en el apartado anterior
+Creamos un archivo nuevo: **S1.md**, dentro de la **carpeta P0**, donde practicaremos con el markdown. En él vamos a escribir los ejemplos que se han visto en el apartado anterior. En la parte inferior derecha vemos que pone: **Markdown**. Como hemos guardado el fichero con la extensión **.md**, VSCode sabe que es markdwon, y por tanto se activa el resaltado de sintaxis y todas las opciones disponibles para trabajar con markdown
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-03.png)
 
 Abrimos la **previsualización** y **ocultamos** la parte izquierda donde está el explorador:
 
-
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/vscode-04.gif)
 
 (extensión mark-down to PDF)  
 

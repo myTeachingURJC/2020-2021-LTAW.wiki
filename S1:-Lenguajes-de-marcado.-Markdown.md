@@ -529,8 +529,28 @@ Dado este documento descrito en **SGML**, usando el tipo de documento **urjc_ml*
 * **f)** Dibuja el diagrama de contenedores de este documento  
 * **g)** Dibuja la estructura en árbol que define este documento  
 
-TODO
+### Ejercicio 2
 
+TODO: Dado un arbol, escribir el documento en SGML
+
+### Ejercicio 3
+
+TODO: Idem. Pero con solo dos elementos: Contenedor (intermedio) y terminal (final)
+
+### Ejercicio 4
+
+TODO: Dado el siguiente documento escrito en markdown... Dibuja su diagrama de contenedores y su estructura en árbol
+
+### Ejercicio 5
+
+TODO: Conversión markdow--> Arbol --> arbol html --> html
+
+### Ejercicio 6
+
+Realizar la actividad pedida en el apartado [Practicando markdown con VSCode](#practicando-markdown-con-vscode) (Si es que no se ha realizado ya):
+
+* **a)** Crea el fichero **S1.md** dentro de la carpeta **P0** de tu repositorio de prácticas (2020-2021-LTAW-PRACTICAS). Mete todos los ejemplos descritos en la sección: [Markdown](#markdown). Personaliza los textos, para que sean diferentes (Cada estudiante debe terer textos distintos). Súbelo al repositorio. Deberás realizar **un commit por cada subapartdo** probado del markdown (uno para encabezados, otro para texto y salto de línea, otro para Listas...)  
+* **b)** Genera el fichero S1.pdf. Súbelo al repositorio
 
 # Autor
 

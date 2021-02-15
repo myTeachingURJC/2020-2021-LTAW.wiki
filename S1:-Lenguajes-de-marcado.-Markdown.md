@@ -438,7 +438,7 @@ El renderizado queda así:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-12.png)
 
-Esta es otra tabla que incluye texto y enlaces. Fijate que la cantidad de espacios usados no influye. Las celdas pueden estar descuadradas. Es el renderizador el que dibuja la tabla con el tamaño exacto:
+Esta es otra tabla que incluye **texto** y **enlaces**. Fijate que la cantidad de espacios usados no influye. Las celdas pueden estar descuadradas. Es el renderizador el que dibuja la tabla con el tamaño exacto:
 
 ```markdown
 |          |  node.js  | Django | Flask | Electron |

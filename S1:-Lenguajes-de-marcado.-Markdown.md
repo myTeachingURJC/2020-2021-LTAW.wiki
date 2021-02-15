@@ -99,7 +99,21 @@ Esta representación de la estructura la denominaremos **diagrama de contenedore
 
 Esta es una **representación en árbol**. Las estrucutras en árbol nos permite ver fácilmente **cómo navegar** por la estructura para alcanzar las diferentes partes. Estos árboles se **implementan** como **estructuras de datos** en la memoria para escribir programas que realicen  un **procesamiento automático** de la información
 
-(Dibujo arbol)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-06.png)
+
+### Procesamiento automático
+
+Disponer de un documento descrito con un **lenguaje de marcado** nos permite **crear** una **estructura de datos** en **árbol** para representarlo. Esto permite que **otros programas** puedan **recorrer** este árbol para **analizar** todas sus partes y procesarlas
+
+En una **primera fase**, un **analizador síntáctico** lee el documento y crea la **estructura de árbol**, siempre y cuando la sintáxis del documento sea **correcta**. En caso de no serlo el analizador reporta un error
+
+(Dibujo)
+
+En una **segunda fase**, este árbol se le pasa a otro programa para que lo recorra y procese la información. Ejemplos de procesado automático sería la generación de una tabla de contenidos, la traducción a otro lenguaje (como HTML, PDF...), su representación en un dispositivo, etc.
+
+### Presentación
+
+(Dibujo)
 
 ## Sintaxis del marcado: Etiquetas
 

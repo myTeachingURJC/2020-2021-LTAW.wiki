@@ -540,7 +540,11 @@ Este arbol representa la **estructura** del tipo de documento **universidad**, q
 
 ### Ejercicio 3
 
-TODO: Idem. Pero con solo dos elementos: Contenedor (intermedio) y terminal (final)
+Este arbol representa la **estructura** del tipo de documento **generic**, que está definido en el archivo llamado **generic.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres con válidos** y se encuentra definidos dentro del **documento DTD**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/Ejercicio-03-1.png)
+
+* **a)** Escribe el documento en SGML que representa esa estructura
 
 ### Ejercicio 4
 

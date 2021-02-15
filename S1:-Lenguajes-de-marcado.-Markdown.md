@@ -115,7 +115,7 @@ En una **segunda fase**, este árbol se le pasa a otro programa para que lo reco
 
 Una parte muy importante del procesamiento es la **presentación**. Al tener la estructura del documento los **algoritmos** pueden asignar diferentes formas de **representar** los **elementos del árbol**. Es lo que se denomina el **estilo**. Así, para la representación en la pantalla de un ordedor, por ejemplo, se tendrá un estilo definido para el título del documento, el texto de los apartados, de los subapartados, etc... También será posible tener **diferentes estilos** (o temas) para un mismo medio: tema claro, tema oscuro, tema de alto contranste...
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-08.png)
 
 ## Sintaxis del marcado: Etiquetas
 

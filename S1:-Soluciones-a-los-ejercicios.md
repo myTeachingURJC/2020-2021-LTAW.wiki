@@ -26,7 +26,9 @@
 
 * **e)** En total hay 9 etiquetas de apertura. Si las ponemos en orden sería: <urjc_ml>, <campus>, <nombre>, <escuela>, <nombre>, <grado>, <nombre>, <asignatura> y <asignatura>. Y de cierra hay otras 9. Las mismas pero con el símbolo / delante del nombre de la etiqueta. La Primer etiqueta es especial: Es autocontenida. Lo mismo con la etiqueta dle comentario
 
-* **f)** TODO
+* **f)** Diagrama de contenedores:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/Soluciones/S01/Ej1-01.png)
 
 * **g)** TODO
 

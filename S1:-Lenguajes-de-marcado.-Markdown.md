@@ -37,6 +37,7 @@
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
+  * [Ejercicio 5](#ejercicio-5)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -550,13 +551,9 @@ Este arbol representa la **estructura** del tipo de documento **generic**, que e
 
 ### Ejercicio 4
 
-TODO: Dado el siguiente documento escrito en markdown... Dibuja su diagrama de contenedores y su estructura en árbol
+Dado el siguiente documento escrito en markdown... Dibuja su diagrama de contenedores y su estructura en árbol
 
 ### Ejercicio 5
-
-TODO: Conversión markdow--> Arbol --> arbol html --> html
-
-### Ejercicio 6
 
 Realizar la actividad pedida en el apartado [Practicando markdown con VSCode](#practicando-markdown-con-vscode) (Si es que no se ha realizado ya):
 

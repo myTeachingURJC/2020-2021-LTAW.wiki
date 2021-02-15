@@ -496,6 +496,29 @@ Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
 ## Ejercicios
 
+Ejercicios para asimilar las ideas y practicar
+
+### Ejercicio 1
+
+Dado este documento descrito en SGML, usando el tipo de documento **urjc_ml** definido en el fichero **urjc_ml.dtd**
+
+```sgml
+<!DOCTYPE urjc_ML SYSTEM "urjc_ml.dtd">
+<urjc_ml>
+  <campus>
+    <nombre>Campus de Fuenlabrada</nombre>
+    <escuela>
+      <nombre>ETSI Telecomunicación</nombre>
+      <grado>
+        <nombre>Ingeniería en Sistemas Audiovisuales y Multimedia </nombre>
+        <asignatura>Laboratorio de Tecnologias Audiovisuales en la Web</asignatura>
+        <asignatura>Construcción de servicios y Aplicaciones Audiovisuales en Internet</asignatura>
+      </grado>
+    </escuela>
+  </campus>
+</urjc_ml>
+```
+
 TODO
 
 

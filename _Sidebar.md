@@ -5,6 +5,10 @@
 * [S0: Presentación](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 * [S1: Lenguajes de marcado. Markdown](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
 
+### SOLUCIONES  
+
+* Ejercicios S1
+
 # LABORATORIO
 
 Prácticas y sesiones de laboratorio

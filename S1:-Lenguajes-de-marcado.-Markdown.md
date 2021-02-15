@@ -107,11 +107,13 @@ Disponer de un documento descrito con un **lenguaje de marcado** nos permite **c
 
 En una **primera fase**, un **analizador síntáctico** lee el documento y crea la **estructura de árbol**, siempre y cuando la sintáxis del documento sea **correcta**. En caso de no serlo el analizador reporta un error
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-07.png)
 
 En una **segunda fase**, este árbol se le pasa a otro programa para que lo recorra y procese la información. Ejemplos de procesado automático sería la generación de una tabla de contenidos, la traducción a otro lenguaje (como HTML, PDF...), su representación en un dispositivo, etc.
 
 ### Presentación
+
+Una parte muy importante del procesamiento es la **presentación**. Al tener la estructura del documento los **algoritmos** pueden asignar diferentes formas de **representar** los **elementos del árbol**. Es lo que se denomina el **estilo**. Así, para la representación en la pantalla de un ordedor, por ejemplo, se tendrá un estilo definido para el título del documento, el texto de los apartados, de los subapartados, etc... También será posible tener **diferentes estilos** (o temas) para un mismo medio: tema claro, tema oscuro, tema de alto contranste...
 
 (Dibujo)
 

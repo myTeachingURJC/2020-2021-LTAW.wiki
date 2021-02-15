@@ -424,7 +424,33 @@ Este es el **renderizado**:
 
 ### Tablas
 
-(TODO)
+Se pueden hacer **tablas** muy **básicas**. El **formato** es el que utilizariamos si las quisieramos construir usando caracteres ASCII en un archivo de texto:
+
+```markdown
+|         | Col 1 | Col 2| Col 3| Col4 |
+|---------|-------|------|------|------|
+|  Fila 1 |   1   |   2  |   3  |  4   |
+|  Fila 2 |   2   |   4  |   6  |  8   |
+|  Fila 3 |   3   |   6  |   9  |  12  |
+```
+
+El renderizado queda así:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-12.png)
+
+Esta es otra tabla que incluye texto y enlaces. Fijate que la cantidad de espacios usados no influye. Las celdas pueden estar descuadradas. Es el renderizador el que dibuja la tabla con el tamaño exacto:
+
+```markdown
+|          |  node.js  | Django | Flask | Electron |
+|----------|-----------|--------|-------|----------|
+| Lenguaje | Js        | Python | Python| js       |
+| URL      | [link](https://nodejs.org/es/) | [link](https://www.djangoproject.com/)  | [Link](https://flask.palletsprojects.com/en/1.1.x/) | [Link](https://www.electronjs.org/) |
+| Versión  |  14.15.5  | 3.1.6  | 1.1.2 | 11.2.3 |
+``` 
+
+Al **renderizarlo** queda así:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-13.png)
 
 ## Practicando Markdown con VSCode
 

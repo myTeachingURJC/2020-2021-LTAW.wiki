@@ -551,7 +551,27 @@ Este arbol representa la **estructura** del tipo de documento **generic**, que e
 
 ### Ejercicio 4
 
-Dado el siguiente documento escrito en markdown... Dibuja su diagrama de contenedores y su estructura en árbol
+Dado el siguiente documento escrito en markdown, dibuja su diagrama de contenedores y su estructura en árbol
+
+```markdown
+# FPGAs
+
+## FPGAs libres
+
+### Familias
+
+* ice40
+* UP5K
+* ECP5
+
+### Placas
+
+1. Alhambra II
+2. Icestick
+3. ULX3S
+4. iceBreaker
+5. TinyFPGA
+```
 
 ### Ejercicio 5
 

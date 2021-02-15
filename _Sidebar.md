@@ -7,7 +7,7 @@
 
 ### SOLUCIONES  
 
-* Ejercicios S1
+* [Ejercicios S1](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Soluciones-a-los-ejercicios)
 
 # LABORATORIO
 

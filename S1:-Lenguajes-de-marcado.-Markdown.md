@@ -531,7 +531,11 @@ Dado este documento descrito en **SGML**, usando el tipo de documento **urjc_ml*
 
 ### Ejercicio 2
 
-TODO: Dado un arbol, escribir el documento en SGML
+Este arbol representa la **estructura** del tipo de documento **universidad**, que está definido en el archivo llamado **universidad.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres con válidos** y se encuentra definidos dentro del **documento DTD**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-12.png)
+
+* **a)** Escribe el documento en SGML que representa esa estructura
 
 ### Ejercicio 3
 

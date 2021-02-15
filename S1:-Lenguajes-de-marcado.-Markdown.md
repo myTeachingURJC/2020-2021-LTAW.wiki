@@ -91,9 +91,15 @@ Una vez realizado el marcado, el documento adquiere **una estructura**, que típ
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-04.png)
 
-Así, el **documento de ejemplo** sobre node.js lo representamos mediante **marcado** como se indica en la parte superior de la figura, y la estructura que proporciona sería la indicada en la parte inferior:
+Así, el **documento de ejemplo** sobre node.js lo representamos mediante **marcado** como se indica en la parte superior de la figura, y la **estructura** que proporciona sería la indicada en la parte inferior:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-05.png)
+
+Esta representación de la estructura la denominaremos **diagrama de contenedores** o **diagrama de cajas**, y lo que se resalta es que algunos elementos **contienen** otros elementos, que a su vez contienen otros elementos. Hay **contenedores** y **elementos terminales** o **no contenedores**
+
+Esta es una **representación en árbol**. Las estrucutras en árbol nos permite ver fácilmente **cómo navegar** por la estructura para alcanzar las diferentes partes. Estos árboles se **implementan** como **estructuras de datos** en la memoria para escribir programas que realicen  un **procesamiento automático** de la información
+
+(Dibujo arbol)
 
 ## Sintaxis del marcado: Etiquetas
 

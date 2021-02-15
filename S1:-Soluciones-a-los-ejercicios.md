@@ -16,18 +16,35 @@
 
 ## Ejercicio 1
 
+* **a)** La primera línea es una **etiqueta especial** que indica el **tipo de documento**. La definición de este documento se encuentra en el fichero local **urjc_ml.dtd**. El programa que haga el procesado de este documento deberá abrir primero el documento de la definición para saber **qué etiquetas son válidas** y poder así validar el documento o encontrar **errores en su sintáxis**
+
+* **b)** Al no incluirse esa línea, el analizador sintáctico no sabrá de qué tipo de documento se trata, y por tanto no podrá analizarlo. Se producirá un error
+
+* **c)** En el documento DTD están definidas las etiquetas de nuestro lenguaje. Sin saber su contendio no tenemos ni idea de si las etiquetas usadas son válidas o no. Por ello NO PODEMOS DETERMINAR si es correcto o no. (Por ejemplo, la etiqueta <nombre> podría ser que no estuviese definida, o que la etiqueta para definir un nomobre fuese <name>. No lo sabemos)
+
+* **d)** La tercera línea es un comentario que ha puesto el creador del archivo. POr tantao, NO HACE NADA. Es información para el creador
+
+* **e)** En total hay 9 etiquetas de apertura. Si las ponemos en orden sería: <urjc_ml>, <campus>, <nombre>, <escuela>, <nombre>, <grado>, <nombre>, <asignatura> y <asignatura>. Y de cierra hay otras 9. Las mismas pero con el símbolo / delante del nombre de la etiqueta. La Primer etiqueta es especial: Es autocontenida. Lo mismo con la etiqueta dle comentario
+
+* **f)** TODO
+
+* **g)** TODO
 
 ## Ejercicio 2
 
+TODO
 
 ## Ejercicio 3
 
+TODO
 
 ## Ejercicio 4
 
+TODO
 
 ### Ejercicio 5
 
+TODO
 
 # Autores
 

@@ -501,9 +501,9 @@ Ejercicios para asimilar las ideas y practicar
 
 ### Ejercicio 1
 
-Dado este documento descrito en SGML, usando el tipo de documento **urjc_ml** definido en el fichero **urjc_ml.dtd**
+Dado este documento descrito en **SGML**, usando el tipo de documento **urjc_ml** definido en el fichero **urjc_ml.dtd**
 
-```sgml
+```xml
 <!DOCTYPE urjc_ML SYSTEM "urjc_ml.dtd">
 <urjc_ml>
   <campus>

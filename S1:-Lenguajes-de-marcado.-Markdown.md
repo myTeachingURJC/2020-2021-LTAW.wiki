@@ -29,6 +29,7 @@
   * [Enlaces internos y externos](#enlaces-internos-y-externos)  
   * [Imágenes](#im%C3%A1genes)  
   * [Citas](#citas)  
+  * [Tablas](#tablas)
 * [Practicando markdown con VSCode](#practicando-markdown-con-vscode)  
 * [Generar un fichero PDF a partir de markdown](#generar-un-fichero-pdf-a-partir-de-markdown)  
 * [Ejercicios](#ejercicios)
@@ -420,6 +421,10 @@ Un par de citas de Isaac Asimov:
 Este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/markdown-11.png)
+
+### Tablas
+
+(TODO)
 
 ## Practicando Markdown con VSCode
 

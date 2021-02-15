@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/Soluciones/Portada/Portada.png)
 
-# Soluciones a los ejercicios de la sesión S1: Lenguajes de marcado. Markdown
+# Soluciones. S1: Lenguajes de marcado. Markdown
 
 ## Contenido
 

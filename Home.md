@@ -69,7 +69,13 @@
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru)
 * [ENRIQUE ESTEBARANZ REDONDO](https://github.com/EnriqueEstebaranz)
 
-TODO
+### A Falta de enviar usuario github
+* [ALEJANDRO NUÑEZ DONIGA]()
+* [ALBERTO GARCIA ZAFRA]()
+* [RAUL MESONERO FERNANDEZ]()
+* [EDUARDO ROGELIO DÍEZ BLANCO]()
+* [ANDRÉS MATESANZ DE LA CALLE]()
+* [JORGE LUIS GRANDE GONZALEZ]()
 
 # Cursos anteriores
 

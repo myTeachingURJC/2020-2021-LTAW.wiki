@@ -226,7 +226,7 @@ Ya tienes todo lo necesario para **completar la página principal** de tu wiki. 
 
 ## Resumen de tareas a realizar
 
-- [ ] Crear una wiki en tu repositorio **2020-2021-LTAW-Practias**
+- [ ] Crear una **wiki** en tu repositorio **2020-2021-LTAW-Practias**
 - [ ] Haz un borrador de la página principal con todo lo que debe tener (según las especificaciones)
 - [ ] Haz los ejemplos de esta sesión para aprender a manejar la wiki
 - [ ] ¡Haz la wiki!

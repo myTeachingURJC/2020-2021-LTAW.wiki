@@ -76,7 +76,10 @@
 
 * [ALBERTO GARCIA ZAFRA]()
 * [RAUL MESONERO FERNANDEZ]()
-* [ANDRÉS MATESANZ DE LA CALLE]()
+
+### Erasmus
+
+* ANDRÉS MATESANZ DE LA CALLE: Matriculado, pero no cursa LTAW por estar de Erasmus
 
 
 

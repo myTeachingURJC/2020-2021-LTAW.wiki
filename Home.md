@@ -68,14 +68,16 @@
 * [SANDRA BLEDA FERNANDEZ](https://github.com/sbleda)
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru)
 * [ENRIQUE ESTEBARANZ REDONDO](https://github.com/EnriqueEstebaranz)
+* [ALEJANDRO NUÑEZ DONIGA](https://github.com/anunezd)
+* [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl)
+* [JORGE LUIS GRANDE GONZALEZ](https://github.com/jorgegragon)
 
 ### A Falta de enviar usuario github
-* [ALEJANDRO NUÑEZ DONIGA]()
+
 * [ALBERTO GARCIA ZAFRA]()
 * [RAUL MESONERO FERNANDEZ]()
-* [EDUARDO ROGELIO DÍEZ BLANCO]()
 * [ANDRÉS MATESANZ DE LA CALLE]()
-* [JORGE LUIS GRANDE GONZALEZ]()
+
 
 
 # Cursos anteriores

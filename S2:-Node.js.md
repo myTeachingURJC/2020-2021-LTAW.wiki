@@ -21,7 +21,27 @@
 * [Enlaces](#enlaces)
 
 
-## TODO
+## Introducción
+
+TODO
+
+## Servidor web
+
+TODO
+
+(Funcionamiento: procesar petición (qué me piden?), Obtener recurso pedido, generar respuesta)
+
+## Funcionamiento node.js
+
+* Asíncrono: lanzamiento de tareas en paralelo
+* Funciones de callback
+
+## Módulos de node.js
+
+Sistema de ficheros, http....
+
+## Paquetes: npm
+
 
 
 ## Ejercicios

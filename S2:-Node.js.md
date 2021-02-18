@@ -33,8 +33,18 @@ Hay **3 operaciones** que realiza el servidor:
 * **Obtener el recurso**. A partir del **nombre del recurso** el servidor debe obtenerlo. Este recurso puede ser una **página web** contenida en un **fichero**, una **imagen**, un **vídeo**, etc. Típicamente los recursos se encontrarán almacenados en el **disco duro**. El servidor tendrá que acceder al **sistema de ficheros** de la máquina para obtenerlo
 * **Generar el mensaje de respuesta** y **enviarlo de vuelta** al cliente. Este mensaje se debe construir según la especificación indicada en HTTP. Habrá que incluir las cabeceras necesarias, el estado de la petición (ok, error, etc...) y la información pedida en el cuerpo del mensaje
 
+TODO
+
+(Dibujo: Servidor realizando las 3 operaciones)
+
+(Dibujo: Muchos cliente!!!!)
+
 
 ## Sobre Node.js
+
+TODO
+
+(Node.js: nos da la infraestrucgtura para poder construir un servidor web y realizar el procesado fácilmente)
 
 Node.js es un entorno en tiempo de ejecución multiplataforma, de código abierto, para la capa del servidor (pero no limitándose a ello) basado en el lenguaje de programación JavaScript, asíncrono, con E/S de datos en una arquitectura orientada a eventos y basado en el motor V8 de Google. Fue creado con el enfoque de ser útil en la creación de programas de red altamente escalables, como por ejemplo, servidores web.4​ Fue creado por Ryan Dahl en 2009 y su evolución está apadrinada por la empresa Joyent, que además tiene contratado a Dahl en plantilla.5​ 
 

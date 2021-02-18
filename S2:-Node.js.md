@@ -23,9 +23,9 @@
 
 ## Servidor Web
 
-Un **servidor web** es una aplicación que procesa **peticiones HTTP** y genera sus correspondientes **respuestas**. Es decir, que los clientes le piden "cosas" al servir, y este se las da (si las tiene)
+Un **servidor web** es una aplicación que procesa **peticiones HTTP** y genera sus correspondientes **respuestas**. Es decir, que los clientes le piden "cosas" al servidor, y este se las da (si las tiene). En caso de no poder atender a la solicitud se devuelve un código de error
 
-Por tanto, hay **3 operaciones** que realiza el servidor:
+Hay **3 operaciones** que realiza el servidor:
 
 * **Procesar la petición HTTP** (¿Qué me piden?). Debe **analizar** el mensaje de solicitud recibido, y obtener el **nombre del recurso** que le están pidiendo
 * **Obtener el recurso**. A partir del **nombre del recurso** el servidor debe obtenerlo. Este recurso puede ser una **página web** contenida en un **fichero**, una **imagen**, un **vídeo**, etc. Típicamente los recursos se encontrarán almacenados en el **disco duro**. El servidor tendrá que acceder al **sistema de ficheros** de la máquina para obtenerlo

@@ -36,6 +36,12 @@ TODO
 * Asíncrono: lanzamiento de tareas en paralelo
 * Funciones de callback
 
+## Servidor web
+
+* Código de un server inicial....
+* Demo de su funcionamiento
+* Demo desde el tlf. móvil...
+
 ## Módulos de node.js
 
 Sistema de ficheros, http....

@@ -25,6 +25,8 @@
 
 Un **servidor web** es una aplicación que procesa **peticiones HTTP** y genera sus correspondientes **respuestas**. Es decir, que los clientes le piden "cosas" al servidor, y este se las da (si las tiene). En caso de no poder atender a la solicitud se devuelve un código de error
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-01.png)
+
 Hay **3 operaciones** que realiza el servidor:
 
 * **Procesar la petición HTTP** (¿Qué me piden?). Debe **analizar** el mensaje de solicitud recibido, y obtener el **nombre del recurso** que le están pidiendo

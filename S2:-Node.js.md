@@ -37,7 +37,9 @@ Hay **3 operaciones** que realiza el servidor:
 
 Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en realidad un **servidor real** debe atender **miles o decenas de miles de peticiones** de clientes. Y esto es lo que hace que implementar un servidor sea complicado
 
-(Dibujo: Muchos cliente!!!!)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-03.png)
+
+Los clientes con.... **¡¡Un enjambre!!** 😱️ 😱️
 
 
 ## Sobre Node.js

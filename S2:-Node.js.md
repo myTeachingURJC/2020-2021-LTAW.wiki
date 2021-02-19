@@ -44,7 +44,7 @@ Los clientes con.... **¡¡Un enjambre!!** 😱️ 😱️
 
 ## ¡Node.js al rescate!
 
-Para lograr que la **programación de los servidores web** sea más sencilla y sobre todo, **escalable**, nació [Node.js](https://nodejs.org/es/). No sólo sirve para servidores web, sino para programas de red, que puedan ser altamente escalables
+Para lograr que la **programación de los servidores web** sea más sencilla y sobre todo, **escalable**, nació [Node.js](https://nodejs.org/es/). No sólo sirve para servidores web, sino para **programas de red**, que puedan ser **altamente escalables**
 
 TODO
 

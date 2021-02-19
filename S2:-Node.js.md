@@ -52,6 +52,8 @@ Para lograr que la **programación de los servidores web** sea más sencilla y s
 
 TODO
 
+(Apartado:protoclo http: Resumen)
+
 (Node.js: nos da la infraestrucgtura para poder construir un servidor web y realizar el procesado fácilmente)
 
 Node.js es un entorno en tiempo de ejecución multiplataforma, de código abierto, para la capa del servidor (pero no limitándose a ello) basado en el lenguaje de programación JavaScript, asíncrono, con E/S de datos en una arquitectura orientada a eventos y basado en el motor V8 de Google. Fue creado con el enfoque de ser útil en la creación de programas de red altamente escalables, como por ejemplo, servidores web.4​ Fue creado por Ryan Dahl en 2009 y su evolución está apadrinada por la empresa Joyent, que además tiene contratado a Dahl en plantilla.5​ 

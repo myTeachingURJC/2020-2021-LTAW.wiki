@@ -31,11 +31,11 @@ Hay **3 operaciones** que realiza el servidor:
 
 * **Procesar la petición HTTP** (¿Qué me piden?). Debe **analizar** el mensaje de solicitud recibido, y obtener el **nombre del recurso** que le están pidiendo
 * **Obtener el recurso**. A partir del **nombre del recurso** el servidor debe obtenerlo. Este recurso puede ser una **página web** contenida en un **fichero**, una **imagen**, un **vídeo**, etc. Típicamente los recursos se encontrarán almacenados en el **disco duro**. El servidor tendrá que acceder al **sistema de ficheros** de la máquina para obtenerlo
-* **Generar el mensaje de respuesta** y **enviarlo de vuelta** al cliente. Este mensaje se debe construir según la especificación indicada en HTTP. Habrá que incluir las cabeceras necesarias, el estado de la petición (ok, error, etc...) y la información pedida en el cuerpo del mensaje
+* **Generar el mensaje de respuesta** y **enviarlo de vuelta** al cliente. Este mensaje se debe construir según la especificación indicada en HTTP. Habrá que incluir las **cabeceras necesarias**, el estado de la petición (ok, error, etc...) y la información pedida en el cuerpo del mensaje
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-02.png)
 
-(Dibujo: Servidor realizando las 3 operaciones)
+Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en realidad un **servidor rea** debe atender **miles o decenas de miles de peticiones** de clientes. Y esto es lo que hace que implementar un servidor sea complicado
 
 (Dibujo: Muchos cliente!!!!)
 

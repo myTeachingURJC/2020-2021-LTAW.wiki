@@ -41,8 +41,7 @@ Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en real
 
 Los clientes con.... **¡¡Un enjambre!!** 😱️ 😱️
 
-
-## Sobre Node.js
+## ¡Node.js al rescate!
 
 TODO
 

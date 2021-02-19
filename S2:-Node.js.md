@@ -35,7 +35,7 @@ Hay **3 operaciones** que realiza el servidor:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-02.png)
 
-Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en realidad un **servidor rea** debe atender **miles o decenas de miles de peticiones** de clientes. Y esto es lo que hace que implementar un servidor sea complicado
+Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en realidad un **servidor real** debe atender **miles o decenas de miles de peticiones** de clientes. Y esto es lo que hace que implementar un servidor sea complicado
 
 (Dibujo: Muchos cliente!!!!)
 

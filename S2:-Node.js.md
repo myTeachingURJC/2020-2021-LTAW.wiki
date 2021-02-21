@@ -147,6 +147,8 @@ Estos son algunos ejemplos de códigos:
 
 Tras la línea en blanco el mensaje de respuesta contiene el **código html**. El cliente sabe que esta información es un fichero HTML porque se indica en la cabecera **Content-Type**
 
+## Recordando javascript
+
 ## TODO
 
 * Código de un server inicial....

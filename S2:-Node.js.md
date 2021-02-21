@@ -22,6 +22,7 @@
   * [Ejemplo 5: Arrays literales](#ejemplo-5-arrays-literales)  
   * [Ejemplo 6: Funciones](#ejemplo-6-funciones)  
 * [Temporizadores](#temporizadores)  
+* [Módulos de nodejs](#m%C3%B3dulos-de-nodejs)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  

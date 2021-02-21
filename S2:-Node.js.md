@@ -44,11 +44,17 @@ Los clientes con.... **¡¡Un enjambre!!** 😱️ 😱️
 
 ## ¡Node.js al rescate!
 
-Para lograr que la **programación de los servidores web** sea más sencilla y sobre todo, **escalable**, nació [Node.js](https://nodejs.org/es/). No sólo sirve para servidores web, sino para **programas de red**, que puedan ser **altamente escalables**
+Para lograr que la **programación de los servidores web** sea más sencilla y sobre todo, **escalable**, nació [Node.js](https://nodejs.org/es/). No sólo sirve para servidores web, sino para **programas de red**, que puedan ser **altamente escalables**. Actualmente lo están usando en producción empresas como **Amazon**, **Netflix** o **Paypal**
 
-(Más texto)
+**Características**:
 
-(Dibujo de arquitectura de node)  
+* **Software libre**
+* **Multiplataforma**
+* Las aplicaciones se programan en **Javascript**
+* Paradigma de **programación asíncrona**: Permite tener una mejor respuesta en las aplicaciones y reduce el tiempo de espera del cliente
+* Arquitectura orientada a **eventos**: La programación asíncrona se implementa mediante **funciones de callback()**
+* [Motor V8](https://es.wikipedia.org/wiki/V8_(Ingenieria_JavaScript)) de Google: Es el mismo motor javascript usado en Chrome. Permite que usemos el **mismo código javascript** tanto en el **cliente** como en el **servidor**
+
 
 TODO
 

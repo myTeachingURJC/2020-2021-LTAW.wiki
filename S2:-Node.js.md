@@ -559,7 +559,9 @@ Si importamos el módulo desde **VSCode**, al escribir `http` y poner un punto (
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-01.png)
 
+### Creando el servidor: http.createServer()
 
+TODO
 
 ## Servidor web hola mundo
 

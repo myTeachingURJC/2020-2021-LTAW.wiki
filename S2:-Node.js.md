@@ -156,7 +156,7 @@ Vamos a recordar algunos **ejemplos básicos** en Javascript, pero ahora ejecut�
 
 Los **ejemplos** se pueden probar directamente desde la **línea de comandos** de nuestro sistema operativo. Pero, desde **VSCode** podemos abrir muy fácilmente **un termimal de línea de comandos** pinchando con el botón derecho sobre la carpeta dodne estén los ejemplos, y luego en la opción **Open in integrated Terminal**:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-01.gif)
 
 ### Ejemplo 1: Hola mundo
 

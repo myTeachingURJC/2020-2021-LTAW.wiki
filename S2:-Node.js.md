@@ -55,19 +55,9 @@ Para lograr que la **programación de los servidores web** sea más sencilla y s
 * Arquitectura orientada a **eventos**: La programación asíncrona se implementa mediante **funciones de callback()**
 * [Motor V8](https://es.wikipedia.org/wiki/V8_(Ingenieria_JavaScript)) de Google: Es el mismo motor javascript usado en Chrome. Permite que usemos el **mismo código javascript** tanto en el **cliente** como en el **servidor**
 
+## Programación síncrona vs asíncrona
 
-TODO
 
-(Apartado:protoclo http: Resumen)
-
-(Node.js: nos da la infraestrucgtura para poder construir un servidor web y realizar el procesado fácilmente)
-
-Node.js es un entorno en tiempo de ejecución multiplataforma, de código abierto, para la capa del servidor (pero no limitándose a ello) basado en el lenguaje de programación JavaScript, asíncrono, con E/S de datos en una arquitectura orientada a eventos y basado en el motor V8 de Google. Fue creado con el enfoque de ser útil en la creación de programas de red altamente escalables, como por ejemplo, servidores web.4​ Fue creado por Ryan Dahl en 2009 y su evolución está apadrinada por la empresa Joyent, que además tiene contratado a Dahl en plantilla.5​ 
-
-## Funcionamiento node.js
-
-* Asíncrono: lanzamiento de tareas en paralelo
-* Funciones de callback
 
 ## Servidor web
 

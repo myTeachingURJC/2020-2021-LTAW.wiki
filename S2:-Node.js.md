@@ -363,6 +363,57 @@ Aquí vemos el resultado de su ejecución
 
 En Javascript las **funciones** se pueden declarar de **muchas formas**. En realidad son como **cualquier otro objeto**: se pueden pasar como parámetros, se pueden definir objetos que las contengan, etc.
 
+En este ejemplo se definen **5 funciones** de diferentes formas, y luego se llaman para ver el resultado:
+
+```node
+//-- Ejemplo de definicion de funciones
+
+//-- Se definen 4 funciones sin parámetros
+//-- de diferentes formar
+
+//-- Definición clásica
+function mi_funcion1() {
+    console.log("Mi funcion 1!!");
+}
+
+//-- Se define una función y se asigna a una variable
+const mi_funcion2 = function() {
+    console.log("Mi funcion2....");
+}
+
+//-- Otra forma de hacer lo anterior, pero con una
+//-- notación abreviada
+const mi_funcion3 = () => {
+    console.log("Mi funcion3....")
+}
+
+//-- Definición de funciones dentro de un 
+//-- objeto literal
+const a = {
+    x : 10,
+    f4 : function() {
+        console.log("Mi funcion4!!!");
+    },
+    f5: () => {
+        console.log("Mi funcion 5!!!");
+    }
+}
+
+//-- Llamando a las funciones
+mi_funcion1()
+mi_funcion2()
+mi_funcion3()
+a.f4()
+a.f5()
+```
+En el menú **OUTLINE** vemos las 5 funciones definidas. Hay dos, mi_funcion2 y mi_funcion3, que en realidad son variables que referencian a una función. Pero a todos los efectos se comportan como una función:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-08.png)
+
+Esto es lo que vemos al ejecutar el ejemplo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-09.png)
+
 TODO
 
 ## Temporizadores

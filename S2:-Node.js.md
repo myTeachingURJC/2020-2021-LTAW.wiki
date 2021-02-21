@@ -522,7 +522,24 @@ Este es el resultado al **ejecutarlo**:
 
 ## Módulos de node.js
 
-Sistema de ficheros, http....
+Node.js viene con una serie de **módulos del sistema** listos para usarse. No hay que instalar nada adicional. Sólo hay que utilizar la palabra reservada `require` para importarlos. La sintaxis es esta:
+
+```node
+//-- Importar el módulo 'moudule_name'
+const mod = require('module_name')
+```
+
+Una vez importado se dispondrá del **objeto definido** (en este ejemplo `mod`) sobre el que se podrán acceder a todas sus **propiedades** y **objetos** adicionales
+
+Estos son algunos de los **módulos disponibles**:
+
+* **http**:  Módulo principal para crear servidores web. Nos permitir inicializar y lanzar el servidor. Contiene las clases **http.IncomingMessage** y **http.ServerResponse** para gestionar los mesajes de solicitud y de respuesta del protocolo HTTP 
+* **fs**: Módulo para acceder al sistema de ficheros
+* **path**: Funcionalidad para trabajar con los nombres de los ficheros
+* **url**: Analizar y procesar URLs
+* **os**: Métodos y propiedades relativas al sistema operativo usado
+
+La documentación de todos los módulos está disponible [en esta página de documentación de nodejs](https://nodejs.org/dist/latest-v14.x/docs/api/)
 
 ## Módulo http
 

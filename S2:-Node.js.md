@@ -562,6 +562,17 @@ Si importamos el módulo desde **VSCode**, al escribir `http` y poner un punto (
 
 ### Creando el servidor: http.createServer()
 
+El **servidor** es un objeto del tipo [http.server](https://nodejs.org/dist/latest-v14.x/docs/api/http.html#http_class_http_server) que se crea llamando al método createServer();
+
+```node
+//-- Crear el servidor
+const server = http.createServer();
+``` 
+
+### Función de retrollamada para atender peticiones
+
+
+
 TODO
 
 ## Servidor web hola mundo

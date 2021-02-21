@@ -189,6 +189,41 @@ Y este es el **comando** usado en la terminal
 $
 ```
 
+### Ejemplo 2: Variables
+
+Las variables se declaran con la `let`. En este ejemplo se define la variable n, que es un número entero, y se imprime su valor en la **consola**, usando diferentes formas
+
+```node
+//-- Probando variables y cómo imprimirlas
+//-- en la consola
+
+//-- Variable numérica
+let n = 3;
+
+//-- Imprimir la variable directamente
+console.log("Variable n: ", n);
+
+//-- Valor de la variable dentro de una cadena
+console.log(`Variable n: ${n} metros`);
+
+//-- Concatenar la variable al mensaje
+console.log("Variable n: " + n);
+```
+
+Esta es la ejecución desde **VSCode**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-03.png)
+
+Y este el comando en la **terminal**:
+
+```bash
+$ node ej-02-variables.js 
+Variable n:  3
+Variable n: 3 metros
+Variable n: 3
+$
+```
+
 ## TODO
 
 * Código de un server inicial....

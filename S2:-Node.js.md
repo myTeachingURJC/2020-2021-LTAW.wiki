@@ -314,7 +314,20 @@ Todas las **variables** que se definen en **VSCode** se pueden ver en el menú l
 
 Esto es lo que obtenemos al ejecutarlo
 
-![https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-06.png]
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-06.png)
+
+Para obtener **nuevas variables** a partir de las **propiedades** se puede hacer de varias formas. En el ejemplo vemos esta línea:
+
+```node
+const { valor, nombre } = objeto1;
+```
+
+Este código es la **forma abreviada** de este otro:
+
+```node
+const valor = objeto1.valor;
+const nombre = objeto1.nombre;
+```
 
 
 ## TODO

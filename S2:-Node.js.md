@@ -261,7 +261,13 @@ Mensaje 8
 Mensaje 9
 $
 ```
+### Ejemplo 4: Objetos literales
 
+En Javascript podemos definir objetos con estructura, en la que creamos propiedades que tienen un valor. Los objetos literales se crean con las llaves  `{}`
+
+```node
+
+```
 
 ## TODO
 

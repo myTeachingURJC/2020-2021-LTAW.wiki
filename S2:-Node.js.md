@@ -125,7 +125,11 @@ La conversación la **inicia** siempre el **cliente**. El **formato** de ambos t
 
 La primera línea del **mensaje de solicitud** contiene el **tipo de solicitud** (método), el **nombre del recurso** solicitado y la **versión** del protocolo usado. Las siguientes líneas son las **cabeceras**: una lista de pares **Nombre: valor**, separados por dos puntos
 
-(Métodos)
+Hay **3 métodos**:
+
+* **GET**: Solicitar un recurso al servidor
+* **POST**: Envío de datos del cliente al servidor (en el cuerpo de la solicitud)
+* **HEAD**: Similar a GET, pero sólo se solicitan las cabeceras y no el cuerpo. Lo utiliza el cliente para saber si un determinado recurso se ha modificado desde la ultima vez que se pidió
 
 Este es un **ejemplo** de un **mensaje de solicitud** en el que se pide el **recurso raiz** (/) usando el **método GET**. El mensaje no tiene cuerpo
 
@@ -133,7 +137,15 @@ Este es un **ejemplo** de un **mensaje de solicitud** en el que se pide el **rec
 
 Este es un ejemplo de un **mensaje de respuesta**. Es el mensaje generado por la solicitud anterior. La **primera línea** también es especial: contiene el **resultado de la solitid**: un **código** que indica qué ha pasado
 
-(Dibujo)
+Estos son algunos ejemplos de códigos:
+
+* **200**: OK. La petición se ha podido realizar
+* **404**: Not Found. El recurso pedido no está disponible en el servidor
+* **304**: Not modified. El recurso pedido no ha cambiado desde la última vez
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-03.svg)
+
+Tras la línea en blanco el mensaje de respuesta contiene el **código html**. El cliente sabe que esta información es un fichero HTML porque se indica en la cabecera **Content-Type**
 
 ## TODO
 

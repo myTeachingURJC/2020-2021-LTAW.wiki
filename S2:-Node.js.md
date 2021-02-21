@@ -598,7 +598,9 @@ En la versión más básica de **atender()** simplemente escribimos un **mensaje
 
 TODO
 
-## Servidor web hola mundo
+### Activar el servidor: Listen
+
+## Servidores web hola mundo
 
 ## Analizando el protocolo http
 

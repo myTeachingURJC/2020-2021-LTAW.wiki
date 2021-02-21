@@ -125,10 +125,15 @@ La conversación la **inicia** siempre el **cliente**. El **formato** de ambos t
 
 La primera línea del **mensaje de solicitud** contiene el **tipo de solicitud** (método), el **nombre del recurso** solicitado y la **versión** del protocolo usado. Las siguientes líneas son las **cabeceras**: una lista de pares **Nombre: valor**, separados por dos puntos
 
+(Métodos)
+
 Este es un **ejemplo** de un **mensaje de solicitud** en el que se pide el **recurso raiz** (/) usando el **método GET**. El mensaje no tiene cuerpo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-02.svg)
 
+Este es un ejemplo de un **mensaje de respuesta**. Es el mensaje generado por la solicitud anterior. La **primera línea** también es especial: contiene el **resultado de la solitid**: un **código** que indica qué ha pasado
+
+(Dibujo)
 
 ## TODO
 

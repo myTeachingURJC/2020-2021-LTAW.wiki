@@ -328,7 +328,7 @@ Este código es la **forma abreviada** de este otro:
 const valor = objeto1.valor;
 const nombre = objeto1.nombre;
 ```
-
+### Ejemplo 5: Arrays literales
 
 ## TODO
 

@@ -94,9 +94,10 @@ imprimir_mensaje("Mensaje 1")
 
 Al ejecutarse la primera instrucción se está diciendo: "Comienza la lectura del fichero fichero1.html. Cuando termines, me avisas, ejecutando la función callback1". Tras ello se pasa a ejecutar la siguiente línea, donde se hace lo mismo: se comienza la operación de lectura de fichero2.html y se indica que al terminar se ejecute la función callback2. Y lo mismo con el último fichero
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/nodejs-02.png)
 
-La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora NO sabemos en qué orden se van a leer los ficheros
+
+La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora **NO sabemos** en **qué orden se van a leer los ficheros**. Sí sabemos el orden en el que han comenzado las tareas de lectura, pero NO en qué orden terminan
 
 Esta podría ser un **posible orden** de ejecución:
 
@@ -109,7 +110,6 @@ Lectura fichero1
 Como las lecturas de los ficheros llevan tiempo, primero se vería en la consola el mensaje `Mensaje 1`. A continuación termina la lectura del fichero 2 (y se llama a callback2), luego la del fichero 3 y por último la del fichero 1. El orden podría haber sido así porque el fichero 2 fuese el más corto, y el fichero 1 el más largo. Pero en general, el orden podría cambiar (tal vez alguno de los ficheros esté cacheado, y aunque sea de mayor tamaño, tardará menos).
 
 Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecución** de las tareas. La único que tenemos garantizado es que se ejecutarán las **funciones de callback** cuando las tareas se **completen**
-
 
 ## Servidor web
 

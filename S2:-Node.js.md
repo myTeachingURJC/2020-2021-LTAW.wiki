@@ -114,7 +114,16 @@ Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecuci
 
 ## Protocolo HTTP
 
-La **comunicación** entre el **cliente** y el **servidor** se realiza a través del [Protocolo HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto)
+La **comunicación** entre el **cliente** y el **servidor** se realiza a través del [Protocolo HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto). Sólo hay dos tipos de mensajes:
+
+* **Mensaje de solicitud** (request): Lo envía el cliente al servidor
+* **Mensaje de respuesta** (response): Lo envía el servidor al cliente
+
+La conversación la **inicia** siempre el **cliente**. El **formato** de ambos tipos de mensajes es el **mismo**. Son mensajes de texto organizados en líneas. Cada línea termina en el carácter de salto de línea '\n'. Las primeras líneas forman la **cabeza**, luego hay una **línea en blanco** y finalmente el **cuerpo**, que es **opcional**
+
+(Dibujo del formato)
+
+
 
 
 ## TODO

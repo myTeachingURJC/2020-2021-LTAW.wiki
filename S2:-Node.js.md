@@ -19,6 +19,7 @@
   * [Ejemplo 2: Variables](#ejemplo-2-variables)  
   * [Ejemplo 3: Bucles](#ejemplo-3-bucles)  
   * [Ejemplo 4: Objetos literales](#ejemplo-4-objetos-literales)  
+  * [Ejemplo 5: Arrays literales](#ejemplo-5-arrays-literales)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  

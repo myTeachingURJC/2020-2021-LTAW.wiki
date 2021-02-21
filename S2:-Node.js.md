@@ -225,6 +225,43 @@ Variable n: 3
 $
 ```
 
+### Ejemplo 3: Bucles
+
+Se utiliza un **bucle** para **imprimir un mensaje 10 veces**. El número de iteraciones se define mediante la **constante N**, que se crea con la palabra reservada `const`
+
+```node
+//-- Ejemplo de bucles
+
+//-- Definiendo una constante: Número de mensajes
+const N = 10; 
+
+//-- Bucle para imprimir N mensajes
+for (i = 0; i < N; i++) {
+    console.log("Mensaje " + i);
+}
+```
+Esta es la ejecución desde **VSCode**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-04.png)
+
+Y este es el comando desde la **terminal**:
+
+```bash
+$ node ej-03-bucles.js 
+Mensaje 0
+Mensaje 1
+Mensaje 2
+Mensaje 3
+Mensaje 4
+Mensaje 5
+Mensaje 6
+Mensaje 7
+Mensaje 8
+Mensaje 9
+$
+```
+
+
 ## TODO
 
 * Código de un server inicial....

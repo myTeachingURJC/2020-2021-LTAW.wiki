@@ -11,6 +11,7 @@
 
 * [Servidor Web](#servidor-web)
 * [¡Node.js al rescate!](#nodejs-al-rescate)  
+* [Programación síncrona vs asíncrona](#programaci%C3%B3n-s%C3%ADncrona-vs-as%C3%ADncrona)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  
@@ -57,6 +58,55 @@ Para lograr que la **programación de los servidores web** sea más sencilla y s
 
 ## Programación síncrona vs asíncrona
 
+La **programación** que utilizas normalmenete se denomina **programación síncrona**: Hasta que no termina de ejecutarse una instrucción no se pasa a la siguiente. Imaginemos que tu aplicación tiene que leer **tres ficheros independientes** que se encuentran en tu disco duro. Podrían ser, por ejemplo, las peticiones de 3 clientes.
+
+Esta es la pinta que tendría un **código síncrono**, escrito en **pseudocódigo**:
+
+```node
+[...]
+contenido_1 = leer_fichero('fichero1.html');
+
+contenido_2 = leer_fichero('fichero2.html');
+
+contenido_3 = leer_fichero('fichero3.html');
+[...]
+```
+
+El acceso al **sistema de ficheros**, para leer o escribir un fichero es una **operación de entrada/salida**, y es una **operación lenta** en comparación con la velocidad con la que el procesador ejecuta instrucciones. En este código primero se lee el `fichero1.html`, y se queda esperando hasta que la operación se termina. Luego se pasa a la siguiente línea: leer el `fichero2.html`, y se queda esperando a que termine. Por último se lee el último fichero: `fichero3.html`
+
+(Dibujo: programación síncrona)
+
+Con este paradigma de programa síncrona **tenemos garantizado el orden** en el que se ejecutan las operaciones. Así, en este ejemplo, sabemos que l**os ficheros se leen SIEMPRE en este orden**: fichero1.html, fichero2.html y fichero3.html
+
+Para **reducir los tiempos de espera**, en los que **NO se está ejecutando código** de nuestra aplicación, se utiliza el **paradigma asíncrono**. En vez de esperar a que termine una tarea, se pasa como **parámetro** una **función de retrollamada** (callback). Esta función se invoca automáticamente en cuanto la tarea ha terminado. El ejemplo de la **lectura de los 3 ficheros** se haría de forma asíncrona de la siguiente forma:
+
+```
+[...]
+Leer_fichero('fichero1.html', callback1)
+
+Leer_fichero('fichero2.html', callback2)
+
+Leer_fichero('fichero3.html', callback3)
+
+imprimir_mensaje("Mensaje 1")
+[...]
+```
+
+Al ejecutarse la primera instrucción se está diciendo: "Comienza la lectura del fichero fichero1.html. Cuando termines, me avisas, ejecutando la función callback1". Tras ello se pasa a ejecutar la siguiente línea, donde se hace lo mismo: se comienza la operación de lectura de fichero2.html y se indica que al terminar se ejecute la función callback2. Y lo mismo con el último fichero
+
+La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora NO sabemos en qué orden se van a leer los ficheros. Tampoco sabríamos cuándo se va a imprimir el mensaje `Mensaje 1`
+
+Esta podría ser un **posible orden** de ejecución:
+
+```
+Mensaje 1
+Lectura fichero2
+Lectura fichero3
+Lectura fichero1
+```
+Como las lecturas de los ficheros llevan tiempo, primero se vería en la consola el mensaje `Mensaje 1`. A continuación termina la lectura del fichero 2 (y se llama a callback2), luego la del fichero 3 y por último la del fichero 1. El orden podría haber sido así porque el fichero 2 fuese el más corto, y el fichero 1 el más largo. Pero en general, el orden podría cambiar (tal vez alguno de los ficheros esté cacheado, y aunque sea de mayor tamaño, tardará menos).
+
+Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecución** de las tareas. La único que tenemos garantizado es que se ejecutarán las **funciones de callback** cuando las tareas se **completen**
 
 
 ## Servidor web

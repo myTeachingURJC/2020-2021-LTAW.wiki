@@ -519,17 +519,21 @@ Este es el resultado al **ejecutarlo**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/timer-01.gif)
 
+## Módulos de node.js
+
+Sistema de ficheros, http....
+
+## Módulo http
+
+## Servidor web hola mundo
+
+## Analizando el protocolo http
+
 ## TODO
 
 * Código de un server inicial....
 * Demo de su funcionamiento
 * Demo desde el tlf. móvil...
-
-## Módulos de node.js
-
-Sistema de ficheros, http....
-
-## Paquetes: npm
 
 
 

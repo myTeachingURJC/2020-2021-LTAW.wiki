@@ -114,6 +114,9 @@ Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecuci
 
 ## Protocolo HTTP
 
+La **comunicación** entre el **cliente** y el **servidor** se realiza a través del [Protocolo HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto)
+
+
 ## TODO
 
 * Código de un server inicial....

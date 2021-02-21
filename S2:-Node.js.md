@@ -471,7 +471,53 @@ Este es el resultado de la **ejecución**:
 
 ## Temporizadores
 
-TODO
+Los **temporizadores** son elementos a los que tenemos **acceso directo**, sin tener que incluir ningún módulo. Hay **3 funciones** para manejar temporizadores:
+
+* `setTimeout(func, ms)`: Se llama a la función func() transcurridos ms milisegundos. La llamada se hace sólo una vez
+* `setInterval(func, ms)`: Se llama de forma periódica a la función func(), cada ms milisegundos. Para eliminar el temporizador hay que invocar a clearInterval(id) pasando como argumento el identificador del temporizador
+* `clearInterval(id)`: Eliminar el identificador con identificador id
+
+En este ejemplo se llama a **4 funciones de retrollamada**. Una es **tarea1()**, definida como una función clásica, para que se ejecute al cabo de 1 segundo. La otra está definida dentro de los parámetros de **setTimeout()**, e imprime un mensaje en la consola transcurridos 2 segundos desde el comienzo. La tercera es una llamada periódica, a través de **setInterval**. Se imprimen el mensaje "Tic..." cada 200ms. Y por último hay una cuarta llamada que se encarga de **eliminar el temporizador periódico** para que el programa termine
+
+```node
+//-- Ejemplo de uso de un temporizador
+
+//-- Función a ejecutar tras un tiempo
+//-- Función de retrollamada del temporizador
+function tarea1() {
+    console.log("Tarea 1 completada!");
+}
+
+
+//-- Llamada retardada mediante temporizador
+//-- Cuando transcurran 1000 ms se llama a la función tarea 1
+setTimeout(tarea1, 1000);
+
+//-- Esta estructura también es muy típica: incluir la función 
+//-- de retrollamada directamente en el parémtro, en vez de definirla
+//-- fuera
+setTimeout( () => {
+    console.log("Tarea 2 completada!");
+}, 2000);
+
+console.log("Esperando a que terminen las tareas");
+
+//-- Esta función de retrollamada se invoca cada 200ms
+//-- Se guarda su identificador en la variable id par
+//-- poder quitar el temporizador con ClearInterval 
+let id = setInterval( () => {
+    console.log("Tic...");
+}, 200 );
+
+//-- Al cabo de 3 segundos se desactiva el temporizador
+setTimeout( ()=> {
+  clearInterval(id)
+  console.log("Stop!");
+}, 3000);
+```
+Este es el resultado al **ejecutarlo**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/timer-01.gif)
 
 ## TODO
 
@@ -515,6 +561,7 @@ TODO
 
 # Enlaces
 
+* [Documentación de Node.js. Muchos ejemplos](https://nodejs.dev/learn)
 * [Lenguaje de marcado](https://es.wikipedia.org/wiki/Lenguaje_de_marcado). Wikipedia
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

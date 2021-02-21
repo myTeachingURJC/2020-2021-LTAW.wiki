@@ -111,7 +111,9 @@ Como las lecturas de los ficheros llevan tiempo, primero se vería en la consola
 
 Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecución** de las tareas. La único que tenemos garantizado es que se ejecutarán las **funciones de callback** cuando las tareas se **completen**
 
-## Servidor web
+## Protocolo HTTP
+
+## TODO
 
 * Código de un server inicial....
 * Demo de su funcionamiento

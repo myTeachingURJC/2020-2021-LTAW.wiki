@@ -17,6 +17,7 @@
   * [Probando ejemplos desde VSCode](#probando-ejemplos-desde-vscode)  
   * [Ejemplo 1: Hola mundo](#ejemplo-1-hola-mundo)  
   * [Ejemplo 2: Variables](#ejemplo-2-variables)  
+  * [Ejemplo 3: Bucles](#ejemplo-3-bucles)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  

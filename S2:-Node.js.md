@@ -572,7 +572,28 @@ const server = http.createServer();
 
 ### Función de retrollamada para atender peticiones
 
+Cada vez que un **cliente** nos haga una **solicitud**, el servidor llamará a una **función de retrollamada** que definimos de la siguiente forma. En nuestro caso la vamos llamar **atender()**
 
+```node
+//-- Función de retrollamada de petición recibida
+//-- Cada vez que un cliente realiza una petición
+//-- Se llama a esta función
+function atender(req, res) {
+    //-- req: http.IncomingMessage: Mensaje de solicitud
+    //-- res: http.ServerResponse: Mensaje de respuesta (vacío)
+
+    //-- Indicamos que se ha recibido una petición
+    console.log("Petición recibida!");
+
+    //-- pero no enviamos respusta (todavía)
+}
+```
+
+Esta función recibe el **mensaje de solicitud**, req, que es del tipo [http.IncommingMessage](https://nodejs.org/dist/latest-v14.x/docs/api/http.html#http_class_http_incomingmessage) y también un objeto del tipo [http.ServerResponse](https://nodejs.org/dist/latest-v14.x/docs/api/http.html#http_class_http_serverresponse), res,  para generar la **respuesta** (este objeto está inicialmente vacío)
+
+En la versión más básica de **atender()** simplemente escribimos un **mensaje en la consola**. No devolvemos el mensaje de respuesta
+
+### Configurar la función de retrollamada
 
 TODO
 

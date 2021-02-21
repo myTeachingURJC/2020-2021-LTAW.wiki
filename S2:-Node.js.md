@@ -127,7 +127,7 @@ La primera línea del **mensaje de solicitud** contiene el **tipo de solicitud**
 
 Este es un **ejemplo** de un **mensaje de solicitud** en el que se pide el **recurso raiz** (/) usando el **método GET**. El mensaje no tiene cuerpo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-02.svg)
 
 
 ## TODO

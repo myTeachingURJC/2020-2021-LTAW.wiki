@@ -12,6 +12,7 @@
 * [Servidor Web](#servidor-web)
 * [¡Node.js al rescate!](#nodejs-al-rescate)  
 * [Programación síncrona vs asíncrona](#programaci%C3%B3n-s%C3%ADncrona-vs-as%C3%ADncrona)  
+* [Protocolo HTTP](#protocolo-http)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  

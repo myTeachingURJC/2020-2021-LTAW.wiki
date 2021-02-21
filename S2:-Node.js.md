@@ -544,6 +544,19 @@ La documentación de todos los módulos está disponible [en esta página de doc
 
 ## Módulo http
 
+Es el **módulo principal** para trabajar con **servidores web**. Para acceder a él tenemos que poner la siguiente línea:
+
+```node
+const http = require('http');
+```
+
+* **Documentación**:
+  * [API del módulo](https://nodejs.org/dist/latest-v14.x/docs/api/http.html)
+  * [Guía del módulo http](https://nodejs.dev/learn/the-nodejs-http-module)
+
+
+
+
 ## Servidor web hola mundo
 
 ## Analizando el protocolo http

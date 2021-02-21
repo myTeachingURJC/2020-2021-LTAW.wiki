@@ -264,11 +264,58 @@ $
 ```
 ### Ejemplo 4: Objetos literales
 
-En Javascript podemos definir objetos con estructura, en la que creamos propiedades que tienen un valor. Los objetos literales se crean con las llaves  `{}`
+En Javascript podemos crear **objetos con estructura**, en la que definimos **propiedades** que tienen un **valor**. Los **objetos literales** se crean con las llaves  `{}`. En este ejemplo se define la **variable** `objeto1` que tiene **3 propiedades**, denominadas `nombre`, `valor` y `test`
 
 ```node
+//-- Ejemplo de definición y uso de objetos literales
 
+//-- Definiendo un objeto con varias propiedades y valores
+const objeto1 = {
+    nombre: "Objeto-1",
+    valor: 10,
+    test: true
+};
+
+//-- Imprimiendo las propiedades del objeto
+console.log("Nombre: " + objeto1.nombre);
+console.log("Valor: " + objeto1.valor);
+console.log("Test: " + objeto1.test);
+
+//-- También te puedes referir a las propiedades
+//-- usando su nombre entre comillas
+console.log("");
+console.log("Nombre: " + objeto1["nombre"]);
+console.log("Valor: " + objeto1["valor"]);
+console.log("Test: " + objeto1["test"]);
+
+//-- Comprobar si un objeto tiene una propiedad
+if ("test" in objeto1) {
+    console.log("\nTiene propidad test");
+}
+
+//-- Recorrer todas las propiedades
+console.log("");
+for (prop in objeto1) {
+    console.log(`Propiedad: ${prop} --> Valor: ${objeto1[prop]}`);
+}
+
+//-- Forma abreviada para obtener constantes
+//-- con las propiedades del objeto
+const { valor, nombre } = objeto1;
+
+console.log("");
+console.log("Nombre: " + nombre);
+console.log("Valor: " + valor);
 ```
+
+Todas las **variables** que se definen en **VSCode** se pueden ver en el menú lateral **OUTLINE**, junto a su estructura. Así, podemos ver cómo la variable objeto1 tiene efectivamente 3 propiedades. También vemos dos variables adicionales: `valor` y `nombre`
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-05.png)
+
+Esto es lo que obtenemos al ejecutarlo
+
+![https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-06.png]
+
 
 ## TODO
 

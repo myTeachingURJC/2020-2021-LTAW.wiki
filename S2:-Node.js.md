@@ -121,7 +121,8 @@ La **comunicación** entre el **cliente** y el **servidor** se realiza a través
 
 La conversación la **inicia** siempre el **cliente**. El **formato** de ambos tipos de mensajes es el **mismo**. Son mensajes de texto organizados en líneas. Cada línea termina en el carácter de salto de línea '\n'. Las primeras líneas forman la **cabeza**, luego hay una **línea en blanco** y finalmente el **cuerpo**, que es **opcional**
 
-(Dibujo del formato)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-01.svg)
+
 
 
 

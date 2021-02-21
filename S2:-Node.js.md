@@ -358,6 +358,12 @@ Aquí vemos el resultado de su ejecución
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-07.png)
 
+### Ejemplo 6: Funciones
+
+En Javascript las **funciones** se pueden declarar de **muchas formas**. En realidad son como **cualquier otro objeto**: se pueden pasar como parámetros, se pueden definir objetos que las contengan, etc.
+
+TODO
+
 ## Temporizadores
 
 TODO

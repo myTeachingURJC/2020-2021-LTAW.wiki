@@ -192,7 +192,7 @@ $
 
 ### Ejemplo 2: Variables
 
-Las variables se declaran con la `let`. En este ejemplo se define la variable n, que es un número entero, y se imprime su valor en la **consola**, usando diferentes formas
+Las variables se declaran con la palabra reservada `let`. En este ejemplo se define la variable n, que es un número entero, y se imprime su valor en la **consola**, usando diferentes formas
 
 ```node
 //-- Probando variables y cómo imprimirlas

@@ -150,6 +150,32 @@ Tras la línea en blanco el mensaje de respuesta contiene el **código html**. E
 
 ## Recordando javascript
 
+Vamos a recordar algunos **ejemplos básicos** en Javascript, pero ahora ejecutándolos desde **node.js** en vez desde el navegador. En node.js se tiene **acceso directo** a muchos objetos, como por ejemplo los **temporizadores** o la **consola**
+
+### Probando ejemplos desde VSCode
+
+Los **ejemplos** se pueden probar directamente desde la **línea de comandos** de nuestro sistema operativo. Pero, desde **VSCode** podemos abrir muy fácilmente **un termimal de línea de comandos** pinchando con el botón derecho sobre la carpeta dodne estén los ejemplos, y luego en la opción **Open in integrated Terminal**:
+
+(Dibujo)
+
+### Ejemplo 1: Hola mundo
+
+Este es el **programa hola mundo**, que imprime la cadena "Hola mundo" en la consola. Se han incluido los dos tipos de comentarios: de una línea y multilínea para recordar
+
+```node
+//-- Programa Hola mundo en Node.js
+
+/* Este es un ejemplo de comentario multilínea
+   El objeto console está disponible directamente
+   desde node.js, sin tener que importar nada */
+
+//-- Imprimir un mensaje en la consola
+console.log("¡Hola Mundo!");
+```
+
+
+
+
 ## TODO
 
 * Código de un server inicial....

@@ -25,6 +25,7 @@
 * [Módulos de nodejs](#m%C3%B3dulos-de-nodejs)  
 * [Módulo HTTP](#m%C3%B3dulo-http)  
   * [Creando el servidor: http.createserver()](#creando-el-servidor-httpcreateserver)  
+  * [Función de retrollamada para atender peticiones](#funci%C3%B3n-de-retrollamada-para-atender-peticiones)  
 * [Ejercicios](#ejercicios)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)  

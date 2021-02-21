@@ -555,6 +555,10 @@ const http = require('http');
   * [Guía del módulo http](https://nodejs.dev/learn/the-nodejs-http-module)
 
 
+Si importamos el módulo desde **VSCode**, al escribir `http` y poner un punto (`.`), nos aparecerán **todos los elementos disponibles** en el módulo http
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-01.png)
+
 
 
 ## Servidor web hola mundo

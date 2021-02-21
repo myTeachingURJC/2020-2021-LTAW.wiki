@@ -74,13 +74,13 @@ contenido_3 = leer_fichero('fichero3.html');
 
 El acceso al **sistema de ficheros**, para leer o escribir un fichero es una **operación de entrada/salida**, y es una **operación lenta** en comparación con la velocidad con la que el procesador ejecuta instrucciones. En este código primero se lee el `fichero1.html`, y se queda esperando hasta que la operación se termina. Luego se pasa a la siguiente línea: leer el `fichero2.html`, y se queda esperando a que termine. Por último se lee el último fichero: `fichero3.html`
 
-(Dibujo: programación síncrona)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/nodejs-01.png)
 
-Con este paradigma de programa síncrona **tenemos garantizado el orden** en el que se ejecutan las operaciones. Así, en este ejemplo, sabemos que l**os ficheros se leen SIEMPRE en este orden**: fichero1.html, fichero2.html y fichero3.html
+Con este paradigma de programa síncrona **tenemos garantizado el orden** en el que se ejecutan las operaciones. Así, en este ejemplo, sabemos que **los ficheros se leen SIEMPRE en este orden**: `fichero1.html`, `fichero2.html` y `fichero3.html`
 
 Para **reducir los tiempos de espera**, en los que **NO se está ejecutando código** de nuestra aplicación, se utiliza el **paradigma asíncrono**. En vez de esperar a que termine una tarea, se pasa como **parámetro** una **función de retrollamada** (callback). Esta función se invoca automáticamente en cuanto la tarea ha terminado. El ejemplo de la **lectura de los 3 ficheros** se haría de forma asíncrona de la siguiente forma:
 
-```
+```node
 [...]
 Leer_fichero('fichero1.html', callback1)
 
@@ -94,7 +94,9 @@ imprimir_mensaje("Mensaje 1")
 
 Al ejecutarse la primera instrucción se está diciendo: "Comienza la lectura del fichero fichero1.html. Cuando termines, me avisas, ejecutando la función callback1". Tras ello se pasa a ejecutar la siguiente línea, donde se hace lo mismo: se comienza la operación de lectura de fichero2.html y se indica que al terminar se ejecute la función callback2. Y lo mismo con el último fichero
 
-La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora NO sabemos en qué orden se van a leer los ficheros. Tampoco sabríamos cuándo se va a imprimir el mensaje `Mensaje 1`
+(Dibujo)
+
+La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora NO sabemos en qué orden se van a leer los ficheros
 
 Esta podría ser un **posible orden** de ejecución:
 

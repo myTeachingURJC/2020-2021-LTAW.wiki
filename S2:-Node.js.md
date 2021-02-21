@@ -159,6 +159,8 @@ Los **ejemplos** se pueden probar directamente desde la **línea de comandos** d
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-01.gif)
 
+Desde ese terminal no hay más que escribir `node` seguido del nombre de nuestro programa
+
 ### Ejemplo 1: Hola mundo
 
 Este es el **programa hola mundo**, que imprime la cadena "Hola mundo" en la consola. Se han incluido los dos tipos de comentarios: de una línea y multilínea para recordar
@@ -174,8 +176,17 @@ Este es el **programa hola mundo**, que imprime la cadena "Hola mundo" en la con
 console.log("¡Hola Mundo!");
 ```
 
+Al ejecutarlo desde **vSCode** esto es lo que se obtiene:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-02.png)
 
+Y este es el **comando** usado en la terminal
+
+```bash
+ $ node ej-01-hello.js 
+¡Hola Mundo!
+$
+```
 
 ## TODO
 

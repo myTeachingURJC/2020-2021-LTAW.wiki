@@ -905,27 +905,6 @@ obijuan@corellia:~$
 
 Los textos que comienzan por `*` son información general. Con el símbolo `>` se indica que se trata del **mensaje de solicitud** y con `<` es el **mensaje de respuesta**. En la parte final aparece el contenido que hay en el cuerpo del mensaje de respuesta
 
-## TODO
-
-* Demo desde el tlf. móvil...
-
-
-
-## Ejercicios
-
-TODO
-
-### Ejercicio 1
-
-
-### Ejercicio 2
-
-### Ejercicio 3
-
-### Ejercicio 4
-
-### Ejercicio 5
-
 
 # Autor
 

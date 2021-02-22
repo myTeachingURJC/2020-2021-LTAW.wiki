@@ -8,7 +8,7 @@
   * Entender el funcionamiento de un servidor web
   * Repaso del protocolo HTTP
   * Repaso de Javascript
-  * Mi primer servidor web con Node
+  * Mi primer servidor web con Node.js
 
 ## Contenido
 

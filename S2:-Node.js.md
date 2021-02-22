@@ -652,7 +652,9 @@ En esta **animación** se muestra su funcionamiento:
 
 Una vez arrancado el servidor, no ocurre nada. Se queda a la espera de conexiones. Desde el navegador lanzamos una petición. Nos conectamos la URL: `http://127.0.0.1:8080/`, que significa: "Conéctate al puerto 8080 de tu propia máquina"
 
-Al hacerlo vemos la notificación en la consola del servidor: **Petición recibida!**. Sin embargo en el navegador no aparece nada. Se queda esperando a que llegue una respuesta. Transcurrido un tiempo aparecerá un mensaje indicando que no se ha recibido respuesta del servidor
+Al hacerlo vemos la notificación en la consola del servidor: **Petición recibida!**. Sin embargo en el navegador no aparece nada. Se queda esperando a que llegue una respuesta. Transcurrido un tiempo aparecerá un mensaje indicando que **NO** se ha recibido respuesta del servidor
+
+El servidor se detiene pulsando **Ctrl-c**
 
 ### Enviando peticiones con curl
 
@@ -670,7 +672,40 @@ El parámetro `-m 1` se usa para establecer un **tiemout de 1 segundo**. Si tran
 
 ### Servidor 2: Haciendo el código más compacto
 
- 
+Esta segundo versión sigue siendo un servidor nulo, que no responde, pero el código se ha mejorado. Se define la constante `PUERTO` al comienzo, para indicar el puerto usado para la escucha. Se añade un mensaje al final indicando que el servidor está activo y en qué puerto está escuchando
+
+El método `http.createServer()` permite pasar como parámetro la **función de retrollamada** de atención de las peticiones. La configuración del servidor para llamar a esta función al recibir el evento 'request' se hace internamente, por lo que lo podemos quitar del código
+
+La nueva versión del servidor queda así:
+
+```node
+const http = require('http');
+
+//-- Definir el puerto a utilizar
+const PUERTO = 8080;
+
+//-- Función de retrollamada de petición recibida
+function atender(req, res) {
+
+    //-- Indicamos que se ha recibido una petición
+    console.log("Petición recibida!");
+}
+
+//-- Crear el servidor. Se pasa como argumento la 
+//-- función de retrollamada. La función createServer()
+//-- la conecta con el evento 'request'
+const server = http.createServer(atender);
+
+//-- Activar el servidor: ¡Que empiece la fiesta!
+server.listen(PUERTO);
+
+console.log("Servidor activado. Escuchando en puerto: " + PUERTO);
+```
+Y en esta **animación** se muestra en funcionamiento. Usamos `curl` para lanzar las peticiones
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-03.gif)
+
+### Servidor 3: Definiendo el callback en createServer
 
 ## Analizando el protocolo http
 

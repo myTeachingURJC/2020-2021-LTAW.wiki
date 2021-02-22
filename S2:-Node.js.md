@@ -616,6 +616,44 @@ Ya tenemos **todas las herramientas** para construir **nuestros primeros servido
 
 ### Servidor 1: Detección de peticiones
 
+El servidor más básico lo denominamos **servidor Nulo**. No atiende a clientes, porque no devuelve mensajes de respuesta, pero nos notifica en la consola que los clientes se han conectado
+
+```node
+const http = require('http');
+
+//-- Crear el servidor
+const server = http.createServer();
+
+//-- Función de retrollamada de petición recibida
+//-- Cada vez que un cliente realiza una petición
+//-- Se llama a esta función
+function atender(req, res) {
+    //-- req: http.IncomingMessage: Mensaje de solicitud
+    //-- res: http.SercerResponse: Mensaje de respuesta (vacío)
+
+    //-- Indicamos que se ha recibido una petición
+    console.log("Petición recibida!");
+
+    //-- pero no enviamos respusta (todavía)
+}
+
+//-- Activar la función de retrollamada del servidor
+server.on('request', atender);
+
+//-- Activar el servidor. A la escucha de peitciones
+//-- en el puerto 8080
+server.listen(8080);
+```
+En esta **animación** se muestra su funcionamiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-01.gif)
+
+Una vez arrancado el servidor, no ocurre nada. Se queda a la espera de conexiones. Desde el navegador lanzamos una petición. Nos conectamos la URL: `http://127.0.0.1:8080/`, que significa: "Conéctate al puerto 8080 de tu propia máquina"
+
+Al hacerlo vemos la notificación en la consola del servidor: **Petición recibida!**. Sin embargo en el navegador no aparece nada. Se queda esperando a que llegue una respuesta. Transcurrido un tiempo aparecerá un mensaje indicando que no se ha recibido respuesta del servidor
+
+### Enviando peticiones con curl
+
 
 
 ## Analizando el protocolo http

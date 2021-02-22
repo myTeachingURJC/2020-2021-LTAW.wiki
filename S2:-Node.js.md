@@ -31,6 +31,7 @@
 * [Servidores web Hola mundo](#servidores-web-hola-mundo)
   * [Servidor 1: Detección de peticiones](#servidor-1-detecci%C3%B3n-de-peticiones)  
   * [Enviando peticiones con curl](#enviando-peticiones-con-curl)  
+  * [Servidor 2: Haciendo el código más compacto](#servidor-2-haciendo-el-c%C3%B3digo-m%C3%A1s-compacto)
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

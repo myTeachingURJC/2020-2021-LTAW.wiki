@@ -828,6 +828,10 @@ El funcionamiento es exactamente igual que el anterior, pero ahora estamos envia
 
 ## Analizando el protocolo http
 
+Ahora que ya tenemos un (cutre) **servidor web básico** funcionando, vamos a utilizar diferentes **herramientas** para analizar los **mensajes de petición** y **respuesta** generados. Lo podemos hacer de dos formas: por un lado usando las **herramientas del desarrollador web del navegador**, y por otro usando la **herramienta curl** en la consola
+
+### Herramientas del navegador para desarrolladores web 
+
 ## TODO
 
 * Demo desde el tlf. móvil...

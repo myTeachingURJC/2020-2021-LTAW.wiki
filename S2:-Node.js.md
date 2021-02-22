@@ -736,6 +736,41 @@ El **funcionamiento** es **exactamente igual** que en la versión anterior. A pa
 
 ### Servidor 4: Happy server: Enviando respuesta
 
+En esta versión del servidor incluiremos un **mensaje de respuesta**. Este servidor lo denominamos **Happy server** porque siempre devuelve una **respuesta OK**, a todo el mundo. Para el Happy server siempre todo está perfecto y su vida es maravillosa
+
+```node
+const http = require('http');
+
+//-- Definir el puerto a utilizar
+const PUERTO = 8080;
+
+//-- Crear el servidor
+const server = http.createServer((req, res) => {
+    
+  //-- Indicamos que se ha recibido una petición
+  console.log("Petición recibida!");
+
+  //-- Enviar una respuesta:. Siempre es la misma respuesta
+  //-- Con el método res.write() se escribe el mensaje en el 
+  //-- cuerpo de la respuesta
+  res.write("Soy el Happy server!!\n");
+
+  //-- Terminar la respuesta y enviarla
+  res.end();
+});
+
+//-- Activar el servidor: ¡Que empiece la fiesta!
+server.listen(PUERTO);
+
+console.log("Happy server activado!. Escuchando en puerto: " + PUERTO);
+```
+
+En la función de retrollamada, que ahora la definimos en los parámetros de createServer(), recibimos como **segundo parámetro** el **objeto res**, que es un **mensaje de respuesta vacío**. Usando el método `res.write()` añadimos un **texto** al cuerpo de la respuesta. Y con el método `res.end()` indicamos que ya hemos terminado el mensaje y queremos que se envíe
+
+El mensaje de respuesta de este servidor en realidad es incompleto: no hemos añadido cabeceras ni indicado el código de estado de la respuesta. Al invocar res.end() se completa la información por nosotros. Si no indicamos nada se asume que la respuesta es correcta
+
+En esta **animación** se muestra su funcionamiento. Ahora ya sí funciona correctamente la petición que realiza el **navegador**, y nos muestra el **mensaje recibido en la pantalla**
+
 TODO
 
 ## Analizando el protocolo http

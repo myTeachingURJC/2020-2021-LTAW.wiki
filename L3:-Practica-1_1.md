@@ -62,10 +62,15 @@ Una mejora que se propone es la siguiente:
 
 **Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **14.15.5**
 
-Una vez instalado comprueba que tienes la **versión correcta** y que se puede ejecutar bien desde el **terminal de VSCode**:
+Una vez instalado comprueba que tienes la **versión correcta** y que se puede ejecutar bien desde el **terminal de VSCode**. Abre el terminal en la carptea P1 (botón derecho, open in Integrated terminal) y ejecuta este comando:
 
+```
+node -v
+```
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L03/intro-02.png)
 
+Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 
 
 ## Actividades NO guiadas

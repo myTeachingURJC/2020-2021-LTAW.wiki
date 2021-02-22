@@ -32,6 +32,7 @@
   * [Servidor 1: Detección de peticiones](#servidor-1-detecci%C3%B3n-de-peticiones)  
   * [Enviando peticiones con curl](#enviando-peticiones-con-curl)  
   * [Servidor 2: Haciendo el código más compacto](#servidor-2-haciendo-el-c%C3%B3digo-m%C3%A1s-compacto)
+  * [Servidor 3: Definiendo el callback en createServer](#servidor-3-definiendo-el-callback-en-createserver)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

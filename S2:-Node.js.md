@@ -708,6 +708,31 @@ Y en esta **animación** se muestra en funcionamiento. Usamos `curl` para lanzar
 
 ### Servidor 3: Definiendo el callback en createServer
 
+El código se puede hacer todavía **más compacto**. La función **atender()** se puede **definir** directamente como **primer parámetro** en la llamada a `http.createServer()`. Esta forma de definir las funciones de callback es la que típicamente se usa en Javascript
+
+```node
+const http = require('http');
+
+//-- Definir el puerto a utilizar
+const PUERTO = 8080;
+
+//-- Crear el servidor. La función de retrollamada de
+//-- atención a las peticiones se define detnro de los
+//-- argumentos
+const server = http.createServer((req, res) => {
+    
+  //-- Indicamos que se ha recibido una petición
+  console.log("Petición recibida!");
+});
+
+//-- Activar el servidor: ¡Que empiece la fiesta!
+server.listen(PUERTO);
+
+console.log("Servidor activado. Escuchando en puerto: " + PUERTO);
+```
+
+El **funcionamiento** es **exactamente igual** que en la versión anterior. A partir de ahora **siempre** definiremos las **funciones de retrollamada** de esta forma
+
 ## Analizando el protocolo http
 
 ## TODO

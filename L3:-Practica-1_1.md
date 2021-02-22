@@ -72,25 +72,43 @@ node -v
 
 Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 
-
 ## Actividades NO guiadas
 
-Ya tienes todo lo necesario para **completar la página principal** de tu wiki. Lee las especificaciones. Entiéndelas y ponte a trabajar
+Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicas y aprender node.js se sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carptea P1/S2**
+
+### Ejercicio 1: Javascript
+
+Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
+
+### Ejercicio 2: Temporizadores
+
+Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
+
+### Ejercicio 3: Servidores web Hola mundo
+
+Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
+
+Cuando llegues al servidor 5, pruébalo también desde el teléfono móvil
+
+### Ejercicio 4: Analiza los mensajes de solicitud y respuesta http
+
+Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la herramienta Network del navegador
 
 ## Resumen de tareas a realizar
 
-- [ ] Crear una **wiki** en tu repositorio **2020-2021-LTAW-Practias**
-- [ ] Haz un borrador de la página principal con todo lo que debe tener (según las especificaciones)
-- [ ] Haz los ejemplos de esta sesión para aprender a manejar la wiki
-- [ ] ¡Haz la wiki!
+- [ ] Instala node 14.5.5
+- [ ] Prueba los ejemplos de repaso de javascript
+- [ ] Prueba el ejemplo del temporizador
+- [ ] Prueba los ejemplos de servidores web, desde el 1 hasta el 5
+- [ ] Usa la herramienta Network del navegador
 
 ## Conclusiones
 
-Tras finalizar la práctica P0, deberías saber lo siguiente:
+Tras finalizar la práctica P1-1, deberías saber lo siguiente:
 
-* Crear una wiki desde cero, asociada a tu repositorio
-* Saber hacer documentos con markdown
-* Manejo más fluido de VSCode para subir ficheros a tu repositorio
+* Ejecutar programas en nodejs
+* Entender el servidor web básico (servidor-5)
+* Saber analizar las peticiones y respuestas usando la herramienta network del navegador
 
 # Autores
 

@@ -838,8 +838,7 @@ También lo puedes ver desde la **línea de comandos** usando `ifconfig` o `ip a
 
 Desde el **navegador** del **teléfono móvil** debes poner tu dirección IP y el puerto al que conectarse. En mi caso es: `192.168.1.64:8080`
 
-
-
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-03.png)
 
 ## Analizando el protocolo http
 

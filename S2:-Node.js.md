@@ -733,6 +733,10 @@ console.log("Servidor activado. Escuchando en puerto: " + PUERTO);
 
 El **funcionamiento** es **exactamente igual** que en la versión anterior. A partir de ahora **siempre** definiremos las **funciones de retrollamada** de esta forma
 
+### Servidor 4: Happy server: Enviando respuesta
+
+TODO
+
 ## Analizando el protocolo http
 
 ## TODO

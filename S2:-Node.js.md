@@ -825,13 +825,84 @@ server.listen(PUERTO);
 console.log("Happy server activado!. Escuchando en puerto: " + PUERTO);
 ```
 
-El funcionamiento es exactamente igual que el anterior, pero ahora estamos enviando la cabecera `Content-Type`. En el siguiente apartado veremos las **herramientas** para analizar el protocolo HTTP
+El funcionamiento es exactamente igual que el anterior, pero ahora estamos enviando la cabecera `Content-Type`. 
+
+También podemos hacer pruebas accediendo al **servidor web** desde **otro dispositivo**, como por ejemplo nuestro **teléfono móvil**. Para ello necesitamos conocer la **dirección IP** de nuestro ordenador, y asegurarnos que el móvil está conectado por wifi a nuestra misma red de casa
+
+Desde ubuntu puedes ver tu IP desde el menú de configuración general (Settings), en la opción de **Network**. Pincha en el **icono del engranaje** situado en la parte derecha de tu **interfaz de red** (en mi caso es PC Ethernet porque estoy conectado por cable)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-02.png)
+
+También lo puedes ver desde la **línea de comandos** usando `ifconfig` o `ip address`
+
+Desde el **navegador** del **teléfono móvil** debes poner tu dirección IP y el puerto al que conectarse. En mi caso es: `192.168.1.64:8080`
+
+
+
 
 ## Analizando el protocolo http
 
 Ahora que ya tenemos un (cutre) **servidor web básico** funcionando, vamos a utilizar diferentes **herramientas** para analizar los **mensajes de petición** y **respuesta** generados. Lo podemos hacer de dos formas: por un lado usando las **herramientas del desarrollador web del navegador**, y por otro usando la **herramienta curl** en la consola
 
 ### Herramientas del navegador para desarrolladores web 
+
+Todos los navegadores tienen herramientas para **desarrollar aplicaciones web** y **encontrar los errores**. Para **analizar** los **mensajes HTTP** intercambiados entre el cliente y el servidor vamos a utilizar la **herramienta Network** de Fireforx
+
+Partimos del *servidor web lanzado** (servidor 5). Desde el navegador nos conectamos a la URL: `http://127.0.0.1:8080/`. Accdedemos a la **herramienta Network** a través del menú de la esquina superior derecha, y luego vamos a **Web developer**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-01.png)
+
+Ahí pinchamos en **Network**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-02.png)
+
+Nos aparece la herramienta de **Network**, que inicialmente no tiene información. Activamos la casilla **Disable Cache** para **deshabilitar la caché** y que todas las peticiones se realicen al servidor (de lo contrario no las hace porque ya tiene la información previamente almacenada)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-03.png)
+
+Iniciamos la captura **recargando** la página. Nos aparece la información sobre las peticiones. Se han realizado en total **2 peticiones**. El número lo vemos en la parte inferior izquieda
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-04.png)
+
+Las peticiones nos aparecen ordenadas por filas. En la primera fila está la petición que hemos hecho nosotros. Se está solicitando el recurso principal `/` al servidor web situado en `127.0.0.1:8080`. En la parte izquierda vemos que el resultado de esta petición es correcta (OK, código 200). También vemos que el tipo de datos de la respuesta es **plain** (que significa texto plano)
+
+Si pinchamos en la primera fila obtenemos **más información** sobre los mensajes:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-05.png)
+
+Por defecto se abre en la pestaña **Headers**. Vemos que se trata del **método GET**. También vemos las **cabeceras** tanto de la respuesta como de la solicitud. Pinchando en GET podemos desplegarlo y obtener más información. Y pichando en **RAW** vemos las cabeceras tal cual son, sin procesar. Esto es muy útil para entender el protocolo HTTP y ver exactametne qué cabeceras envía el navegador y cuáles nuestro servidor
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-06.png)
+
+En las cabeceras del mensaje de respuesta vemos la que hemos activamo: `Content-Type`, y comprobamos que efectivamente tiene el tipo `text/plain`
+
+### Usando la herramienta curl en la línea de comandos
+
+Con la herramienta **Curl** también podemos ver las cabeceras de los mensajes. No hay más que pasar el **parámetro -v**:
+
+```bash
+$ curl -vv  'http://localhost:8080/' 
+*   Trying 127.0.0.1:8080...
+* TCP_NODELAY set
+* Connected to localhost (127.0.0.1) port 8080 (#0)
+> GET / HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.68.0
+> Accept: */*
+> 
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 200 OK
+< Content-Type: text/plain
+< Date: Mon, 22 Feb 2021 06:04:59 GMT
+< Connection: keep-alive
+< Transfer-Encoding: chunked
+< 
+Soy el Happy server!!
+* Connection #0 to host localhost left intact
+obijuan@corellia:~$
+```
+
+Los textos que comienzan por `*` son información general. Con el símbolo `>` se indica que se trata del **mensaje de solicitud** y con `<` es el **mensaje de respuesta**. En la parte final aparece el contenido que hay en el cuerpo del mensaje de respuesta
 
 ## TODO
 

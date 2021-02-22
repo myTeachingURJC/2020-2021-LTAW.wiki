@@ -15,6 +15,7 @@
 * [Práctica 1 (ESPECIFICACIONES)](#pr%C3%A1ctica-1-especificaciones)  
   * [Servidor web](#servidor-web)  
   * [Front-end](#front-end)  
+  * [Mejoras](#mejoras)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)

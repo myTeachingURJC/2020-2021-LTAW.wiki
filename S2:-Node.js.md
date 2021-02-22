@@ -596,9 +596,15 @@ En la versión más básica de **atender()** simplemente escribimos un **mensaje
 
 ### Configurar la función de retrollamada
 
-TODO
+Cuando se produce una **petición del cliente** se emite el evento 'request'. Mediante esta línea se **configura el servidor** para que llame a la función **atender()** cada vez que se produce este evento
+
+```node
+//-- Activar la función de retrollamada del servidor
+server.on('request', atender);
+```
 
 ### Activar el servidor: Listen
+
 
 ## Servidores web hola mundo
 

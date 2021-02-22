@@ -613,7 +613,7 @@ server.listen(8080);
 
 ## Servidores web hola mundo
 
-Ya tenemos **todas las herramientas** para construir **nuestros primeros servidores**, empezando por el más básico. Comenzaremos por uno que simplemente **escucha peticiones** y lo **notifica en la consola**, pero todavía no responde al cliente
+Ya tenemos **todas las herramientas** para construir **nuestros primeros servidores**, empezando por el más básico. Comenzaremos por uno que simplemente **escucha peticiones** y lo **notifica en la consola**, pero todavía no responde al cliente. Este servidor lo iremos **mejorando** prograsivamente en las siguiente versiones
 
 ### Servidor 1: Detección de peticiones
 
@@ -655,7 +655,21 @@ Al hacerlo vemos la notificación en la consola del servidor: **Petición recibi
 
 ### Enviando peticiones con curl
 
+En Linux tenemos la herramienta [curl](https://curl.se/) para realizar **peticiones desde la línea de comandos** y comprobar servidores web. Es especialmente útil para **automatizar** la prueba de servidores
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-02.gif)
+
+El comando que se está ejecutando es este:
+
+```bash
+curl -m 1 127.0.0.1:8080
+```
+
+El parámetro `-m 1` se usa para establecer un **tiemout de 1 segundo**. Si transcurrido un segundo no se obtiene respuesta, curl termina
+
+### Servidor 2: Haciendo el código más compacto
+
+ 
 
 ## Analizando el protocolo http
 

@@ -26,6 +26,7 @@
 
 ## Introducción
 
+En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) y la del **navegador** (front-end). El objetivo de esta práctica será hacer la **aplicación web **de una **tienda básica**, que integre estas dos partes. Aunque nos centraremos en **aprender node.js** e implementar el **servidor web**, también tendrás que desarrollar la parte del front-end, que ya conoces de la asignatura de CSAAI 
 
 ## Actividades NO guiadas
 

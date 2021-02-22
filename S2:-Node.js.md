@@ -34,6 +34,7 @@
   * [Servidor 2: Haciendo el código más compacto](#servidor-2-haciendo-el-c%C3%B3digo-m%C3%A1s-compacto)
   * [Servidor 3: Definiendo el callback en createServer](#servidor-3-definiendo-el-callback-en-createserver)  
   * [Servidor 4: Happy Server. Enviando respuesta](#servidor-4-happy-server-enviando-respuesta)  
+  * [Servidor 5: Happy Server. Añadiendo cabeceras](#servidor-5-happy-server-a%C3%B1adiendo-cabeceras)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

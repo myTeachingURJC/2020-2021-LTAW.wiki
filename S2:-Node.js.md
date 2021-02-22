@@ -30,6 +30,7 @@
   * [Activar el servidor: Listen](#activar-el-servidor-listen)  
 * [Servidores web Hola mundo](#servidores-web-hola-mundo)
   * [Servidor 1: Detección de peticiones](#servidor-1-detecci%C3%B3n-de-peticiones)  
+  * [Enviando peticiones con curl](#enviando-peticiones-con-curl)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

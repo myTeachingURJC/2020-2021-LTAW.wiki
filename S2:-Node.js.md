@@ -778,7 +778,52 @@ Cuando el servidor está lanzado y realizamos la petición, aparece el mensaje q
 
 ### Servidor 5: Happy server: Añadiendo cabeceras
 
-TODO
+El servidor anterior funciona correctamente porque por **defecto** el **tipo de datos** esperado en el **cuerpo**, si no se indica otra cosa es **texto plano** (text/plain)
+
+Mediante la cabecera `Content-Type` indicamos el tipo del cuerpo. Los valores típicos son los siguientes:
+
+* `text/plain`: Texto plano. Valor por defecto
+* `text/html`: Texto HTML
+* `text/css`: Hoja de estilo
+* `image/jpeg`: Imagen en formato jpeg
+* `image/png`: Imagen en formato png
+
+Se trata de valores que están **estandarizados**. Se conocen como [Tipos MIME](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
+
+Para **establecer el valor** de una **cabecera** usamos el método **setHeader()**. En nuestro Happy server, como estamos devolviendo texto plano, le daremos el valor `text/plain`
+
+Así es como nos queda el servidor
+
+```node
+const http = require('http');
+
+//-- Definir el puerto a utilizar
+const PUERTO = 8080;
+
+//-- Crear el servidor
+const server = http.createServer((req, res) => {
+    
+  //-- Indicamos que se ha recibido una petición
+  console.log("Petición recibida!");
+
+  //-- Cabecera que indica el tipo de datos del
+  //-- cuerpo de la respuesta: Texto plano
+  res.setHeader('Content-Type', 'text/plain');
+
+  //-- Mensaje del cuerpo
+  res.write("Soy el Happy server!!\n");
+
+  //-- Terminar la respuesta y enviarla
+  res.end();
+});
+
+//-- Activar el servidor: ¡Que empiece la fiesta!
+server.listen(PUERTO);
+
+console.log("Happy server activado!. Escuchando en puerto: " + PUERTO);
+```
+
+El funcionamiento es exactamente igual que el anterior, pero ahora estamos enviando la cabecera `Content-Type`. En el siguiente apartado veremos las **herramientas** para analizar el protocolo HTTP
 
 ## Analizando el protocolo http
 

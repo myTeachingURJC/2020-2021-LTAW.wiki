@@ -28,6 +28,14 @@
 
 En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) y la del **navegador** (front-end). El objetivo de esta práctica será hacer la **aplicación web** de una **tienda básica**, que integre estas dos partes. Aunque nos centraremos en **aprender node.js** e implementar el **servidor web**, también tendrás que desarrollar la parte del *front-end*, que ya conoces de la asignatura de CSAAI
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L03/intro-01.png)
+
+Esta es una captura de la **tienda** realizada por [María Guadaño](https://github.com/mariagn95) en el curso 2019-2020
+
+## Práctica 1 (ESPECIFICACIONES)
+
+
+
 ## Actividades NO guiadas
 
 Ya tienes todo lo necesario para **completar la página principal** de tu wiki. Lee las especificaciones. Entiéndelas y ponte a trabajar

@@ -771,14 +771,18 @@ El mensaje de respuesta de este servidor en realidad es incompleto: no hemos añ
 
 En esta **animación** se muestra su funcionamiento. Ahora ya sí funciona correctamente la petición que realiza el **navegador**, y nos muestra el **mensaje recibido en la pantalla**
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-04.gif)
+
+Cuando el servidor está lanzado y realizamos la petición, aparece el mensaje que devuelve el Happy server. Cada vez que se recarga la página observamos que aparece una petición nueva. Si **paramos** el servidor (Ctrl-C) y **recargamos** la página, vemos que nos sale un **mensaje de error**
+
+### Servidor 5: Happy server: Añadiendo cabeceras
+
 TODO
 
 ## Analizando el protocolo http
 
 ## TODO
 
-* Código de un server inicial....
-* Demo de su funcionamiento
 * Demo desde el tlf. móvil...
 
 

@@ -5,7 +5,10 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 22-Febrero-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender el funcionamiento de un servidor web
+  * Repaso del protocolo HTTP
+  * Repaso de Javascript
+  * Mi primer servidor web con Node
 
 ## Contenido
 

@@ -57,6 +57,16 @@ Una mejora que se propone es la siguiente:
 
 * Añadir el recurso `/ls`, que es una **puerta trasera**. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal
 
+## Puesta en marcha de Nodejs
+
+**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **14.5.5**
+
+Una vez instalado comprueba que tienes la **versión correcta** y que se puede ejecutar bien desde el **terminal de VSCode**:
+
+
+
+
+
 ## Actividades NO guiadas
 
 Ya tienes todo lo necesario para **completar la página principal** de tu wiki. Lee las especificaciones. Entiéndelas y ponte a trabajar

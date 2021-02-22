@@ -606,6 +606,13 @@ server.on('request', atender);
 
 ### Activar el servidor: Listen
 
+El último paso es **activar el servidor **para que quede a la **eschuca** en el puerto indicado. Esto se hace con el método **listen()**
+
+```node
+//-- Activar el servidor. A la escucha de peitciones
+//-- en el puerto 8080
+server.listen(8080);
+```
 
 ## Servidores web hola mundo
 

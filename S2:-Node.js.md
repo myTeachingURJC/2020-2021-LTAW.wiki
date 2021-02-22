@@ -29,6 +29,7 @@
   * [Configurar la función de retrollamada del servidor](#configurar-la-funci%C3%B3n-de-retrollamada)  
   * [Activar el servidor: Listen](#activar-el-servidor-listen)  
 * [Servidores web Hola mundo](#servidores-web-hola-mundo)
+  * [Servidor 1: Detección de peticiones](#servidor-1-detecci%C3%B3n-de-peticiones)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

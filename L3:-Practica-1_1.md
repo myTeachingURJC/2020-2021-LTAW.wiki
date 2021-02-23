@@ -64,13 +64,13 @@ Una mejora que se propone es la siguiente:
 
 Desde **Ubuntu 20.04** lo puedes instalar con los siguientes comandos:
 
-* Instala la curl:
+* Instalar *curl*:
 
 ```
 sudo apt install curl
 ```
 
-* Instala Nodejs:
+* Instala *Nodejs*:
 
 ```
 curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -

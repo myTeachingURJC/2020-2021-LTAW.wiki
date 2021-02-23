@@ -62,6 +62,23 @@ Una mejora que se propone es la siguiente:
 
 **Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **14.15.5**
 
+Desde **Ubuntu 20.04** lo puedes instalar con los siguientes comandos:
+
+* Instala la curl:
+
+```
+sudo apt install curl
+```
+
+* Instala Nodejs:
+
+```
+curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+Esto se bajará el **script de configuración** y te instalará la **última vesión estable**
+
 Una vez instalado comprueba que tienes la **versión correcta** y que se puede ejecutar bien desde el **terminal de VSCode**. Abre el terminal en la carptea P1 (botón derecho, open in Integrated terminal) y ejecuta este comando:
 
 ```

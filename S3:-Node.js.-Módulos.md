@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Módulo http](#m%C3%B3dulo-http)  
+  * [Mensajes de solicitud](#mensajes-de-solicitud)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

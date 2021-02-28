@@ -47,6 +47,8 @@ El **recurso** es el **identificador** que le llega al servidor en la primera l�
 
 La última parte es opcional y se denomina **fragmento**. Se usa para denotar una **parte dentro del recurso principal** pedido. Típicamente se usa para referirse a los diferentes **apartados** de una página web. El fragmento **NO es parte del recurso**, por lo que **NO se le pasa al servidor** en el mensaje de solicitud de http. El fragmento **sólo lo utiliza el navegador**
 
+### Ejemplos de URL
+
 TODO
 
 https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http

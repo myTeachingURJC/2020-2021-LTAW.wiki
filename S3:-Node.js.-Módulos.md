@@ -122,6 +122,10 @@ console.log("Ejemplo 1. Happy Server listo!. Escuchando en puerto: " + PUERTO);
 
 TODO
 
+(Enviar petición con curl)  
+(Mostrar pantallazos del funcionamienot... o tal vez animaciones...)  
+(Comentar sobre el recurso: ejemplo de petición en la que se pide otro recurso....)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

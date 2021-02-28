@@ -122,7 +122,13 @@ En ete ejemplo se está **construyendo una URL** con muchos campos. Un vez cread
 
 ### Métodos de acceso al objeto URL
 
+Una vez que tenemos un **objeto url**, accedemos a todos sus campos de la manera indicada en este figura
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-06.svg)
+
 TODO
+
+(Programa ejemplo)
 
 ## Módulo HTTP
 

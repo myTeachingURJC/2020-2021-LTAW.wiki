@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Módulo URL](#m%C3%B3dulo-url)  
-* [Módulo http](#m%C3%B3dulo-http)  
+* [Módulo http](#m%C3%B3dulo-HTTP)  
   * [Mensajes de solicitud](#mensajes-de-solicitud)  
     * [Ejemplo 1: Servidor que muestra el mensaje de solicitud](#ejemplo-1-servidor-que-muestra-el-mensaje-de-solicitud)
   * [Mensaje de respuesta](#mensajes-de-respuesta)  
@@ -54,7 +54,7 @@ https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2pu
 
 https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4
 
-## Módulo http
+## Módulo HTTP
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**
 

@@ -48,6 +48,8 @@ El acceso a cada parte se realiza mediante estos métodos:
 * **req.headers**: Objeto que contiene todas las cabeceras. Se accede al valor de las cabeceras usando su nombre:
   * `req.headers[Nombre];`
 
+Los datos del cuerpo llegan a través de un [stream de entrada](https://nodejs.org/docs/latest-v14.x/api/stream.html#stream_stream). Los streams son objetos de node.js que nos permite enviar y recibir datos.
+
 TODO
 
 # Autor

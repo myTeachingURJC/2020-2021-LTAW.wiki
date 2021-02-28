@@ -46,7 +46,7 @@ El acceso a cada parte se realiza mediante estos métodos:
 * **req.url**: El nombre del recurso solicitudad. El símbolo "/" significa el recurso raiz
 * **req.httpVersion**: Versión del protocolo HTTP usado por el cliente
 * **req.headers**: Objeto que contiene todas las cabeceras. Se accede al valor de las cabeceras usando su nombre:
-  > req.headers[Nombre]
+  * `req.headers[Nombre];`
 
 TODO
 

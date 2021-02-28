@@ -137,6 +137,15 @@ Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [htt
 
 TODO
 
+(Hacer un ejemplo danto valores a todos los campos)  
+(Ejemplo: Servidor que devuelve siempre código de error)  
+(Ejemplo: Generación de páginas HTML directamente, sin acceso a ficheros)  
+(Ejemplo: Pagina principal y página de error)  
+
+## Módulo fs
+
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

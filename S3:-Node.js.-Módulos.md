@@ -103,6 +103,25 @@ El recurso es **Mágico-Velocidad-Originario-Estándar-Durable/dp/B07F6Y99KJ/ref
 * **qid**
 * **sr**
 
+### Creando un objeto URL
+
+Los objetos URL los creamos con la instrucción **new URL(String)**, siendo String todos los caracteres de la URL. No hace falta incluir nada explícitamente, ya que la clase URL es visible directamente
+
+```node
+//-- Construir un objeto URL
+const myURL = new URL('https://sub.example.com:8080/p/a/t/h?query1=string1&query2=string2#hash');
+
+//-- Imprimir el objeto URL para ver todas sus partes
+console.log(myURL); 
+```
+En ete ejemplo se está **construyendo una URL** con muchos campos. Un vez creado el objeto myURL se imprime en la consola y esto es lo que aparece:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-05.png)
+
+### Métodos de acceso al objeto URL
+
+TODO
+
 ## Módulo HTTP
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**

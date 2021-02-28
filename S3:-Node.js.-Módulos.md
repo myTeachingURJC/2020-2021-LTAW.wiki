@@ -40,7 +40,7 @@ Los **mensajes de solicitud** son **objetos** que pertenecen a la **clase** [htt
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
 
-El acceso a cada parte se realiza mediante estos métodos:
+El **acceso** a cada parte del mensaje se realiza mediante estos **métodos**:
 
 * **req.method**: El tipo de solicitud: "GET, POST, HEAD..."
 * **req.url**: El nombre del recurso solicitudad. El símbolo "/" significa el recurso raiz
@@ -49,6 +49,15 @@ El acceso a cada parte se realiza mediante estos métodos:
   * `req.headers[Nombre];`
 
 Los datos del cuerpo llegan a través de un [stream de entrada](https://nodejs.org/docs/latest-v14.x/api/stream.html#stream_stream). Los streams son objetos de node.js que nos permite enviar y recibir datos.
+
+El **evento 'data'** se activa cuando hay datos pendientes de leer del cuerpo. Cuando ya se han leido dodos los datos del cuerpo, o bien se trata de un cuerpo sin datos, se activa el evento **'end'**
+
+Utilizaremos la funciones de retrollamadas que se ejecutarán, si es necesario, cuando ocurran esos eventos:
+
+* `req.on('data', callback1)`: Se llama a la función de retrollamada cuando hay datos disponibles en el cuerpo para ser leidos
+* `req.on('end', callback2)`: Se llama a la función de retrollamada cuando se ha terminado de leer el mensaje de solicitud completo: no hay más datos en el cuerpo
+
+
 
 TODO
 

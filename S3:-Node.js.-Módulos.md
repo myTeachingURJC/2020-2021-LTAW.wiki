@@ -82,19 +82,26 @@ El recurso del enlace es **/watch**, al que se le pasan **3 parámetros** en la 
 * **t**: Tiempo en segundos por donde empezar a reproducirlo
 * **v**: Identificador del vídeo
 
+La búsqueda son todos los caracteres que hay a continuación del carácter `?`. Los parámetros están separados entre ellos por el carácter `&`
 
 * **Ejemplo 3**
 
+Este es un ejemplo de una URL de Amazon: [Cubo de Rubik en amazon](https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4)
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-04.png)
 
-E
+La URL completa es muy larga:  
 
-TODO
-
-
-https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo
-
+```
 https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4
+```
+El recurso es **Mágico-Velocidad-Originario-Estándar-Durable/dp/B07F6Y99KJ/ref=sr_1_4**. Se le pasan **5 parámetros**:
+
+* **__mk_es_ES**
+* **dchild**
+* **keywords=rubik**
+* **qid**
+* **sr**
 
 ## Módulo HTTP
 

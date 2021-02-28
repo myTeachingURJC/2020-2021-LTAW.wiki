@@ -131,7 +131,7 @@ TODO
 
 Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-res-01.svg)
 
 **Añadimos información** al mensaje de respuesta con estos **métodos**: 
 

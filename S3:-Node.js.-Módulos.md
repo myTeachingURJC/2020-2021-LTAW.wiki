@@ -51,6 +51,10 @@ La última parte es opcional y se denomina **fragmento**. Se usa para denotar un
 
 ### Ejemplos de URL
 
+Vamos a ver algunos ejemplos URLs que tienen todos estos campos. Las URLS cambian ligeramente cuando las muestra el **navegador** en la barra superior: Los **caracteres unicode** se muestran (acentos, letra ñ, etc...) y el **protocolo** de la parte inicial **se elimina**
+
+(Ejemplo 1)
+
 TODO
 
 https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http

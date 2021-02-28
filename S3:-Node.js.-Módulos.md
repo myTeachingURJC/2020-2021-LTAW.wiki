@@ -23,6 +23,15 @@
 
 TODO
 
+## Módulo URL
+
+El [módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html) contiene **utilidades** para trabajar con **URLs**. Para utilizar este módulo hay que importarlo de la siguiente manera:
+
+```node
+const url = require('url');
+```
+Sin embargo, el **objeto URL** es visible desde nuestros programas sin necesidad de importar nada
+
 ## Módulo http
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**
@@ -142,7 +151,6 @@ TODO
 (Ejemplo: Generación de páginas HTML directamente, sin acceso a ficheros)  
 (Ejemplo: Pagina principal y página de error)  
 
-## Módulo URL
 
 TODO
 

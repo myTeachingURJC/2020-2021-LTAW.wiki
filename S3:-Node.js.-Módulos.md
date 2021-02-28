@@ -33,6 +33,27 @@ const url = require('url');
 ```
 Sin embargo, el **objeto URL** es visible desde nuestros programas sin necesidad de importar nada
 
+### Estructura de una URL
+
+Una URL está formada por la **unión** de diferentes **campos**. En esta figura se muestra una URL de ejemplo y el nombre que reciben los campos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/url-01.svg)
+
+Se denomina **origen** a la primera parte de la URL, que comprende el protocolo, el nombre de la máquina y el puerto. A continuación viene el **recurso** y después el **fragmento**
+
+El **recurso** es el **identificador** que le llega al servidor en la primera línea del **mensaje de solicitud** del protocolo **http**. A su vez está formado por diferentes **elementos**, que deben ser **analizador** en el servidor
+  * **Ruta** (o pathname): Es la parte comprendida desde el principio del recurso (el carácter `/` inicial) y el carácter `?` (si lo hubiese). Identifica al recurso al que se quiere acceder
+  * **Búsqueda** (Query): Es la cadena que va a continuación del carácter `?`. Es opcional, e indica expresiones para que el servidor realice búsquedas. Las búsquedas a su vez están formadas por **asignaciones de valores** a **parámetros** separados por el carácter `&`. En el ejemplo mostrado en la figura se están buscando en la tienda **artículos** que son **pen drives** y con un **color blanco**
+
+La última parte es opcional y se denomina **fragmento**. Se usa para denotar una **parte dentro del recurso principal** pedido. Típicamente se usa para referirse a los diferentes **apartados** de una página web. El fragmento **NO es parte del recurso**, por lo que **NO se le pasa al servidor** en el mensaje de solicitud de http. El fragmento **sólo lo utiliza el navegador**
+
+TODO
+
+https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
+https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo
+
+https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4
+
 ## Módulo http
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**

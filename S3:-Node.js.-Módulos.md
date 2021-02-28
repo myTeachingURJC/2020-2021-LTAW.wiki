@@ -126,6 +126,9 @@ TODO
 (Mostrar pantallazos del funcionamienot... o tal vez animaciones...)  
 (Comentar sobre el recurso: ejemplo de petición en la que se pide otro recurso....)
 
+### Mensajes de respuesta
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

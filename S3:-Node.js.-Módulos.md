@@ -28,7 +28,7 @@ TODO
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**
 
 * [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage): Para trabajar con los **mensajes de solicitud** del prototoclo **http**
-* [http.ServerResponse](http.ServerResponse): Para trabajar con los **mensajes de respuesta** del protocolo **http**
+* [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse): Para trabajar con los **mensajes de respuesta** del protocolo **http**
 
 Para **acceder** a todos los elementos del módulo http, utilizamos esta línea al comienzo de nuestro programas en node.js:
 
@@ -129,7 +129,7 @@ TODO
 
 ### Mensajes de respuesta
 
-Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
+Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
 

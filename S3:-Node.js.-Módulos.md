@@ -129,7 +129,7 @@ TODO
 
 ### Mensajes de respuesta
 
-Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/http.ServerResponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
+Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
 

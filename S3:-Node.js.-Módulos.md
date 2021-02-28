@@ -129,12 +129,13 @@ TODO
 
 ### Mensajes de respuesta
 
-Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage). Al recibir un **mensaje de solicitud**, el **módulo http** nos da **acceso al objeto** que contiene el mensaje. Tìpicamente este objeto los llamamos **req**
+Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/http.ServerResponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
 
-El **acceso** a cada parte del mensaje se realiza mediante estos **métodos**:
+**Añadimos información** al mensaje de respuesta con estos **métodos**: 
 
+TODO
 
 # Autor
 

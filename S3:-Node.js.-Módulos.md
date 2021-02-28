@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/Portada/Portada.png)
 
 # Sesión 3: Node.js. Módulos
 

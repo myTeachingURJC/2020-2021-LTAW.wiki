@@ -53,11 +53,21 @@ La última parte es opcional y se denomina **fragmento**. Se usa para denotar un
 
 Vamos a ver algunos ejemplos URLs que tienen todos estos campos. Las URLS cambian ligeramente cuando las muestra el **navegador** en la barra superior: Los **caracteres unicode** se muestran (acentos, letra ñ, etc...) y el **protocolo** de la parte inicial **se elimina**
 
-(Ejemplo 1)
+Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http) de esta página
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-02.png)
+
+La URL completa es esta:
+
+```
+https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
+```
+
+E
 
 TODO
 
-https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
+
 https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo
 
 https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4

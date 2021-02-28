@@ -53,6 +53,8 @@ La última parte es opcional y se denomina **fragmento**. Se usa para denotar un
 
 Vamos a ver algunos ejemplos URLs que tienen todos estos campos. Las URLS cambian ligeramente cuando las muestra el **navegador** en la barra superior: Los **caracteres unicode** se muestran (acentos, letra ñ, etc...) y el **protocolo** de la parte inicial **se elimina**
 
+* **Ejemplo 1**
+
 Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http) de esta página
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-02.png)
@@ -62,6 +64,27 @@ La URL completa es esta:
 ```
 https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
 ```
+
+* **Ejemplo 2**
+
+Esta otra URL es un enlace a un [Vídeo de Youtube](https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-03.png)
+
+La URL completa es esta
+
+```
+https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo
+```
+El recurso del enlace es **/watch**, al que se le pasan **3 parámetros** en la búsqueda
+
+* **list**: Identificador de la lista de reproducción donde está este vídeo
+* **t**: Tiempo en segundos por donde empezar a reproducirlo
+* **v**: Identificador del vídeo
+
+* **Ejemplo 3**
+
+
 
 E
 

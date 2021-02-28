@@ -39,7 +39,7 @@ Sin embargo, el **objeto URL** es visible desde nuestros programas sin necesidad
 
 Una URL está formada por la **unión** de diferentes **campos**. En esta figura se muestra una URL de ejemplo y el nombre que reciben los campos
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/url-01.svg)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-01.svg)
 
 Se denomina **origen** a la primera parte de la URL, que comprende el protocolo, el nombre de la máquina y el puerto. A continuación viene el **recurso** y después el **fragmento**
 
@@ -79,7 +79,7 @@ const http = require('http');
 
 Los **mensajes de solicitud** son **objetos** que pertenecen a la **clase** [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage). Al recibir un **mensaje de solicitud**, el **módulo http** nos da **acceso al objeto** que contiene el mensaje. Tìpicamente este objeto los llamamos **req**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-req-01.svg)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-req-01.svg)
 
 El **acceso** a cada parte del mensaje se realiza mediante estos **métodos**:
 
@@ -170,7 +170,7 @@ TODO
 
 Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/http-res-01.svg)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-res-01.svg)
 
 **Añadimos información** al mensaje de respuesta con estos **métodos**: 
 

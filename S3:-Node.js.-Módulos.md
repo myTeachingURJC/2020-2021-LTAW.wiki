@@ -27,6 +27,15 @@ El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) 
 * [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage): Para trabajar con los **mensajes de solicitud** del prototoclo **http**
 * [http.ServerResponse](http.ServerResponse): Para trabajar con los **mensajes de respuesta** del protocolo **http**
 
+Para **acceder** a todos los elementos del módulo http, utilizamos esta línea al comienzo de nuestro programas en node.js:
+
+```node
+const http = require('http');
+```
+
+### Mensajes de solicitud
+
+TODO
 
 # Autor
 

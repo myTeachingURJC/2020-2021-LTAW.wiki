@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Módulo URL](#m%C3%B3dulo-url)  
-* [Módulo http](#m%C3%B3dulo-HTTP)  
+* [Módulo HTTP](#m%C3%B3dulo-HTTP)  
   * [Mensajes de solicitud](#mensajes-de-solicitud)  
     * [Ejemplo 1: Servidor que muestra el mensaje de solicitud](#ejemplo-1-servidor-que-muestra-el-mensaje-de-solicitud)
   * [Mensaje de respuesta](#mensajes-de-respuesta)  

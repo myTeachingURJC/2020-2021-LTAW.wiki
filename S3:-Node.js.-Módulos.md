@@ -719,6 +719,60 @@ Al ser una **lectura asíncrona**, ahora el **orden de los mensajes** de la cons
 
 Cuando el **sistema de ficheros ha terminado** de leer fich1.txt, llama a la función de **callback** e imprime el **resto de mensajes** y el contenido del fichero fich1.txt
 
+### Gestión de errores
+
+Cuando estamos haciendo una **lectura síncrona** de un fichero, detectamos los errores mediante **excepciones**. En este ejemplo se produce un error porque estamos usando un **fichero que no existe**:
+
+```node
+const fs = require('fs');
+
+//-- Fichero a leer
+const FICHERO = 'fich11.txt';
+
+try {
+  const data = fs.readFileSync(FICHERO, 'utf8');
+  console.log("Lectura completada...")
+  console.log("Contenido del fichero: \n")
+  console.log(data);
+
+} catch (err) {
+  console.log("Error!!")
+  console.log(err.message);
+}
+```
+Al **ejecutarlo** aparece esto en la consola:
+
+```
+$ node fs-03-error.js 
+Error!!
+ENOENT: no such file or directory, open 'fich11.txt'
+```
+
+Cuando la **lectura es asíncrona**, en la función de callback sabemos si ha ocurrido un error comprobando el primero argumento: **err**. Si tiene algún valor, es porque se ha producido un error. De lo contrario tenemos disponible los datos en data
+
+```node
+const fs = require('fs');
+
+//-- Fichero a leer
+const FICHERO = 'fich11.txt';
+
+fs.readFile(FICHERO, 'utf8', (err, data) => {
+
+    if (err) {  //-- Ha ocurrido algun error
+      console.log("Error!!")
+      console.log(err.message);
+    } 
+    else {  //-- Lectura normal
+        console.log("Lectura completada...")
+        console.log("Contenido del fichero: \n")
+        console.log(data);
+    }
+})
+```
+
+El **funcionamiento es igual** que el ejemplo anterior, salvo que es **asíncrono**
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

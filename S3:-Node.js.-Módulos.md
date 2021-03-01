@@ -25,6 +25,7 @@
     * [Ejemplo 5: Angry server](#ejemplo-5-angry-server)  
   * [Más ejemplos de servidores](#m%C3%A1s-ejemplos-de-servidores)  
     * [Ejemplo 6: Happy server en HTML](#ejemplo-6-happy-server-en-html)  
+    * [Ejemplo 7: Página principal y página de error](#ejemplo-7-p%C3%A1gina-principal-y-p%C3%A1gina-de-error)  
 * [Módulo FS](#m%C3%B3dulo-fs)  
   * [Lectura síncrona](#lectura-s%C3%ADncrona)  
   * [Lectura asíncrona](#lectura-as%C3%ADncrona)  

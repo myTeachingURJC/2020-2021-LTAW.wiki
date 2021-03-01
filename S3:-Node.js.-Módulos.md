@@ -26,6 +26,7 @@
   * [Más ejemplos de servidores](#m%C3%A1s-ejemplos-de-servidores)  
 * [Módulo FS](#m%C3%B3dulo-fs)  
   * [Lectura síncrona](#lectura-s%C3%ADncrona)  
+  * [Lectura asíncrona](#lectura-as%C3%ADncrona)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

@@ -904,6 +904,8 @@ Error!!
 ENOENT: no such file or directory, open 'fich11.txt'
 ```
 
+#### Ejemplo 11: Error en lectura asíncrona
+
 Cuando la **lectura es asíncrona**, en la función de callback sabemos si ha ocurrido un error comprobando el primero argumento: **err**. Si tiene algún valor, es porque se ha producido un error. De lo contrario tenemos disponible los datos en data
 
 ```node

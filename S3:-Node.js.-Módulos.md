@@ -807,8 +807,6 @@ Fin del fichero fich1
 
 Al **ejecutarlo** obtenemos lo siguiente:
 
-TODO: (Pantallazo)
-
 ```
 Lectura síncrona de un fichero
 Lectura completada...

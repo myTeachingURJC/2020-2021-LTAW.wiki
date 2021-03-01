@@ -29,6 +29,7 @@
 * [Módulo FS](#m%C3%B3dulo-fs)  
   * [Ejemplo 8: Lectura síncrona](#ejemplo-8-lectura-s%C3%ADncrona)  
   * [Ejemplo 9: Lectura asíncrona](#ejemplo-9-lectura-as%C3%ADncrona)  
+  * [Gestión de errores](#gesti%C3%B3n-de-errores)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

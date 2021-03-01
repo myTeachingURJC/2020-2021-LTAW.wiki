@@ -609,7 +609,7 @@ TODO
 
 ## Módulo fs
 
-Para **acceder** desde node.js **al sistema de ficheros** de nuestro ordenador utilizamos el **módulo fs**. Para utilizar este módulo lo incluimos de la siguiente manera:
+Para **acceder** desde node.js **al sistema de ficheros** de nuestro ordenador utilizamos el [módulo fs](https://nodejs.org/docs/latest-v14.x/api/fs.html). Para utilizar este módulo lo incluimos de la siguiente manera:
 
 ```node
 const fs = require('fs');

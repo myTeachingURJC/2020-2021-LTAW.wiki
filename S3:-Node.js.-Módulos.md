@@ -24,6 +24,7 @@
     * [Ejemplo 4: Generando mensaje de respuesta](#ejemplo-4-generando-mensaje-de-respuesta)  
     * [Ejemplo 5: Angry server](#ejemplo-5-angry-server)  
   * [Más ejemplos de servidores](#m%C3%A1s-ejemplos-de-servidores)  
+    * [Ejemplo 6: Happy server en HTML](#ejemplo-6-happy-server-en-html)  
 * [Módulo FS](#m%C3%B3dulo-fs)  
   * [Lectura síncrona](#lectura-s%C3%ADncrona)  
   * [Lectura asíncrona](#lectura-as%C3%ADncrona)  

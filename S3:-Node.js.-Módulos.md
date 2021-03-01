@@ -14,6 +14,7 @@
   * [Ejemplos de URL](#ejemplos-de-url)  
   * [Creando un objeto URL](#creando-un-objeto-url)  
   * [Metodos de acceso al objeto URL](#m%C3%A9todos-de-acceso-al-objeto-url)  
+  * [Ejemplo 1: Imprimiendo los campos de una url](#ejemplo-1-imprimiendo-los-campos-de-una-url)  
 * [Módulo HTTP](#m%C3%B3dulo-HTTP)  
   * [Mensajes de solicitud](#mensajes-de-solicitud)  
     * [Ejemplo 1: Servidor que muestra el mensaje de solicitud](#ejemplo-1-servidor-que-muestra-el-mensaje-de-solicitud)

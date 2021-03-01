@@ -616,6 +616,106 @@ const fs = require('fs');
 
 ```
 
+### Lectura síncrona
+
+El **acceso al sistema de ficheros** se puede hacer de **manera síncrona**, en la que **no se ejecuta** la siguiente instrucción **hasta que no se haya completado** la operación de acceso. Es la manera clásica
+
+La lectura síncrona se hace con la función `readFileSync(nombre, codificacion)`. Como primer argumento se le pasa el **nombre del fichero** y como segundo la codificación. Para leer ficheros de texto usaremos 'utf8'. Para leeer fichero binarios (como una imagen, por ejemplo) no se indica codificación (por defecto se lee en binario)
+
+En este ejemplo se lee el fichero de texto **fich1.txt**, que se encuentra en el mismo directorio en el que se está ejecutando el ejemplo. Como la lectura es síncrona, las instrucciones de este programa se ejecutan en orden, y los mensajes en la consola salen en orden también
+
+```node
+//-- Importar el módulo FS
+const fs = require('fs');
+
+console.log("Lectura síncrona de un fichero");
+
+//-- Realizar la lectura
+const data = fs.readFileSync('fich1.txt','utf8');
+
+//-- Esta instrucción se ejecuta una vez terminada
+//-- la lectura síncrona
+console.log("Lectura completada...")
+
+//-- Mostrar el contenido del fichero
+console.log("Contenido del fichero: \n")
+console.log(data);
+```
+
+Este es el contenido del fichero fich1.txt:
+
+```
+Esta es la primera linea....
+Linea 2
+Linea 3
+Fin del fichero fich1
+```
+
+Al **ejecutarlo** obtenemos lo siguiente:
+
+TODO: (Pantallazo)
+
+```
+Lectura síncrona de un fichero
+Lectura completada...
+Contenido del fichero: 
+
+Esta es la primera linea....
+Linea 2
+Linea 3
+Fin del fichero fich1
+```
+
+La **lectura del fichero** se hace en esta línea:
+
+```
+const data = fs.readFileSync('fich1.txt','utf8');
+```
+
+Se lee **todo el fichero** de texto y se almacena en la **variable data**. Como le hemos indicado que la **codificación es utf8**, la variable devuelta es de **tipo string**
+
+### Lectura asíncrona
+
+Cuando estamos implementando **servidores web**, utilizaremos la **lectura asíncrona** para que el **rendimiento sea mejor**, y nuestro servidor pueda **atender más peticiones**. La lectura síncrona se hace con la función `readFile()`, y utiliza los **mismos argumentos** que la función de lectura síncrona, salvo que se **añade al final la función de callback**
+
+En este ejemplo se lee el fichero **fich1.txt** de manera **asíncrona**:
+
+```node
+//-- Importar el módulo FS
+const fs = require('fs');
+
+console.log("Lectura asíncrona de un fichero");
+
+//-- Realizar la lectura asíncrona
+fs.readFile('fich1.txt','utf8', (err, data) => {
+
+    //-- Cuando los datos están ya disponibles
+    //-- los mostramos en la consola
+    console.log("Lectura completada...")
+    console.log("Contenido del fichero: \n")
+    console.log(data);
+});
+
+console.log("Esperando al sistema de ficheros...")
+```
+
+Al **ejecutarlo** obtenemos esto en la consola:
+
+```
+Lectura síncrona de un fichero
+Esperando al sistema de ficheros...
+Lectura completada...
+Contenido del fichero: 
+
+Esta es la primera linea....
+Linea 2
+Linea 3
+Fin del fichero fich1
+```
+
+Al ser una **lectura asíncrona**, ahora el **orden de los mensajes** de la consola **cambia**. Al arrancar el programa se muestra el mensaje **"Lectura asíncrona de un fichero"**. A continuación se solicita al sistema de ficheros que comience con la lectura de fich1.txt y se le indica que ejecute la **función de callback** cuando termine. Node sigue ejecutando el programa por lo que imprime el mensaje: **"Esperando al sistema de ficheros..."**
+
+Cuando el **sistema de ficheros ha terminado** de leer fich1.txt, llama a la función de **callback** e imprime el **resto de mensajes** y el contenido del fichero fich1.txt
 
 # Autor
 

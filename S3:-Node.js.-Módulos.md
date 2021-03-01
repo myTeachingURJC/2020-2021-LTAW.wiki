@@ -164,11 +164,27 @@ console.log("    * Otro: " + myURL.searchParams.get('otro'));
 console.log("  * Fragmento: " + myURL.hash);
 ```
 
+Al **ejecutarlo** obtenemos esto
+
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-07.png)
 
-TODO
+La información que se imprime en la **consola** es esta:
 
-(Programa ejemplo)
+```
+* URL completa (href): http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco#descripcion
+  * Origen: http://localhost:8080
+    * Protocolo: http:
+    * host: localhost
+    * port: 8080
+  * Ruta: /mi_tienda/listados.html
+  * Busqueda: ?articulo=pendrive&color=blanco
+      * Parametro: articulo = pendrive
+      * Parametro: color = blanco
+    * Artículo: pendrive
+    * Color: blanco
+    * Otro: null
+  * Fragmento: #descripcion
+```
 
 ## Módulo HTTP
 

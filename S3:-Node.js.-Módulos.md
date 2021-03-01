@@ -57,7 +57,7 @@ Con estos módulos ya se pueden realizar la p**ráctica 1**
 El [módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html) contiene **utilidades** para trabajar con **URLs**. Para utilizar este módulo hay que importarlo de la siguiente manera:
 
 ```node
-const url = require('url');
+const { URL } = require('url');
 ```
 Sin embargo, el **objeto URL** es visible desde nuestros programas sin necesidad de importar nada
 

@@ -11,16 +11,10 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n)
-* [Práctica 1 (ESPECIFICACIONES)](#pr%C3%A1ctica-1-especificaciones)  
-  * [Servidor web](#servidor-web)  
-  * [Front-end](#front-end)  
-  * [Mejoras](#mejoras)  
-* [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
   * [Ejercicio 3](#ejercicio-3)
-  * [Ejercicio 4](#ejercicio-4)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

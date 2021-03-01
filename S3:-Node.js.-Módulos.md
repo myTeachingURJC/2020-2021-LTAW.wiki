@@ -5,7 +5,10 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 1-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a analizar URLs con el módulo URL de nodejs
+  * Analizar mensajes de solicitud y generar respuestas con el módulo http
+  * Leer ficheros del ordenador utilizando el módulo fs
+  * Entender la diferencia entre programación síncrona y asíncrona
 
 ## Contenido
 

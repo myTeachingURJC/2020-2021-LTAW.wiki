@@ -14,7 +14,7 @@
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1: URL](#ejercicio-1-url)
   * [Ejercicio 2: HTTP](#ejercicio-2-http) 
-  * [Ejercicio 3](#ejercicio-3)
+  * [Ejercicio 3: FS](#ejercicio-3-fs)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

@@ -225,6 +225,18 @@ Utilizaremos la funciones de retrollamadas que se ejecutarán, si es necesario, 
 * `req.on('data', callback1)`: Se llama a la función de retrollamada cuando hay datos disponibles en el cuerpo para ser leidos
 * `req.on('end', callback2)`: Se llama a la función de retrollamada cuando se ha terminado de leer el mensaje de solicitud completo: no hay más datos en el cuerpo
 
+#### URL del mensaje de solicitud
+
+En el **mensaje de solicitud** se recibe el **recurso** al que quiere acceder el cliente. Lo leemos a través de la **propiedad req.url**. Aunque esta propiedad se llame url, NO es una URL completa, sino sólo la cadena que identifica al recuro
+
+Para convertirla a una URL completa, y poder así utilizar el módulo URL para acceder a todos sus campos, hacemos los siguiente:
+
+```node
+const myURL = new URL(req.url, 'http://' + req.headers['host']);
+```
+
+El **constructor URL** permite crear la url a partir del recurso (primer parámetro) y del origen (segundo parámetro). El origen lo construimos a su vez concatenando `http://` con la cabecera `host`
+
 #### Ejemplo 2: Servidor que muestra el mensaje de solicitud
 
 Es un ejemplo de un "Happy server" que **analiza** el **mensaje de solitud** y nos **imprime** en la consola toda su información

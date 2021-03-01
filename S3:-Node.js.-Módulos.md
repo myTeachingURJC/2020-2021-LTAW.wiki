@@ -30,6 +30,7 @@
   * [Ejemplo 8: Lectura síncrona](#ejemplo-8-lectura-s%C3%ADncrona)  
   * [Ejemplo 9: Lectura asíncrona](#ejemplo-9-lectura-as%C3%ADncrona)  
   * [Gestión de errores](#gesti%C3%B3n-de-errores)  
+    * [Ejemplo 10: Error en lectura síncrona](#ejemplo-10-error-en-lectura-s%C3%ADncrona)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

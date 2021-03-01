@@ -770,7 +770,7 @@ const fs = require('fs');
 
 ```
 
-### Lectura síncrona
+### Ejemplo 8: Lectura síncrona
 
 El **acceso al sistema de ficheros** se puede hacer de **manera síncrona**, en la que **no se ejecuta** la siguiente instrucción **hasta que no se haya completado** la operación de acceso. Es la manera clásica
 
@@ -828,7 +828,7 @@ const data = fs.readFileSync('fich1.txt','utf8');
 
 Se lee **todo el fichero** de texto y se almacena en la **variable data**. Como le hemos indicado que la **codificación es utf8**, la variable devuelta es de **tipo string**
 
-### Lectura asíncrona
+### Ejemplo 9: Lectura asíncrona
 
 Cuando estamos implementando **servidores web**, utilizaremos la **lectura asíncrona** para que el **rendimiento sea mejor**, y nuestro servidor pueda **atender más peticiones**. La lectura síncrona se hace con la función `readFile()`, y utiliza los **mismos argumentos** que la función de lectura síncrona, salvo que se **añade al final la función de callback**
 

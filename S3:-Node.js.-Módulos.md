@@ -57,9 +57,28 @@ Con estos módulos ya se pueden realizar la p**ráctica 1**
 El [módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html) contiene **utilidades** para trabajar con **URLs**. Para utilizar este módulo hay que importarlo de la siguiente manera:
 
 ```node
+const url = require('url');
+```
+
+En la **variable url** tenemos acceso a todos los elementos definidos. Sin embargo, lo que más se usa es la clase URL que es la que me permite crear objetos de tipo URL, con los que trabajar. Accedemos a esa clase de esta forma:
+
+```node
+const URL = url.URL;
+```
+
+Otra forma de importar directamente la clase URL es con esta línea:
+
+```node
+const URL = require('url').URL;
+```
+
+Y esta es **otra forma equivalente**. Os pongo todas las formas para que podáis entender el código realizado por otros:
+
+```node
 const { URL } = require('url');
 ```
-Sin embargo, el **objeto URL** es visible desde nuestros programas sin necesidad de importar nada
+
+Sin embargo, la  **clase URL** se usa tanto que es directamente visible desde nuestros programas sin necesidad de importar nada
 
 ### Estructura de una URL
 

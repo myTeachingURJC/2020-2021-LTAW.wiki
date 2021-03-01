@@ -17,7 +17,7 @@
   * [Ejemplo 1: Imprimiendo los campos de una url](#ejemplo-1-imprimiendo-los-campos-de-una-url)  
 * [Módulo HTTP](#m%C3%B3dulo-HTTP)  
   * [Mensajes de solicitud](#mensajes-de-solicitud)  
-    * [Ejemplo 1: Servidor que muestra el mensaje de solicitud](#ejemplo-1-servidor-que-muestra-el-mensaje-de-solicitud)
+    * [Ejemplo 2: Servidor que muestra el mensaje de solicitud](#ejemplo-2-servidor-que-muestra-el-mensaje-de-solicitud)
   * [Mensaje de respuesta](#mensajes-de-respuesta)  
 * TODO
 * [Autor](#autores)
@@ -225,7 +225,7 @@ Utilizaremos la funciones de retrollamadas que se ejecutarán, si es necesario, 
 * `req.on('data', callback1)`: Se llama a la función de retrollamada cuando hay datos disponibles en el cuerpo para ser leidos
 * `req.on('end', callback2)`: Se llama a la función de retrollamada cuando se ha terminado de leer el mensaje de solicitud completo: no hay más datos en el cuerpo
 
-#### Ejemplo 1: Servidor que muestra el mensaje de solicitud
+#### Ejemplo 2: Servidor que muestra el mensaje de solicitud
 
 Es un ejemplo de un "Happy server" que **analiza** el **mensaje de solitud** y nos **imprime** en la consola toda su información
 

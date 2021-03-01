@@ -704,7 +704,7 @@ console.log("Esperando al sistema de ficheros...")
 Al **ejecutarlo** obtenemos esto en la consola:
 
 ```
-Lectura síncrona de un fichero
+Lectura asíncrona de un fichero
 Esperando al sistema de ficheros...
 Lectura completada...
 Contenido del fichero: 

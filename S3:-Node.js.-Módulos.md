@@ -871,6 +871,10 @@ Cuando el **sistema de ficheros ha terminado** de leer fich1.txt, llama a la fun
 
 ### Gestión de errores
 
+Los **errores** se gestionan de diferente manera según que las lecturas sean **síncronas** o **asíncronas**
+
+#### Ejemplo 10: Error en lectura síncrona
+
 Cuando estamos haciendo una **lectura síncrona** de un fichero, detectamos los errores mediante **excepciones**. En este ejemplo se produce un error porque estamos usando un **fichero que no existe**:
 
 ```node

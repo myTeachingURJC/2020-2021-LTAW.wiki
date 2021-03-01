@@ -667,7 +667,11 @@ El servidor se detiene pulsando **Ctrl-c**
 
 ### Enviando peticiones con curl
 
-En Linux tenemos la herramienta [curl](https://curl.se/) para realizar **peticiones desde la línea de comandos** y comprobar servidores web. Es especialmente útil para **automatizar** la prueba de servidores
+Las peticiones las estamos haciendo con el navegador, pero se pueden hacer directamente desde la **línea de comandos** usando la herramienta **curl**. En la [web de Julia Evans](https://jvns.ca/blog/2019/08/27/curl-exercises/) se pueden encontrar ejemplos muy sencillos del uso de curl
+
+![](https://jvns.ca/images/curl.jpeg)
+
+Curl es especialmente útil para **automatizar** la prueba de servidores
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-02.gif)
 

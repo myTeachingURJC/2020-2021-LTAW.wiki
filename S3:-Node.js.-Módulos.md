@@ -263,6 +263,10 @@ function print_info_req(req) {
     for (hname in req.headers)
       console.log(`  * ${hname}: ${req.headers[hname]}`);
 
+    //-- Construir el objeto url con la url de la solicitud
+    const myURL = new URL(req.url, 'http://' + req.headers['host']);
+    console.log("URL completa: " + myURL.href);
+    console.log("  Ruta: " + myURL.pathname);
 }
 
 //-- SERVIDOR: Bucle principal de atención a clientes
@@ -297,14 +301,108 @@ const server = http.createServer((req, res) => {
 
 server.listen(PUERTO);
 
-console.log("Ejemplo 1. Happy Server listo!. Escuchando en puerto: " + PUERTO);
+console.log("Ejemplo 2. Happy Server listo!. Escuchando en puerto: " + PUERTO);
+```
+Lo probamos primero con **curl**. Ejecutamos el servidor lanzamos esta petición:
+
+```
+$ curl -v "127.0.0.1:8080/holaaaa?ad=1&d=5#hola"
+*   Trying 127.0.0.1:8080...
+* TCP_NODELAY set
+* Connected to 127.0.0.1 (127.0.0.1) port 8080 (#0)
+> GET /holaaaa?ad=1&d=5 HTTP/1.1
+> Host: 127.0.0.1:8080
+> User-Agent: curl/7.68.0
+> Accept: */*
+> 
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 200 OK
+< Content-Type: text/plain
+< Date: Mon, 01 Mar 2021 04:32:02 GMT
+< Connection: keep-alive
+< Transfer-Encoding: chunked
+< 
+Soy el happy server
+* Connection #0 to host 127.0.0.1 left intact
+$
+```
+En el **lado del servidor** obtenemos esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-01.png)
+
+Aquí vemos la salida con más detalle:
+
+```
+Mensaje de solicitud
+====================
+Método: GET
+Recurso: /holaaaa?ad=1&d=5
+Version: 1.1
+Cabeceras: 
+  * host: 127.0.0.1:8080
+  * user-agent: curl/7.68.0
+  * accept: */*
+URL completa: http://127.0.0.1:8080/holaaaa?ad=1&d=5
+  Ruta: /holaaaa
+Fin del mensaje
 ```
 
-TODO
+Se ha hecho una petición de tipo **GET**, y **no se ha incluido nada** en el **cuerpo** del mensaje de solicitud. Por eso no se activa el **evento data** y no se imprime en la consola nada relacionado con el cuerpo. Sí que se ha detectado el **evento end**
 
-(Enviar petición con curl)  
-(Mostrar pantallazos del funcionamienot... o tal vez animaciones...)  
-(Comentar sobre el recurso: ejemplo de petición en la que se pide otro recurso....)
+Hacemos ahora una **petición** en la que se sí metemos un **contenido en el cuerpo**. Esto se hace añadiendo la opción `-d` en la llamada a curl:
+
+```
+$ curl -v -H "Content-Type: text/plain" -d "Hola Happy server! Soy tu cliente favorito" "127.0.0.1:8080/hola?ad=1&d=5#hola"
+*   Trying 127.0.0.1:8080...
+* TCP_NODELAY set
+* Connected to 127.0.0.1 (127.0.0.1) port 8080 (#0)
+> POST /hola?ad=1&d=5 HTTP/1.1
+> Host: 127.0.0.1:8080
+> User-Agent: curl/7.68.0
+> Accept: */*
+> Content-Type: text/plain
+> Content-Length: 42
+> 
+* upload completely sent off: 42 out of 42 bytes
+* Mark bundle as not supporting multiuse
+< HTTP/1.1 200 OK
+< Content-Type: text/plain
+< Date: Mon, 01 Mar 2021 04:40:39 GMT
+< Connection: keep-alive
+< Transfer-Encoding: chunked
+< 
+Soy el happy server
+* Connection #0 to host 127.0.0.1 left intact
+$
+```
+
+La respuesta del servidor es ahora:
+
+```
+Mensaje de solicitud
+====================
+Método: POST
+Recurso: /hola?ad=1&d=5
+Version: 1.1
+Cabeceras: 
+  * host: 127.0.0.1:8080
+  * user-agent: curl/7.68.0
+  * accept: */*
+  * content-type: text/plain
+  * content-length: 42
+URL completa: http://127.0.0.1:8080/hola?ad=1&d=5
+  Ruta: /hola
+Cuerpo: 
+ * Tamaño: 42 bytes
+ * Contenido: Hola Happy server! Soy tu cliente favorito
+Fin del mensaje
+```
+
+Se ha detectado que el mensaje tiene un cuerpo porque se ha recibido el **evento data**. Tras la lectura del cuerpo se recibe el evento end y se envía la respuesta
+
+#### Ejemplo 3: ¡Esto es programación asíncrona!
+
+
 
 ### Mensajes de respuesta
 

@@ -12,7 +12,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Actividades NO guiadas](#actividades-no-guiadas)  
-  * [Ejercicio 1](#ejercicio-1)
+  * [Ejercicio 1: URL](#ejercicio-1-url)
   * [Ejercicio 2](#ejercicio-2)
   * [Ejercicio 3](#ejercicio-3)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  

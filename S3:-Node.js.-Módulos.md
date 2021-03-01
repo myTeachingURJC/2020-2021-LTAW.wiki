@@ -624,7 +624,7 @@ const pagina = `
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>¡appy Server!</title>
+    <title>¡Happy Server!</title>
 </head>
 <body style="background-color: lightblue">
     <h1 style="color: green">HAPPY SERVER!!!</h1>
@@ -646,11 +646,36 @@ server.listen(PUERTO);
 
 console.log("Ejemplo 6. Happy Server HTML!. Escuchando en puerto: " + PUERTO);
 ```
+Si lo probamos desde el **navegador** veremos que nos aparece una pantalla como esta:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-04.png)
+
+Y si lo probamos con Curl vemos el texto HTML en la consola:
+
+```
+$ curl  127.0.0.1:8080
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Happy Server!</title>
+</head>
+<body style="background-color: lightblue">
+    <h1 style="color: green">HAPPY SERVER!!!</h1>
+</body>
+</html>
+```
+
+Y por supuesto lo podemos probar desde nuestro **teléfono móvil**. Veremos una cosa así:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-05.png)
+
+#### Ejemplo 7: Página principal y página de error
 
 TODO
-
-(Ejemplo: Generación de páginas HTML directamente, sin acceso a ficheros)  
-(Ejemplo: Pagina principal y página de error)  
 
 ## Módulo fs
 

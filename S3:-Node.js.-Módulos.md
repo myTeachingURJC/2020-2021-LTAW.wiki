@@ -187,6 +187,8 @@ La información que se imprime en la **consola** es esta:
   * Fragmento: #descripcion
 ```
 
+En la parte final, se imprime directamente los valores de los parámetros **artículo**, **color** y **otro**. El parámetro otro **NO existe*: no se ha proporcionado. Por ello tiene asignado el **valor NULL**. Esto nos permite comprobar fácilmente si un determinado parámero existe o no
+
 ## Módulo HTTP
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**

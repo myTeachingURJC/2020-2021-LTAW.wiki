@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1: URL](#ejercicio-1-url)
-  * [Ejercicio 2](#ejercicio-2)
+  * [Ejercicio 2: HTTP](#ejercicio-2-http) 
   * [Ejercicio 3](#ejercicio-3)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  

@@ -25,6 +25,7 @@
     * [Ejemplo 5: Angry server](#ejemplo-5-angry-server)  
   * [Más ejemplos de servidores](#m%C3%A1s-ejemplos-de-servidores)  
 * [Módulo FS](#m%C3%B3dulo-fs)  
+  * [Lectura síncrona](#lectura-s%C3%ADncrona)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

@@ -17,6 +17,7 @@
   * [Ejemplo 1: Imprimiendo los campos de una url](#ejemplo-1-imprimiendo-los-campos-de-una-url)  
 * [Módulo HTTP](#m%C3%B3dulo-HTTP)  
   * [Mensajes de solicitud](#mensajes-de-solicitud)  
+    * [URL del mensaje de solicitud](#url-del-mensaje-de-solicitud)  
     * [Ejemplo 2: Servidor que muestra el mensaje de solicitud](#ejemplo-2-servidor-que-muestra-el-mensaje-de-solicitud)
   * [Mensaje de respuesta](#mensajes-de-respuesta)  
 * TODO

@@ -495,6 +495,8 @@ Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [htt
 
 **Añadimos información** al mensaje de respuesta con estos **métodos**: 
 
+* 
+
 TODO
 
 (Hacer un ejemplo danto valores a todos los campos)  

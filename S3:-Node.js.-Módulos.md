@@ -559,15 +559,51 @@ Soy el happy server
 
 #### Ejemplo 5: Angry server
 
-TODO
+Es el contrario del Happy server. Responde siempre con un mensaje de error ante cualquier petición
+
+```node
+const http = require('http');
+
+const PUERTO = 8080;
+
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
+
+  console.log("Petición recibida")
+
+  //-- Generar respuesta
+  //-- Código: Error. No encontrado
+  res.statusCode = 404;
+  res.statusMessage = "Not Found :-(";
+  res.setHeader('Content-Type', 'text/plain');
+  res.write("Soy el ANGRY Server\n");
+  res.end()
+
+});
+
+server.listen(PUERTO);
+
+console.log("Ejemplo 5. Angry server!. Escuchando en puerto: " + PUERTO);
+```
+
+El navegador no hace nada diferente. Recibe el código de respuesta y **muestra la información que le envía el servidor**. Cada servicio web suele tener su própia página de error. Si nos conectamos al **Angry server** desde la herramienta **Network** vemos que efectivamente las peticiones realizadas fallan:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-02.png)
+
+Cada servicio web suele tener su própia página de error. Por ejemplo si nos conectamos a github a [esta URL](https://github.com/trolface):
+
+```
+https://github.com/trolface
+```
+nos sale una página de error como esta
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-03.png)
 
 ### Más ejemplos de servidores
 
 
-
 TODO
 
-(Ejemplo: Servidor que devuelve siempre código de error)  
 (Ejemplo: Generación de páginas HTML directamente, sin acceso a ficheros)  
 (Ejemplo: Pagina principal y página de error)  
 

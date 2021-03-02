@@ -23,7 +23,7 @@
 
 ## Introducción
 
-Para completar el servidor web pedido necesitas utilizar los módulos http, url y fs. Es importante que te familiarices con ellos primero haciendo los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos). Una vez que sepas lo básico, te será más fácil encontrar **información adicional** en la documentación de los módulos
+Para completar el servidor web pedido necesitas utilizar los **módulos http**, **url** y **fs**. Es importante que te familiarices con ellos primero haciendo los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos). Una vez que sepas lo básico, te será más fácil encontrar **información adicional** en la documentación de los módulos
 
 ## Actividades NO guiadas
 

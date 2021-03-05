@@ -24,7 +24,9 @@ TODO
 sudo apt install xmlcopyeditor
 ```
 
-https://xml-copy-editor.sourceforge.io/
+https://xml-copy-editor.sourceforge.io/  
+
+https://www.raulprietofernandez.net/blog/pequenos-trucos/como-validar-documentos-xml-dtds-y-schema-con-xml-copy-editor  
 
 # Autor
 
@@ -38,7 +40,5 @@ https://xml-copy-editor.sourceforge.io/
 
 # Enlaces
 
-* [Documentación de Node.js. Muchos ejemplos](https://nodejs.dev/learn)
-* [Documentación del módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

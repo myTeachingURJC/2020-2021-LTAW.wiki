@@ -22,6 +22,12 @@ TODO
 * Meta-lenguaje: Definir mis propios lenguajes de marcado
 * ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps
 
+* data+ : 1 o más data
+* data* : 0 o más data
+* data? : Un dato opcional (0 ó 1)
+
+
+
 
 ## Research
 

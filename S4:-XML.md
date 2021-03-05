@@ -18,6 +18,14 @@
 ## Introducción
 TODO
 
+## Research
+
+```
+sudo apt install xmlcopyeditor
+```
+
+https://xml-copy-editor.sourceforge.io/
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

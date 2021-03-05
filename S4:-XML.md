@@ -18,6 +18,11 @@
 ## Introducción
 TODO
 
+* XML: Subconjunto simplificado de SGML
+* Meta-lenguaje: Definir mis propios lenguajes de marcado
+* ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps
+
+
 ## Research
 
 ```

@@ -46,6 +46,8 @@ TODO: Pantallazos o animación de algún ejemplo xml
 
 TODO
 
+## Sintáxis
+
 * Meta-lenguaje: Definir mis propios lenguajes de marcado
 * ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps
 

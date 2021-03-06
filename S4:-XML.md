@@ -18,6 +18,10 @@
 ## Introducción
 TODO
 
+## XML: Crea tu lenguaje de marcado
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-intro-01.svg)
+
 * XML: Subconjunto simplificado de SGML
 * Meta-lenguaje: Definir mis propios lenguajes de marcado
 * ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps

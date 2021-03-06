@@ -39,6 +39,9 @@ Existen multitud de herramientas para trabajar con documentos XML, y que nos per
 
 Con esta extensión podemos aprender XML de forma práctica, comprobando los ejemplos y modificándolos para ver qué ocurre
 
+TODO: Pantallazos o animación de algún ejemplo xml
+
+## Usos del XML
 
 TODO
 

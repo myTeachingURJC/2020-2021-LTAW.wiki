@@ -30,6 +30,12 @@ El **lenguaje SGML** es un estándar industrial nos permite construir **nuestros
 
 En el XML se definen una serie de **reglas sintácticas**. Si el documento en xml cumple estas reglas se dice que es un **documento bien formado** o sintácticamente correcto. Además, nuestro lenguaje creado tiene una **gramática**: se **definen las etiquetas**y la **relación** entre ellas. Un documento bien formado que **cumple** con las **reglas gramaticales** se dice que es un **documento válido**
 
+## VSCode y XML
+
+Existen multitud de herramientas para trabajar con documentos XML, y que nos permiten comprobar que están bien formados y que son válidos. Nosotros usaremos la [extensión XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml) del Visual Studio Code
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-02-extension.png)
+
 TODO
 
 * Meta-lenguaje: Definir mis propios lenguajes de marcado

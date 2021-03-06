@@ -37,6 +37,9 @@ Existen multitud de herramientas para trabajar con documentos XML, y que nos per
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-02-extension.png)
 
+Con esta extensión podemos aprender XML de forma práctica, comprobando los ejemplos y modificándolos para ver qué ocurre
+
+
 TODO
 
 * Meta-lenguaje: Definir mis propios lenguajes de marcado

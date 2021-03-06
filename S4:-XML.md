@@ -22,9 +22,16 @@ TODO
 
 ## XML: Crea tu lenguaje de marcado
 
+En la [sesión 1](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown) vimos los **lenguajes de marcado**, que nos permiten **establecer una estructura**. Aunque los llamamos lenguajes de marcado, son en realidad **metalenguajes**, ya que hablan sobre otro lenguaje
+
+El **lenguaje SGML** es un estándar industrial nos permite construir **nuestros propios** lenguajes de marcado. A partir del SGML se creó una versión simplificada, conocida como **XML** que ha sido estandarizada por el **W3C**
+
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-intro-01.svg)
 
-* XML: Subconjunto simplificado de SGML
+En el XML se definen una serie de **reglas sintácticas**. Si el documento en xml cumple estas reglas se dice que es un **documento bien formado** o sintácticamente correcto. Además, nuestro lenguaje creado tiene una **gramática**: se **definen las etiquetas**y la **relación** entre ellas. Un documento bien formado que **cumple** con las **reglas gramaticales** se dice que es un **documento válido**
+
+TODO
+
 * Meta-lenguaje: Definir mis propios lenguajes de marcado
 * ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps
 

@@ -19,7 +19,7 @@
   * [Presentación](#presentaci%C3%B3n)  
 * [Sintáxis del marcado: Etiquetas](#sintaxis-del-marcado-etiquetas)  
 * [SGML: Lenguaje de marcado generalizado](#sgml-lenguaje-de-marcado-generalizado)  
-* [Lenguajes de marcas simplificados o ligeros](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1#lenguajes-de-marcas-simplificados-o-ligeros)  
+* [Lenguajes de marcas simplificados o ligeros](#lenguajes-de-marcas-simplificados-o-ligeros)  
 * [Markdown](#markdown)  
   * [Encabezados](#encabezados)  
   * [Texto y saltos de línea](#texto-y-saltos-de-l%C3%ADnea)  

@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [XML: Crea tu lenguaje de marcado](#xml-crea-tu-lenguaje-de-marcado)  
 * [VSCode y XML](#vscode-y-xml)  
+* [Usos del XML](#usos-del-xml)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

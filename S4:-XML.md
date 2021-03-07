@@ -122,6 +122,34 @@ La **estructura típica** de un **documento XML** es esta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-2.svg)
 
+### Ejemplos
+
+Para escribir documentos XML **no hace falta** definir su gramática. Simplemente basta con empezar a **colocar etiquetas** de **comienzo** y de **fin**. Utilizaremos el VSCode
+
+#### Ejemplo 1: Mi primer documento XML
+
+Este es nuestro primero ejemplo. Es un documento **sintáxticamente correcto** (bien formado), pero como **NO se ha definido su gramática** las herrammientas automáticas no pueden saber si es un documento válido o no
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Estructura de mi tienda -->
+<!-- Nodo raiz -->
+<tienda>
+
+  <!-- Mi tienda contiene productos/articulos -->
+  <producto>
+    Un producto
+  </producto>
+
+  <producto>
+    Otro producto
+  </producto>
+
+</tienda>
+```
+
+
 ## Espacios de nombres
 
 

@@ -14,6 +14,7 @@
 * [VSCode y XML](#vscode-y-xml)  
 * [Usos del XML](#usos-del-xml)  
 * [Sintáxis: Documentos bien formados](#sint%C3%A1xis-documentos-bien-formados)  
+  * [Ejemplos](#ejemplos)
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

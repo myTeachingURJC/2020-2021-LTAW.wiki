@@ -56,12 +56,24 @@ Los **usos principales de XML** son:
 * **Intercambio de datos entre aplicaciones**: Envío/recepción de datos entre las aplicaciones
 * **Conversión entre formatos**: El XML se usa mucho como formato intermedio para la conversión de unos formatos a otros. Casi todas las aplicaciones exportan sus datos a XML
 
-TODO
+## Sintáxis: Documentos bien formados
 
-## Sintáxis
 
-* Meta-lenguaje: Definir mis propios lenguajes de marcado
-* ¿Para qué? Estructurar datos. Guardarlos en fichero (almacenamiento). Envío de datos entre apps
+## Espacios de nombres
+
+
+
+## Gramática: Documentos válidos
+
+### DTD
+
+### XML Schemas
+
+## XML DOM
+
+* Ejemplos de acceso a ficheros xmls en node
+
+## TODO
 
 * data+ : 1 o más data
 * data* : 0 o más data

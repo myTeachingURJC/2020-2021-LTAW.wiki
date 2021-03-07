@@ -215,6 +215,16 @@ Nos indica que la etique de apertura `<producto>` debe tener una de cierre con e
 
 Al hacerlo nos aparecen dos opciones. Pinchamos en la primera: Reemplaza `Producto` con `producto`. Nos lo corregirá automáticamente y desaparecerá el error
 
+Vamos a forzar otro error. Ahora metemos una etiqueta sin el `>` final:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-14.png)
+
+Nos aparece un nuevo elemento, hola, en la parte izquierda, pero en rojo, porque contiene errores. En el editor lo vemos subrayado en rojo. Si ponemos el cursor encima vemos la causa del error:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-15.png)
+
+Nos indique que en el elemento hola o bien debe venier un atributo o bien se debe cerrar con `>`. Pinchamos en **Quick Fix**:
+
 
 
 TODO

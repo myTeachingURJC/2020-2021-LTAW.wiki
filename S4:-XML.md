@@ -44,6 +44,18 @@ TODO: Pantallazos o animación de algún ejemplo xml
 
 ## Usos del XML
 
+¿Y para qué queremos definir nuestro propio lenguaje de marcado? El uso fundamental es el de **estructurar datos** para poder almacenarlos e intercambiarlos fácilmente desde nuestras aplicaciones
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-03.svg)
+
+Los **usos principales de XML** son:
+
+* **Ficheros de proyecto**. El XML se usa para **almacenar** en un fichero los datos del proyecto actual creado con una aplicación. Por ejemplo, los documentos de muchas aplicaciones se guardan en xml: LibreOffice, Inkscape (Dibujos vectoriales en SVG)... En vez de tener que definir tu propio formato para los datos de tu aplicación, puedes usar directamente el XML que ya incorpora analizadores y te facilita la labor
+* **Ficheros de configuración**. El archivo de configuración con las preferencias de una aplicación se puede guardar tambiéne en XML. Así no hay que inventarse un formato nuevo
+* **Bases de datos**. Para el almacenamiento de datos de aplicaciones que no requieran procesamiento masivo, el XML es una buena opción
+* **Intercambio de datos entre aplicaciones**: Envío/recepción de datos entre las aplicaciones
+* **Conversión entre formatos**: El XML se usa mucho como formato intermedio para la conversión de unos formatos a otros. Casi todas las aplicaciones exportan sus datos a XML
+
 TODO
 
 ## Sintáxis

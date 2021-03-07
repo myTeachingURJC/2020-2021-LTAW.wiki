@@ -88,17 +88,37 @@ Más detalles de las etiquetas, con algunos ejemplos de uso
 ```
  
 ```xml
-<!-- Añadir la definición del lenguaje creado, 
-     que está en el fichero tienda.dtd      -->
+<!-- Ejemplo: Añadir la definición del lenguaje creado, 
+     que está en el fichero tienda.dtd                  -->
 <!DOCTYPE tienda SYSTEM "tienda.dtd">
 ```
 
-* `<tag atributos="valor">`: Etiquetas de apertura. Opcionalmente pueden contener atributos. Sus valores siempre se ponen entre comillas `"`. Toda etiqueta de apertura tiene que tener su correspondiente de cierror: `</tag>`. Entre la etiqueta de apertura y cierre se encuentra el cuepor, que a su vez está formado por más etiquetas de apertura/cierre
+* **Etiquetas de apertura** `<tag atributos="valor">`:  Opcionalmente pueden contener atributos. Sus valores siempre se ponen entre comillas `"`. Toda etiqueta de apertura tiene que tener su correspondiente de cierror: `</tag>`. Entre la etiqueta de apertura y cierre se encuentra el cuepor, que a su vez está formado por más etiquetas de apertura/cierre
+
+```xml
+<!-- Ejemplo: Etiquetas con cuerpo simple -->
+<tienda>
+  Este es el texto del cuerpo
+</tienda>
+```
+
+```xml
+<!-- Ejemplo: Etiquetas con cuerpo compuesto -->
+<tienda>
+  <producto codigo="1">
+    Placa Alhambra II
+  </producto>
+  <producto codigo="2>
+    Placa Icestick
+  </producto>
+</tienda>
+```
+
 * `<tag atributos="valor" />`: Existen etiquetas que no definen cuerpo. Sólo tiene atributos por lo que son a su vez etiquetas de apertura y cierre
 
 Es importante tener en cuenta que **se distingue entre MAYÚSUCLAS y minúsculas**
 
-La **estructura típica** de un documento XML es esta:
+La **estructura típica** de un **documento XML** es esta:
 
 (Dibujo)
 

@@ -255,6 +255,8 @@ La **gramática** de nuestro lenguaje se puede **definir** de **dos formas** dif
 
 ### DTD (Document Type Definition)
 
+Esta es la manera original de **definir la gramática** de nuestro lenguaje, heredada de SGML. Es un lenguaje nuevo que describe los **nombres de las etiquetas permitidas** así como **su estructura**
+
 TODO
 
 ### XML Schemas

@@ -19,6 +19,7 @@
     * [Errores de sintáxis](#errores-de-sint%C3%A1xis)  
 * [Espacios de nombres](#espacios-de-nombres)  
 * [Gramatica: Documentos válidos](#gram%C3%A1tica-documentos-v%C3%A1lidos)  
+  * [DTD (Document Type Definition)](#dtd-document-type-definition)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

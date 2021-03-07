@@ -44,7 +44,7 @@ TODO: Pantallazos o animación de algún ejemplo xml
 
 ## Usos del XML
 
-¿Y para qué queremos definir nuestro propio lenguaje de marcado? El uso fundamental es el de **estructurar datos** para poder almacenarlos e intercambiarlos fácilmente desde nuestras aplicaciones
+¿Y para qué queremos **definir** nuestro propio **lenguaje de marcado**? El uso fundamental es el de **estructurar datos** para poder **almacenarlos** e **intercambiarlos** fácilmente desde nuestras **aplicaciones**
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-03.svg)
 

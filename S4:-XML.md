@@ -225,9 +225,11 @@ Nos aparece un nuevo elemento, hola, en la parte izquierda, pero en rojo, porque
 
 Nos indique que en el elemento hola o bien debe venier un atributo o bien se debe cerrar con `>`. Pinchamos en **Quick Fix**:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-17.png)
 
+Nos aparecen otras dos opciones. La buena es la segunda. Pinchamos en ella, y se nos completa la etiqueta de comienzo y se agrega la etiqueta de fin
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-18.png)
 
 ## Espacios de nombres
 

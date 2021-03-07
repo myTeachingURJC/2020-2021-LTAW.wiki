@@ -59,6 +59,10 @@ Los **usos principales de XML** son:
 
 ## Sintáxis: Documentos bien formados
 
+TODO
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
+
 
 ## Espacios de nombres
 

@@ -16,6 +16,7 @@
 * [Sintáxis: Documentos bien formados](#sint%C3%A1xis-documentos-bien-formados)  
   * [Ejemplos](#ejemplos)  
     * [Ejemplo 1: Mi primer documento XML](#ejemplo-1-mi-primer-documento-xml)  
+    * [Errores de sintáxis](#errores-de-sint%C3%A1xis)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

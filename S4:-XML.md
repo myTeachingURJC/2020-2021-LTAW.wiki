@@ -201,6 +201,22 @@ En esta **animación** vemos su creación. Al principio hay que escribir la etiq
 
 #### Errores de sintáxis
 
+La extensión XML del VSCode analiza el código XML y nos **informa** de si está bien formado. Vamos a cometer errores sintáticos para mostrar lo que sucede. En el ejemplo anterior modificamos la **letra p** de la etiqueta de cierre `</producto>` por `P`. Como XML es sensible a las mayúsculas, las etiquetas `</producto>` y `</Producto>` son distintas
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-11.png)
+
+En el editor se **subraya en rojo** la etiqueta de apertura `<producto>`. En la parte del esquema (OUTLINE) el primer producto también se pone en Rojo, indicando que hay un **fallo**. Si pasamos **el ratón** por **encima de la etiqueta** nos aparece más información sobre el error:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-12.png)
+
+Nos indica que la etique de apertura `<producto>` debe tener una de cierre con el mismo nombre: `</producto`>. Lo podemos cambiar nosotros o podemos darle a la opción **Quick Fix** que nos aparece:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-13.png)
+
+Al hacerlo nos aparecen dos opciones. Pinchamos en la primera: Reemplaza `Producto` con `producto`. Nos lo corregirá automáticamente y desaparecerá el error
+
+
+
 TODO
 
 ## Espacios de nombres

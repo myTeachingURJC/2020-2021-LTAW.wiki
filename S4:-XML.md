@@ -165,6 +165,20 @@ Por defecto está seleccionada la primera: Declaración de XML. Pulsamos en TAB.
 
 En esta **animación** se muestra el proceso
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-04.gif)
+
+Ahora metemos un comentario. Tecleamos `<!` y nos aparecen las sugerencias:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-05.png)
+
+Le damos al *TAB*. Escribimos el comentario y le damos de nuevo al TAB:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-06.png)
+
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-07.gif)
+
 ## Espacios de nombres
 
 

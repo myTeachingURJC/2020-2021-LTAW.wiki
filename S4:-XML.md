@@ -59,9 +59,16 @@ Los **usos principales de XML** son:
 
 ## Sintáxis: Documentos bien formados
 
-TODO
+En XML se definen las **siguientes etiquetas**
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
+
+* `<!-- ... -->`: Comentarios. Se pueden poner en cualquier sitio y pueden ocupar varias líneas
+* `<?xml ... ?>`: Declaración de XML. Se pone al principio, para indicar que se trata de un documento XML. Entre los atributos que se pueden usar están **version** y **encoding**. La etiqueta típica que se pone al comienzo tiene esta pinta:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+```
+
 
 
 ## Espacios de nombres

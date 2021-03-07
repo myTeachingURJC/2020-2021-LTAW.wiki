@@ -149,7 +149,21 @@ Este es nuestro primero ejemplo. Es un documento **sintáxticamente correcto** (
 
 </tienda>
 ```
+Desde el VSCode lo escribimos muy fácilmente. Empezamos por el **documento en blanco**. Creamos un fichero nuevo: por ejemplo **Ej-01-hola-mundo.xml**. Nos ficjamos en la pestaña de **OUTLINE**. Ahí es donde irá apareciendo la estructura de nuestro documento
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-01.png)
+
+Como el documento está en blanco, **NO** es sintácticamente correcto y en el editor nos aparece un símbolo en rojo. En la parte de OUTLINE nos indica que NO se ha encontrado ningún símbolo
+
+Tecleamos `<` y nos aparecen sugerencias:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-02.png)
+
+Por defecto está seleccionada la primera: Declaración de XML. Pulsamos en TAB. Nos pide los valores para la versión y la codificación. Dejamos los que nos pone por defecto: Damos 4 veces al **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-03.png)
+
+En esta **animación** se muestra el proceso
 
 ## Espacios de nombres
 

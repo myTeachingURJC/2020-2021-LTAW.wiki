@@ -66,9 +66,17 @@ En XML se definen las **siguientes etiquetas**
 * `<!-- ... -->`: Comentarios. Se pueden poner en cualquier sitio y pueden ocupar varias líneas
 * `<?xml ... ?>`: Declaración de XML. Se pone al principio, para indicar que se trata de un documento XML. Entre los atributos que se pueden usar están **version** y **encoding**. La etiqueta típica que se pone al comienzo tiene esta pinta:
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" ?>
 ```
+* `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el archivo DTD con la definición del lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
+* `<tag atributos="valor">`: Etiquetas de apertura. Opcionalmente pueden contener atributos. Sus valores siempre se ponen entre comillas `"`. Toda etiqueta de apertura tiene que tener su correspondiente de cierror: `</tag>`. Entre la etiqueta de apertura y cierre se encuentra el cuepor, que a su vez está formado por más etiquetas de apertura/cierre
+* `<tag atributos="valor" />`: Existen etiquetas que no definen cuerpo. Sólo tiene atributos por lo que son a su vez etiquetas de apertura y cierre
 
+Es importante tener en cuenta que **se distingue entre MAYÚSUCLAS y minúsculas**
+
+La **estructura típica** de un documento XML es esta:
+
+(Dibujo)
 
 
 ## Espacios de nombres

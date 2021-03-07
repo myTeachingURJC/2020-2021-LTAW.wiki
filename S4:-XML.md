@@ -238,7 +238,7 @@ Cuando se **mezclan documentos XMLs** podría ocurrir que haya **etiquetas que t
 
 Para **solucionar la ambiguedad** se usan los **espacios de nombres**. La solución consiste en **añadir un prefijo**, al que se le asigna un **nombre** (URI) que lo identifique unívocamente. Esto se hace con el **atributo xmlns**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-18.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-06-ns-1.png)
 
 En este ejemplo se han definido los **prefijos t1** y **t2**, que se encuentran en **espacios de nombres distintos**. Para identificar estos espacios de nombres se puede usar **cualquier cadena**. Pero típicamente se usa como **nomenclatura** una **URL**. Pero esto no quiere decir que en esa URL haya algo. **El analizador de XML NO se conecta a esas URLs**, sino que simplemente las usa para diferenciar los espacios de nombres y que **no haya ambiguedad**
 

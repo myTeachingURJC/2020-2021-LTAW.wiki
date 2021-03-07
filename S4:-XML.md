@@ -13,6 +13,7 @@
 * [XML: Crea tu lenguaje de marcado](#xml-crea-tu-lenguaje-de-marcado)  
 * [VSCode y XML](#vscode-y-xml)  
 * [Usos del XML](#usos-del-xml)  
+* [Sintáxis: Documentos bien formados](#sint%C3%A1xis-documentos-bien-formados)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

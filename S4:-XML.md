@@ -63,7 +63,9 @@ En XML se definen las **siguientes etiquetas**
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
 
-* `<!-- ... -->`: Comentarios. Se pueden poner en cualquier sitio y pueden ocupar varias líneas
+Más detalles de las etiquetas, con algunos ejemplos de uso
+
+* **Comentarios** `<!-- ... -->`:  Se pueden poner en cualquier sitio y pueden ocupar varias líneas
 
 ```xml
 <!-- Este es un ejemplo de comentario en una línea -->

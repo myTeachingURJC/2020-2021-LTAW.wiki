@@ -198,6 +198,10 @@ En esta **animación** vemos su creación. Al principio hay que escribir la etiq
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-11.gif)
 
+#### Errores de sintáxis
+
+TODO
+
 ## Espacios de nombres
 
 

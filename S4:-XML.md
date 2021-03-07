@@ -76,12 +76,11 @@ Más detalles de las etiquetas, con algunos ejemplos de uso
 -->
 ```
 
-* `<?xml ... ?>`: Declaración de XML. Se pone al principio, para indicar que se trata de un documento XML. Entre los atributos que se pueden usar están **version** y **encoding**. La etiqueta típica que se pone al comienzo tiene esta pinta:
+* **Declaración de XML**: `<?xml ... ?>`: Se pone al principio, para indicar que se trata de un **documento XML**. Entre los atributos que se pueden usar están **version** y **encoding**. La etiqueta típica que se pone al comienzo tiene esta pinta:
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 ```
-* `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el archivo DTD con la definición del 
-lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
+* **Etiqueta raiz** y **definición del documento** `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el **archivo DTD** con la definición del lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
 
 ```xml
 <!DOCTYPE tienda>
@@ -90,6 +89,7 @@ lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
 ```xml
 <!DOCTYPE tienda SYSTEM "tienda.dtd">
 ```
+
 * `<tag atributos="valor">`: Etiquetas de apertura. Opcionalmente pueden contener atributos. Sus valores siempre se ponen entre comillas `"`. Toda etiqueta de apertura tiene que tener su correspondiente de cierror: `</tag>`. Entre la etiqueta de apertura y cierre se encuentra el cuepor, que a su vez está formado por más etiquetas de apertura/cierre
 * `<tag atributos="valor" />`: Existen etiquetas que no definen cuerpo. Sólo tiene atributos por lo que son a su vez etiquetas de apertura y cierre
 

@@ -228,17 +228,9 @@ TODO
 
 ## Research
 
-```
-sudo apt install xmlcopyeditor
-```
-
-https://xml-copy-editor.sourceforge.io/  
 
 https://www.raulprietofernandez.net/blog/pequenos-trucos/como-validar-documentos-xml-dtds-y-schema-con-xml-copy-editor  
 
-* Extensión para VSCode:
-
-https://github.com/redhat-developer/vscode-xml
 
 # Autor
 

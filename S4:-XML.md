@@ -245,7 +245,16 @@ En este ejemplo se han definido los **prefijos t1** y **t2**, que se encuentran 
 
 ## Gramática: Documentos válidos
 
-### DTD
+Opcionalmente se puede añadir una **gramática** a nuestro lenguaje, para que los **analizadores de XML** puedan **procesarlo automáticamente** y determinar si es un documento válido o no. Para que sea válido, lo primero, por supuesto, es que esté **bien formado**. Si tiene errores sintácticos no se puede analizar y comprobar si es válido o no
+
+La **gramática** de nuestro lenguaje se puede **definir** de **dos formas** diferentes:
+
+* Mediante una **definición de tipo de documento** (DTD): Ficheros .dtd
+* Mediante **esquemas en XML** (XML schema): Ficheros .xsd
+
+### DTD (Document Type Definition)
+
+TODO
 
 ### XML Schemas
 

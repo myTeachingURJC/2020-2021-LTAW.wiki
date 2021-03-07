@@ -120,8 +120,7 @@ Es importante tener en cuenta que **se distingue entre MAYÚSUCLAS y minúsculas
 
 La **estructura típica** de un **documento XML** es esta:
 
-(Dibujo)
-
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-2.svg)
 
 ## Espacios de nombres
 

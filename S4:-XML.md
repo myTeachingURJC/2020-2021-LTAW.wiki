@@ -64,11 +64,30 @@ En XML se definen las **siguientes etiquetas**
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
 
 * `<!-- ... -->`: Comentarios. Se pueden poner en cualquier sitio y pueden ocupar varias líneas
+
+```xml
+<!-- Este es un ejemplo de comentario en una línea -->
+<!-- Este es un comentario
+     Multilínea
+     Ocupa
+     4 líneas
+-->
+```
+
 * `<?xml ... ?>`: Declaración de XML. Se pone al principio, para indicar que se trata de un documento XML. Entre los atributos que se pueden usar están **version** y **encoding**. La etiqueta típica que se pone al comienzo tiene esta pinta:
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 ```
-* `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el archivo DTD con la definición del lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
+* `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el archivo DTD con la definición del 
+lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
+
+```xml
+<!DOCTYPE tienda>
+```
+  * En este ejemplo se incluye el archivo de definición donde está la gramática del lenguaje creado
+```xml
+<!DOCTYPE tienda SYSTEM "tienda.dtd">
+```
 * `<tag atributos="valor">`: Etiquetas de apertura. Opcionalmente pueden contener atributos. Sus valores siempre se ponen entre comillas `"`. Toda etiqueta de apertura tiene que tener su correspondiente de cierror: `</tag>`. Entre la etiqueta de apertura y cierre se encuentra el cuepor, que a su vez está formado por más etiquetas de apertura/cierre
 * `<tag atributos="valor" />`: Existen etiquetas que no definen cuerpo. Sólo tiene atributos por lo que son a su vez etiquetas de apertura y cierre
 

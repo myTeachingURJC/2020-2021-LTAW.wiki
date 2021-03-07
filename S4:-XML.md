@@ -83,10 +83,13 @@ Más detalles de las etiquetas, con algunos ejemplos de uso
 * **Etiqueta raiz** y **definición del documento** `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el **archivo DTD** con la definición del lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
 
 ```xml
+<!-- Ejemplo: Declaracion de la etiqueta raiz -->
 <!DOCTYPE tienda>
 ```
-  * En este ejemplo se incluye el archivo de definición donde está la gramática del lenguaje creado
+ 
 ```xml
+<!-- Añadir la definición del lenguaje creado, 
+     que está en el fichero tienda.dtd      -->
 <!DOCTYPE tienda SYSTEM "tienda.dtd">
 ```
 

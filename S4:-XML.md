@@ -179,6 +179,18 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-07.gif)
 
+Ahora escribimos la etiqeuta `<tienda>`. Al terminar nos aparece automáticamente la etiqueta de cierre correspondiente: `</tienda>`. Pulsamos Enter. El cursor se nos queda en el centro para escribir el cuerpo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-08.png)
+
+Nos fijamos que en la parte de OUTLINE aparece el **elemento tienda**. También vemos que debajo de la etiqueta de apertura aparecen tres puntos. Si ponemos el ratón encima nos aparece este mensaje:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-09.png)
+
+Nos está indicando que en este documento XML **no hay gramática definida** y que por tanto no puede saber si la etiqueta tienda es correcta o no. Esto NO es un error, simplemente es un aviso. El documento que hemos generado **está bien formado**, pero NO es valido
+
+
+
 ## Espacios de nombres
 
 

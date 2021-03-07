@@ -189,7 +189,13 @@ Nos fijamos que en la parte de OUTLINE aparece el **elemento tienda**. También 
 
 Nos está indicando que en este documento XML **no hay gramática definida** y que por tanto no puede saber si la etiqueta tienda es correcta o no. Esto NO es un error, simplemente es un aviso. El documento que hemos generado **está bien formado**, pero NO es valido
 
+Ahora introducimos dos productos, usando la etiqueta `<producto>`. Al terminar, en la parte de OUTLINE vemos los dos nuevos productos introducidos, y cómo están dentro de tienda
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-10.png)
+
+En esta **animación** vemos su creación. Al principio hay que escribir la etiqueta `<producto>` completamante. Sin embargo, al segunda vez ya nos aparece en la sugerencias por lo que sólo hay que dar al **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-05-ejemplos-11.gif)
 
 ## Espacios de nombres
 

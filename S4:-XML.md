@@ -257,6 +257,30 @@ La **gramática** de nuestro lenguaje se puede **definir** de **dos formas** dif
 
 Esta es la manera original de **definir la gramática** de nuestro lenguaje, heredada de SGML. Es un lenguaje nuevo que describe los **nombres de las etiquetas permitidas** así como **su estructura**
 
+Vamos a aprender su uso básico mediante **ejemplos**. Para definir una gramática se usa la etiqueta `<!DOCTYPE raiz opciones>`, donde raiz es la **etiqueta raiz** de nuestro documento. XML nos permite definir la propia gramática bien en un **archivo externo** .dtd o bien **dentro de la propia etiqueta DOCTYPE**
+
+Comenzaremos con ejemplos sencillos cuya definición se hace dentro de DOCTYPE
+
+#### Definición 1: Elemento simple
+
+Este documento define la etiqueta raiz `<tienda>` como un **elemento simple**, que sólo puede contener una cadena de texto. No puede contener otras etiquetas
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Declaracion de la gramatica -->
+<!DOCTYPE tienda [
+    <!ELEMENT tienda (#PCDATA)>
+]>
+
+<!-- Dentro del elemento tienda solo puede haber
+     cadenas de texto. Ninguna etiqueta -->
+<tienda>
+    Esta es mi tienda
+</tienda>
+```
+
+
 TODO
 
 ### XML Schemas

@@ -25,6 +25,7 @@
     * [Definicion 3: Uno o más elementos dentro de otro elemento](#definici%C3%B3n-3-uno-o-m%C3%A1s-elementos-dentro-de-otro-elemento)  
     * [Definición 4: Varios niveles de profundidad](#definici%C3%B3n-4-varios-niveles-de-profundidad)  
     * [Sufijos para los elementos](#sufijos-para-los-elementos)  
+    * [Documento de definición del lenguaje](#documento-de-definici%C3%B3n-del-lenguaje)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -413,6 +414,8 @@ Estos son algunos de los **sufijos** más utilizados con los elementos:
 | elemento? | Ninguno o uno (elemento opcional) |
 
 #### Documento de definición del lenguaje
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S4:-XML#documento-de-definici%C3%B3n-del-lenguaje)
 
 TODO
 

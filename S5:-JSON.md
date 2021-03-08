@@ -1,7 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Portada/Portada.png)
 
-# Sesión 5: XML
-
+# Sesión 5: JSON
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 15-Marzo-2021 
 * **Objetivos de la sesión**:

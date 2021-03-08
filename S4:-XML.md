@@ -283,9 +283,27 @@ Este documento define la etiqueta raiz `<tienda>` como un **elemento simple**, q
 ```
 Cada elemento se define con la etiqueta `<!ELEMENT nombre (contenido)>`, donde se especifica el nombre del elemento definido y entre paréntesis los nombres de los elementos que pueden estar en su interior. En este ejemplo tienda es una **etiqueta simple** que sólo puede contener cadenas. Se utiliza el nombre especial `#PCDATA` para indicar que en su cuerpo debe haber datos
 
-La **validación del documento** se hace **automáticamente** en VSCode. Si no fuese válido se indicarían en rojo las etiquetas que dan problemas. Este **ejemplo es válido**, y por tanto no aparecen errores
+Para crear las definiciones basta con **empezar a escribir DOCTYPE**. A los pocos caracteres nos aparecerá en la sugerencia. Pulsamos el **TAB**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-1.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-3.png)
+
+Nos aparecen varias líneas con la estructura completa para definir la sintáxis. Se utiliza el nombre `root-element` como elemento raíz:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-4.png)
+
+A continuación tecleamos el **nombre del elemento raiz**. En nuestro ejemplo es **tienda** y pulsamos en **TAB**. El cursor se mueve hacia el contenido de tienda, que por defecto se pone como #PCDATA
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-5.png)
+
+Como es el que queremos pulsamos **TAB**. El cursos se sitúa al final de la etiqueta de apertura `<tienda>`. Pulsamos ENTER y escribimos una cadena dentro
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-6.png)
+
+El proceso completo se muestra en esta **animación**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-7.gif)
+
+La **validación del documento** se hace **automáticamente** en VSCode. Si no fuese válido se indicarían en rojo las etiquetas que dan problemas. Este **ejemplo es válido**, y por tanto no aparecen errores
 
 Si añadimos **cualquier etiqueta** dentro de tienda, el documento **NO será válido**, ya que en su gramática se ha especificado que sólo puede haber datos
 

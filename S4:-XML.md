@@ -415,9 +415,55 @@ Estos son algunos de los **sufijos** más utilizados con los elementos:
 
 #### Documento de definición del lenguaje
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S4:-XML#documento-de-definici%C3%B3n-del-lenguaje)
+La **gramática** del lenguaje la podemos colocar en un archivo externo, con extensión .dtd. Este sería la definición para la tienda, que hemos usado en los apartados anteriores:
 
-TODO
+```xml
+<!-- Documento de definicion de mi tienda -->
+
+<!-- Elemento raiz -->
+<!-- La tienda esta compuesta de productos:  
+     Ninguno, uno o muchos                  -->
+<!ELEMENT tienda (producto*)>
+
+<!-- La descripcion de los productos es opcional -->
+<!ELEMENT producto (nombre, descripcion?, stock)>
+
+<!-- Elementos simples -->
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+```
+
+Ahora, en un fichero .xml separado utilizamos la etiqueta **DOCTYPE** con la opcion **SYSTEM** para indicar el fichero que contiene la definición del lenguaje:
+
+```xml
+<!DOCTYPE tienda SYSTEM "tienda.dtd">
+```
+
+El **documento .xml** con datos de mi tienda sería este:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Definicion de mi tienda -->
+<!DOCTYPE tienda SYSTEM "tienda.dtd">
+
+<tienda>
+    <producto>
+        <nombre>Alhambra II</nombre>
+        <descripcion>Placa con FPGA ice40HX8K</descripcion>
+        <stock>3</stock>
+    </producto>
+
+    <producto>
+        <nombre>Icestick</nombre>
+        <stock>10</stock>
+    </producto>
+</tienda>
+```
+Se trata de un **documento válido**, por lo que no hay etiquetas en rojo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-14.png)
 
 ### XML Schemas
 

@@ -7,6 +7,7 @@
 * [S2: Node.js](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js)  
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)  
 * [S4: XML](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S4:-XML)  
+* S5: JSON
 
 ### SOLUCIONES  
 

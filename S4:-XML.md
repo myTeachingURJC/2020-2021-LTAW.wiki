@@ -333,6 +333,36 @@ Pero si añadimos un **producto adicional**, tampoco será un documento válido:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-11.png)
 
+#### Definición 3: Uno o más elementos dentro de otro elemento
+
+Si queremos que dentro de un elemento haya 1 ó más elementos, debemos añadir el sufijo + en el nombre de la etiqueta que va entre paréntesis. Así, en el ejemplo anterior, si queremos permitir que se puedan poner varios productos, la definición del elemento tienda tiene que ser:
+
+```xml
+<!ELEMENT tienda (producto+)>
+```
+Esto nos indica que tiende contiene uno o más productos. El siguiente documento es ahora válido:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE tienda [
+
+    <!-- La tienda contiene uno o más productos -->
+    <!ELEMENT tienda (producto+)>
+    <!ELEMENT producto (#PCDATA)>
+]>
+
+<tienda>
+    <producto> Un producto</producto>
+    <producto> Otro poducto</producto>
+    <producto> y otro producto más...</producto>
+</tienda>
+```
+
+En la parte de OUTLINE vemos todos los productos dentro de la tienda. El documento es válido porque no hay nada en rojo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-12.png)
+
 TODO
 
 ### XML Schemas

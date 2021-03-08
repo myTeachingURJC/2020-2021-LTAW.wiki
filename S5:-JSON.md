@@ -19,7 +19,7 @@
 
 TODO
 
-## Almacenamiento e intercambio de datos
+## Interacción cliente-servidor
 
 TODO
 

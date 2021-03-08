@@ -20,7 +20,8 @@
 * [Espacios de nombres](#espacios-de-nombres)  
 * [Gramatica: Documentos válidos](#gram%C3%A1tica-documentos-v%C3%A1lidos)  
   * [DTD (Document Type Definition)](#dtd-document-type-definition)  
-    * [Elemento simple](#definici%C3%B3n-1-elemento-simple)  
+    * [Definición 1: Elemento simple](#definici%C3%B3n-1-elemento-simple)  
+    * [Definición 2: Elemento dentro de elemento](#definici%C3%B3n-2-elemento-dentro-de-elemento)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

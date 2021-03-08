@@ -461,7 +461,7 @@ El **documento .xml** con datos de mi tienda sería este:
     </producto>
 </tienda>
 ```
-Se trata de un **documento válido**, por lo que no hay etiquetas en rojo
+Se trata de un **documento válido**, por lo que no hay etiquetas en rojo. En la parte del esquema vemos que aparece **{} Grammars**. Nos indica que la gramática del lenguaje está definida en un fichero separado
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-14.png)
 

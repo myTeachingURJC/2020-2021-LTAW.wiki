@@ -23,6 +23,7 @@
     * [Definición 1: Elemento simple](#definici%C3%B3n-1-elemento-simple)  
     * [Definición 2: Elemento dentro de elemento](#definici%C3%B3n-2-elemento-dentro-de-elemento)  
     * [Definicion 3: Uno o más elementos dentro de otro elemento](#definici%C3%B3n-3-uno-o-m%C3%A1s-elementos-dentro-de-otro-elemento)  
+    * [Definición 4: Varios niveles de profundidad](#definici%C3%B3n-4-varios-niveles-de-profundidad)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -398,6 +399,12 @@ En la **definición de la gramática** podemos establecer **todos los niveles de
 Como es un **documento válido**, no aparecen elementos en rojo en el esquema
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-13.png)
+
+#### Sufijos para los elementos
+
+TODO
+
+#### Documento de definición del lenguaje
 
 TODO
 

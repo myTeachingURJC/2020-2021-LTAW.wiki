@@ -598,9 +598,13 @@ Por último escribimos una cadena dentro tienda
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-13.png)
 
-Es un documento válido, ya que no aparecen mensajes en rojo
+Es un **documento válido**, ya que no aparecen mensajes en rojo
 
 Sin embargo, si añadimos alguna etiqueta dentro de tienda sí que aparecerán errores y el documento ya no será válido
+
+#### Esquema 2: Elemento dentro de otro elemento
+
+TODO
 
 ## XML DOM
 

@@ -647,6 +647,58 @@ Nos sale un error: **no es un documento válido**, ya que tienda debe contener u
 
 Ahora ya es un **documento válido**
 
+#### Esquema 3: Uno o más elementos dentro de otro elemento
+
+Para especificar la **cantidad de veces** que puede aparecer un elemento se utilizan los atributos `maxOccurs` y `minOccurs`. Si queremos que en el ejemplo anterior pueda haber 1 ó más productos (sin limitaciones) colocaremos el atributo `maxOccurs="unbounded"` al elemento producto. Por defecto, el atributo `minOccurs` está a 1:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Comienzo del esquema -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Elemento raiz -->
+  <xs:element name="tienda">
+
+      <!-- Es de tipo complejo porque contiene otros elementos -->
+      <xs:complexType>
+            <!-- Elementos en orden -->
+            <!-- En este caso como solo hay 1 os da igual -->
+            <xs:sequence>
+
+              <!-- Producto: Tipo simple: cadena -->
+              <!-- Puede haber 1 ó más productos -->
+              <xs:element name="producto" type="xs:string" maxOccurs="unbounded"/>
+            </xs:sequence>
+      </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+Ahora este documento sería válido:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tienda
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="03-xs-compuesto-2.xsd">
+    
+  <producto>
+    Este es un producto
+  </producto>
+
+  <producto>
+      Otro producto!!!!
+  </producto>
+
+  <producto>
+      Y otro más!!!!
+  </producto>
+
+</tienda>
+```
+
 TODO
 
 ## XML DOM

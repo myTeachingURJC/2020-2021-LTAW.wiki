@@ -701,6 +701,12 @@ Ahora este documento sería válido:
 
 ## XML DOM
 
+* Define una manera estandarizada para acceder y manipular documen-tos XML
+* Todos los elementos del documento XML se pueden acceder a través del DOM, localizarlos, cambiarlos, añadir nuevos o borrar existentes
+* XML  DOM  define  los  objetos,  propiedades  y  métodos  de  todos  los elementos XMLSe puede ver como un modelo estandar de objetos para XMLSe puede ver como un API para programar usando documentos XML
+* Es independiente de lenguaje y de plataforma
+* Está estandarizado por el consorcio W3C
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

@@ -403,11 +403,14 @@ Como es un **documento válido**, no aparecen elementos en rojo en el esquema
 
 #### Sufijos para los elementos
 
-TODO
+Estos son algunos de los **sufijos** más utilizados con los elementos:
 
-* data+ : 1 o más data
-* data* : 0 o más data
-* data? : Un dato opcional (0 ó 1)
+| Notación  | Descripción |
+|-----------|-------------|
+| elemento  | Sólo puede haber 1 elemento |
+| elemento+ | Uno o más elementos         |
+| elemento* | Ninguno, uno o más elmentos |
+| elemento? | Ninguno o uno (elemento opcional) |
 
 #### Documento de definición del lenguaje
 

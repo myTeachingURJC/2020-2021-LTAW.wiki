@@ -5,7 +5,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 8-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender sobre XML
+  * Saber entender y usar archivos XML a nivel práctico
+  * Tener nociones sobre cómo definir nuestros propios lenguajes de marcado
 
 ## Contenido
 

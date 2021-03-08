@@ -699,24 +699,7 @@ Ahora este documento sería válido:
 </tienda>
 ```
 
-TODO
-
 ## XML DOM
-
-* Ejemplos de acceso a ficheros xmls en node
-
-## TODO
-
-
-
-
-
-
-## Research
-
-
-https://www.raulprietofernandez.net/blog/pequenos-trucos/como-validar-documentos-xml-dtds-y-schema-con-xml-copy-editor  
-
 
 # Autor
 

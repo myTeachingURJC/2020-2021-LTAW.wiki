@@ -483,34 +483,32 @@ Veremos algunos **ejemplos** para comprender los esquemas. Ahora tendremos siemp
 
 Los **esquemas** se definen en el **fichero .xsd**, que es también un **fichero XML** por lo que se usa la misma sintáxis. Siempre comenzarán con la declaración `<?xml ... ?>`
 
-Para comenzar el esquema utilizamos su **elemento raiz**: `<xs:schema>` donde `xs` es el prefijo estándar usado para el espacio de nombres. Se podría utilizar otro prefijo diferente, si se quisiera (Aunque nosotros usaremos siempre **xs**). El espacio de nombres estándar es: `xmlns:xs="http://www.w3.org/2001/XMLSchema"`. Por tanto, nuestros esquemas siempre tendrán la siguiente pinta
+Para comenzar el esquema utilizamos su **elemento raiz**: `<xs:schema>` donde `xs` es el prefijo estándar usado para el espacio de nombres. Se podría utilizar otro prefijo diferente, si se quisiera (Aunque nosotros usaremos siempre **xs**). El espacio de nombres estándar es: `xmlns:xs="http://www.w3.org/2001/XMLSchema"`. 
+
+Dentro de este elemento raiz declaramos el resto de elementos del lenguaje, usando `<xs:element name="nombre" ...>`
+
+Por tanto, **nuestros esquemas** siempre tendrán la siguiente pinta
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Elemento raiz del esquema. Se define su espacio
+     de nombres (xs)                                -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Aquí se definen el elemento raiz de mi lenguaje -->
+    <xs:element name="raiz">
+
+     <!-- Aqui se definen el resto de elementos -->
+
+    </xs:element>
+
+</xs:schema>
+```
 
 #### Esquema 1: Elemento simple
 
-
-
-TODO
-
-Los elementos simples se definen dentro del **documento .xsd** de la siguiente manera:
-
-```xml
-  <xs:element name="xxx" type="yyy"/> 
-```
-
-Donde `xs` es el espacio de nombres estándar para la definición de esquemas. Siempre utilizaremos `xs`. El atributo **name** es el nombre del elemento a crear y **type** es su tipo. Los **tipos básicos disponibles** son:
-
-* xs:string --> Cadena de caracteres
-* xs:decimal --> Número en decimal
-* xs:integer --> Número entero
-* xs:boolean --> Valor booleano
-* xs:date --> Fecha
-* xs:time --> Hora
-
-Este es el fichero **01-xs-simple.xsd** que contiene la gramática para un lenguaje que sólo tiene el elmento simple tienda de tipo cadena. 
-
-
-
-Dentro de este elemento raiz declaramos el resto de elementos del lenguaje, usando `<xs:element ...>`
+Definiremos el **lenguaje de mi tienda** de manera que sólo tenga el **elemento simple tienda**, cuyo valor sólo puede ser una **cadena**. Lo definimos en el fichero **01-xs-simple.xsd**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -520,6 +518,15 @@ Dentro de este elemento raiz declaramos el resto de elementos del lenguaje, usan
     </xs:element>
 </xs:schema>
 ```
+
+Los **tipos básicos disponibles** son:
+
+* xs:string --> Cadena de caracteres
+* xs:decimal --> Número en decimal
+* xs:integer --> Número entero
+* xs:boolean --> Valor booleano
+* xs:date --> Fecha
+* xs:time --> Hora
 
 
 

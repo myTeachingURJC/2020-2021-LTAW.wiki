@@ -468,6 +468,14 @@ Se trata de un **documento válido**, por lo que no hay etiquetas en rojo. En la
 
 ### XML Schemas
 
+En XML se utilizaron los **ficheros .dtd** para las gramáticas, de forma que se mantenga la **compatibilidad** con **SGML**. Sin embargo se incluyó una **nueva forma** de definir las gramáticas: **los esquemas XML**. Los archivos de esquemas tiene la **extensión .xsd**
+
+Algunas de las **ventajas** son:
+
+* Los esquemas son más potentes
+* Soporta tipos de datos: String, xxxxxxxxx
+* Se usa el propio lenguaje XML para definir la gramática
+
 ## XML DOM
 
 * Ejemplos de acceso a ficheros xmls en node

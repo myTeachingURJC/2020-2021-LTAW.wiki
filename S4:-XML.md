@@ -476,6 +476,52 @@ Algunas de las **ventajas** son:
 * Soporta tipos de datos: String, xxxxxxxxx
 * Se usa el propio lenguaje XML para definir la gramática
 
+Veremos algunos **ejemplos** para comprender los esquemas. Ahora tendremos siempre **dos documentos**: el **.xml** con nuestro documento y el **.xsd** con la definición de la gramática del lenguaje
+
+#### Estructura de los esquemas
+
+Los **esquemas** se definen en el **fichero .xsd**, que es también un **fichero XML** por lo que se usa la misma sintáxis. Siempre comenzarán con la declaración `<?xml ... ?>`
+
+Para comenzar el esquema utilizamos su **elemento raiz**: `<xs:schema>` donde `xs` es el prefijo estándar usado para el espacio de nombres. Se podría utilizar otro prefijo diferente, si se quisiera (Aunque nosotros usaremos siempre **xs**). El espacio de nombres estándar es: `xmlns:xs="http://www.w3.org/2001/XMLSchema"`. Por tanto, nuestros esquemas siempre tendrán la siguiente pinta
+
+#### Esquema 1: Elemento simple
+
+
+
+TODO
+
+Los elementos simples se definen dentro del **documento .xsd** de la siguiente manera:
+
+```xml
+  <xs:element name="xxx" type="yyy"/> 
+```
+
+Donde `xs` es el espacio de nombres estándar para la definición de esquemas. Siempre utilizaremos `xs`. El atributo **name** es el nombre del elemento a crear y **type** es su tipo. Los **tipos básicos disponibles** son:
+
+* xs:string --> Cadena de caracteres
+* xs:decimal --> Número en decimal
+* xs:integer --> Número entero
+* xs:boolean --> Valor booleano
+* xs:date --> Fecha
+* xs:time --> Hora
+
+Este es el fichero **01-xs-simple.xsd** que contiene la gramática para un lenguaje que sólo tiene el elmento simple tienda de tipo cadena. 
+
+
+
+Dentro de este elemento raiz declaramos el resto de elementos del lenguaje, usando `<xs:element ...>`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="tienda" type="xs:string">
+    </xs:element>
+</xs:schema>
+```
+
+
+
 ## XML DOM
 
 * Ejemplos de acceso a ficheros xmls en node

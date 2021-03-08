@@ -605,6 +605,48 @@ Sin embargo, si añadimos alguna etiqueta dentro de tienda sí que aparecerán e
 
 #### Esquema 2: Elemento dentro de otro elemento
 
+Los **elementos que contienen otros elementos** son del tipo **complejo** (Complex Type). Para indicarlo usamos la etiqueta `xs:complexType`. Dentro de un tipo complejo debemos indicar en qué orden aparecen los elementos, pueden aparecer en cualquier orden (`xs:all`), en un orden concreto (`xs:sequence`) o sólo uno de los dos indicados (`xs:choice`)
+
+En este ejemplo vamos a crear el **elemento producto** dentro de tienda. Este es el esquema:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Comienzo del esquema -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Elemento raiz -->
+  <xs:element name="tienda">
+
+      <!-- Es de tipo complejo porque contiene otros elementos -->
+      <xs:complexType>
+
+            <!-- Elementos en orden -->
+            <!-- En este caso como solo hay 1 os da igual -->
+            <xs:sequence>
+
+              <!-- Producto: Tipo simple: cadena -->
+              <xs:element name="producto" type="xs:string" />
+            </xs:sequence>
+      </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+En el VSCode vemos que **está bien formado**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-14.png)
+
+Ahora creamos el documento **02-xs-compuesto-1.xml** que usa ese esquema. Empezamos poniendo sólo la etiqueta raiz:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-15.png)
+
+Nos sale un error: **no es un documento válido**, ya que tienda debe contener un producto. Añadimos un producto
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-16.png)
+
+Ahora ya es un **documento válido**
+
 TODO
 
 ## XML DOM

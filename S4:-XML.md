@@ -405,6 +405,10 @@ Como es un **documento válido**, no aparecen elementos en rojo en el esquema
 
 TODO
 
+* data+ : 1 o más data
+* data* : 0 o más data
+* data? : Un dato opcional (0 ó 1)
+
 #### Documento de definición del lenguaje
 
 TODO
@@ -417,9 +421,7 @@ TODO
 
 ## TODO
 
-* data+ : 1 o más data
-* data* : 0 o más data
-* data? : Un dato opcional (0 ó 1)
+
 
 
 

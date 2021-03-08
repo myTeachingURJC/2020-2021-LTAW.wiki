@@ -364,6 +364,41 @@ En la parte de OUTLINE vemos todos los productos dentro de la tienda. El documen
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-12.png)
 
+#### Definición 4: Varios niveles de profundidad
+
+En la **definición de la gramática** podemos establecer **todos los niveles de profundidad** que queramos. Vamos a ampliar el ejemplo anterior para que el elemento producto tenga a su vez otros tres elementos: El nombre, la descripción y el stock disponible. De ellos, el **elemento descripción** es **opcional** (algunos productos lo tendrán, pero otros no). 
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE tienda [
+    <!ELEMENT tienda (producto*)>
+
+    <!-- El elemento descripcion es opcional -->
+    <!ELEMENT producto (nombre, descripcion?, stock)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT descripcion (#PCDATA)>
+    <!ELEMENT stock (#PCDATA)>
+]>
+
+<tienda>
+    <producto>
+        <nombre>Alhambra II</nombre>
+        <descripcion>Placa con FPGA ice40HX8K</descripcion>
+        <stock>3</stock>
+    </producto>
+
+    <producto>
+        <nombre>Icestick</nombre>
+        <stock>10</stock>
+    </producto>
+</tienda>
+```
+
+Como es un **documento válido**, no aparecen elementos en rojo en el esquema
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-13.png)
+
 TODO
 
 ### XML Schemas

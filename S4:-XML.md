@@ -39,7 +39,10 @@
 
 
 ## Introducción
-TODO
+
+Los **lenguajes de marcado**, como ya sabemos, son **metalenguajes** que nos permiten **estructurar la información**. Ya conocemos varios. Uno es **HTML**, con el que damos la estructura a las páginas web. Otro es el **markdown**, centrado más en la estrucura de las documentaciones, para poder hacerlas de forma fácil y rápidas
+
+Hoy aprenderemos otro: **XML**. Este lenguaje se usa más para **dar estructura a los datos** que utilizan las aplicaciones. Y además, con XML, podemos construir **nuestros propios** lenguajes de marcado 
 
 ## XML: Crea tu lenguaje de marcado
 

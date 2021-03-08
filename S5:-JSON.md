@@ -19,6 +19,10 @@
 
 TODO
 
+## Almacenamiento e intercambio de datos
+
+TODO
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

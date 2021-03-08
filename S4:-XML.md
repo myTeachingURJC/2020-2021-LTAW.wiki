@@ -555,7 +555,52 @@ Pulsamos en **TAB**. Se autocompleta y el cursos se sitúa dentro de la cadena v
 
 Escribimos `xs:s` y nos aparecen las sugerencias con los **tipos básicos**
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-7.png)
 
+Pulsamos **Tab** y ya lo tenemos. Ahora no aparecerá ningún elemento en rojo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-8.png)
+
+En esta **animación** vemos el proceso completo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-9.gif)
+
+Ahora usamos el esquema en nuestro documento **01-xs-simple.xml**. Para ello hay que comenzar con la etiqueta raiz (`tienda`) donde se define el **espacio de nombres**. El espacio estandarizado tiene el **prefijo xsi** y el identificador es `"http://www.w3.org/2001/XMLSchema-instance"`. Para referenciar el fichero se usa el atributo `noNamespaceSchemaLocation`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tienda xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="01-xs-simple.xsd">
+
+  Esta es mi tienda
+</tienda>
+```
+Por supuesto no tenemos que teclearlo todo nosotros. Basta con que escribamos `sch` y nos aparecerán las sugerencias
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-9.png)
+
+Seleccionamos la segunda: **New XML bound with noNamespaceLocation**
+
+Se nos **despliga** la plantilla
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-10.png)
+
+Escribimos el nombre de la **etiqueta raiz**: `tienda` y le damos al **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-11.png)
+
+Ahora escribimos el **nombre del fichero** con el esquema que queremos usar (01-xs-simple.xsd en nuestro caso)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-12.png)
+
+Por último escribimos una cadena dentro tienda
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-13.png)
+
+Es un documento válido, ya que no aparecen mensajes en rojo
+
+Sin embargo, si añadimos alguna etiqueta dentro de tienda sí que aparecerán errores y el documento ya no será válido
 
 ## XML DOM
 

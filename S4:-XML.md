@@ -323,7 +323,11 @@ Al darle al **TAB** nos aparece el elemento tienda, pero en rojo. Esto es debido
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-9.png)
 
+Si en el cuerpo de `<tienda>` metemos otro elemento distinto de producto, tampoco será un documento válida y nos aparecerán elementos en rojo
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-9.png)
+
+Sólo cuando ponemos la etiqueta `producto`, entonces se convierte en un **documento válido** y no hay elementos en rojo
 
 
 TODO

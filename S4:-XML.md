@@ -522,12 +522,38 @@ Definiremos el **lenguaje de mi tienda** de manera que sólo tenga el **elemento
 
 Los **tipos básicos disponibles** son:
 
-* xs:string --> Cadena de caracteres
-* xs:decimal --> Número en decimal
-* xs:integer --> Número entero
-* xs:boolean --> Valor booleano
-* xs:date --> Fecha
-* xs:time --> Hora
+* `xs:string` --> Cadena de caracteres
+* `xs:decimal` --> Número en decimal
+* `xs:integer` --> Número entero
+* `xs:boolean` --> Valor booleano
+* `xs:date` --> Fecha
+* `xs:time` --> Hora
+
+La **plantilla** para **crear el esquema** la obtenemos fácilmente escribiendo `sch` donde nos aparece la sugerencia **New XML Schema**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-1.png)
+
+Pulsamos **TAB** y aparece la plantilla. El prefijo **xs** está resaltado para indicar que se puede cambiar por el que queramos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-2.png)
+
+Lo dejamos como está, así que apretamos **TAB**. Debemos introducir el nombre del **elemento raiz** de nuestro lenguaje
+
+![]()https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-3.png
+
+Introducimos `tienda`. Y movemos el cursor para introducir el atributo **type** para definir el elemento tienda de **tipo String**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-4.png)
+
+Al teclear `ty` nos aparece la sugerencia de `type`
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-5.png)
+
+Pulsamos en **TAB**. Se autocompleta y el cursos se sitúa dentro de la cadena vacia, para escribir el tipo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-08-xsd-6.png)
+
+Escribimos `xs:s` y nos aparecen las sugerencias con los **tipos básicos**
 
 
 

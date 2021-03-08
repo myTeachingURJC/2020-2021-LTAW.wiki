@@ -28,6 +28,7 @@
     * [Documento de definición del lenguaje](#documento-de-definici%C3%B3n-del-lenguaje)  
   * [XML schemas](#xml-schemas)  
     * [Estructura de los esquemas](#estructura-de-los-esquemas)  
+    * [Esquema 1: Elemento simple](#esquema-1-elemento-simple)
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

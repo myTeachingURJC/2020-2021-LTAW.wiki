@@ -311,6 +311,19 @@ Si añadimos **cualquier etiqueta** dentro de tienda, el documento **NO será v�
 
 #### Definición 2: Elemento dentro de elemento
 
+En este ejemplo se definen dos elementos: `tienda`, que es el raiz, y `producto`. El elemento tienda **sólo contiene el elemento producto** (sólo uno). El **elemento producto es simple**, y sólo contiene **datos**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-7.png)
+
+El tener **definida la gramática** de nuestro lenguaje tiene varias ventajas. Una de ellas es que el **VSCode conoce la estructura de nuestro lenguaje**, y por tanto **nos puede ayudar**. Si partimos del documento anterior sin haber colocado el elemento raiz, al escribir `ti` ya nos ofrece como sugerencia la etiqueta `tienda`. Esto antes no sucecía
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-8.png)
+
+Al darle al **TAB** nos aparece el elemento tienda, pero en rojo. Esto es debido a que **NO es un documento válido**. El contenido de la etiqueta tienda NO es válido, ya que sólo puede ser el elemento producto
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-9.png)
+
+
 
 
 TODO

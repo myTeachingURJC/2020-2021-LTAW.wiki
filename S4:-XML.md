@@ -26,6 +26,7 @@
     * [Definición 4: Varios niveles de profundidad](#definici%C3%B3n-4-varios-niveles-de-profundidad)  
     * [Sufijos para los elementos](#sufijos-para-los-elementos)  
     * [Documento de definición del lenguaje](#documento-de-definici%C3%B3n-del-lenguaje)  
+  * [XML schemas](#xml-schemas)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

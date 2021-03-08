@@ -280,6 +280,18 @@ Este documento define la etiqueta raiz `<tienda>` como un **elemento simple**, q
     Esta es mi tienda
 </tienda>
 ```
+Cada elemento se define con la etiqueta `<!ELEMENT nombre (contenido)>`, donde se especifica el nombre del elemento definido y entre paréntesis los nombres de los elementos que pueden estar en su interior. En este ejemplo tienda es una **etiqueta simple** que sólo puede contener cadenas. Se utiliza el nombre especial `#PCDATA` para indicar que en su cuerpo debe haber datos
+
+La **validación del documento** se hace **automáticamente** en VSCode. Si no fuese válido se indicarían en rojo las etiquetas que dan problemas. Este **ejemplo es válido**, y por tanto no aparecen errores
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-1.png)
+
+Si añadimos **cualquier etiqueta** dentro de tienda, el documento **NO será válido**, ya que en su gramática se ha especificado que sólo puede haber datos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/images/xml-07-dtd-2.png)
+
+#### Definición 2: Elemento dentro de elemento
+
 
 
 TODO

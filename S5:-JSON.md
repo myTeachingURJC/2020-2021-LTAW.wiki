@@ -37,13 +37,13 @@ Como ejemplo vamos a acceder a **nuestros datos en Github**. Por un lado podemos
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-01.png)
 
-
+La URL para acceder directamente a los datos es esta: <https://api.github.com/users/Obijuan>
 
 
 
 TODO
 
-https://api.github.com/users/Obijuan
+
 
 Ejemplo de acceso a github
 

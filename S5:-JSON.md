@@ -79,9 +79,11 @@ Y esto es lo que obtenemos:
   "created_at": "2011-12-26T10:55:43Z",
   "updated_at": "2021-03-09T06:20:51Z"
 }
-
 ```
 
+El servidor nos ha devuelto los datos en **formato JSON**. Si examinamos las **cabeceras del mensaje de respuesta**, en el campo **Content-Type** vemos que el tipo es **application/json**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-02.png)
 
 TODO
 

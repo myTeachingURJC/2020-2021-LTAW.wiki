@@ -28,6 +28,8 @@ Sin embargo, HTTP también se usa para que las **aplicaciones** intercambien **d
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/intro-01.svg)
 
+El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza mediante **formatos** que permiten estructurar estos datos, como **XML** o **JSON**. Recordemos que el protocolo HTTP intercambia **mensajes de texto**. Tanto XML como JSON utilizan texto
+
 TODO
 
 # Autor

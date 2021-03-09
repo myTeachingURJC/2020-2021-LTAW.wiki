@@ -37,8 +37,50 @@ Como ejemplo vamos a acceder a **nuestros datos en Github**. Por un lado podemos
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-01.png)
 
-La URL para acceder directamente a los datos es esta: <https://api.github.com/users/Obijuan>
+La **URL** para **acceder** directamente a los **datos** es esta: <https://api.github.com/users/Obijuan>. Como ejemplo hacemos una petición con **curl**
 
+```
+$ curl https://api.github.com/users/Obijuan
+```
+Y esto es lo que obtenemos:
+
+```
+{
+  "login": "Obijuan",
+  "id": 1286062,
+  "node_id": "MDQ6VXNlcjEyODYwNjI=",
+  "avatar_url": "https://avatars.githubusercontent.com/u/1286062?v=4",
+  "gravatar_id": "",
+  "url": "https://api.github.com/users/Obijuan",
+  "html_url": "https://github.com/Obijuan",
+  "followers_url": "https://api.github.com/users/Obijuan/followers",
+  "following_url": "https://api.github.com/users/Obijuan/following{/other_user}",
+  "gists_url": "https://api.github.com/users/Obijuan/gists{/gist_id}",
+  "starred_url": "https://api.github.com/users/Obijuan/starred{/owner}{/repo}",
+  "subscriptions_url": "https://api.github.com/users/Obijuan/subscriptions",
+  "organizations_url": "https://api.github.com/users/Obijuan/orgs",
+  "repos_url": "https://api.github.com/users/Obijuan/repos",
+  "events_url": "https://api.github.com/users/Obijuan/events{/privacy}",
+  "received_events_url": "https://api.github.com/users/Obijuan/received_events",
+  "type": "User",
+  "site_admin": false,
+  "name": "Juan Gonzalez-Gomez",
+  "company": "URJC",
+  "blog": "http://www.iearobotics.com",
+  "location": "Madrid (Spain)",
+  "email": null,
+  "hireable": null,
+  "bio": "Hola!Soy Obijuan! I'm an assitant professor at the Engineering school of the  URJC University.  I really believe in the opensource spirit of sharing information",
+  "twitter_username": "Obijuan_cube",
+  "public_repos": 132,
+  "public_gists": 1,
+  "followers": 1190,
+  "following": 13,
+  "created_at": "2011-12-26T10:55:43Z",
+  "updated_at": "2021-03-09T06:20:51Z"
+}
+
+```
 
 
 TODO

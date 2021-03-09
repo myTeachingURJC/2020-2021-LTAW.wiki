@@ -32,7 +32,14 @@ El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza 
 
 ## Ejemplos de acceso a datos
 
+https://api.github.com/users/Obijuan
+
+
+
 TODO
+
+Ejemplo de acceso a github
+
 
 Ejemplos de datos (en xml y json)
 

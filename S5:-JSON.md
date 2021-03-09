@@ -32,11 +32,17 @@ El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza 
 
 ## Ejemplos de acceso a datos
 
-https://api.github.com/users/Obijuan
+Como ejemplo vamos a acceder a **nuestros datos en Github**. Por un lado podemos acceder a ellos como **Humanos**, a través de la **página web de usuario**. En mi caso es a través de esta URL: <https://github.com/Obijuan>
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-01.png)
+
+
 
 
 
 TODO
+
+https://api.github.com/users/Obijuan
 
 Ejemplo de acceso a github
 

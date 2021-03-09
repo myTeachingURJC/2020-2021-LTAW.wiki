@@ -33,7 +33,11 @@ El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza 
 
 ## Ejemplos de acceso a datos
 
-Como ejemplo vamos a acceder a **nuestros datos en Github**. Por un lado podemos acceder a ellos como **Humanos**, a través de la **página web de usuario**. En mi caso es a través de esta URL: <https://github.com/Obijuan>
+Vamos a ver algunos **ejemplos** de **acceso a los datos** ofrecidos por los servidores. A través de la URL se indica a qué información se quiere acceder y se pasan parámetros. Esta **interfaz de acceso a los datos** que ofrecen los servidores se denominan **servicios web** (web services)
+
+### Accediendo a mis datos en Github
+
+Vamos a acceder a **nuestros datos en Github**. Por un lado podemos acceder a ellos como **Humanos**, a través de la **página web de usuario**. En mi caso es a través de esta URL: <https://github.com/Obijuan>
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-01.png)
 

@@ -19,7 +19,13 @@
 
 TODO
 
-## Interacción cliente-servidor
+## HTTP: Páginas web y datos
+
+El **protocolo HTTP** nació para servir **páginas web**, que están pensadas para que las lean los **humanos**. Cuando el **navegador** accede a una **página web** se transfieren del servidor al cliente ficheros **html**, ficheros **css**, ficheros **js** e imágenes fundamentalmente
+
+Sin embargo, HTTP también se usa para que las **aplicaciones** intercambien **datos** con el **servidor**. Así, los servidores atienden tanto peticiones para **humanos** (páginas web) como peticiones para **aplicaciones** (servicios web)
+
+(Dibujo)
 
 TODO
 

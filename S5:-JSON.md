@@ -137,6 +137,8 @@ Ejemplos de datos (en xml y json)
 
 * https://aws.random.cat/meow  
 
+### El formato JSON
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

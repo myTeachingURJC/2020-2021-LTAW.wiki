@@ -126,10 +126,16 @@ TODO
 
 Ejemplos de datos (en xml y json)
 
-* https://aws.random.cat/meow  
-* Chuck norris: http://www.icndb.com/api/
 * https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=20
 * https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=text/xml;end=20
+
+### Chuck Norris
+
+* Chuck norris: http://www.icndb.com/api/
+
+### Imágenes de gatos
+
+* https://aws.random.cat/meow  
 
 # Autor
 

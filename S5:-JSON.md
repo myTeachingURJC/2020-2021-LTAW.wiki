@@ -115,16 +115,16 @@ Sin embargo, si nos conectamos a esta URL: <https://www.metaweather.com/api/loca
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-07.png)
 
+Si pinchamos en el botón superior de **Collapse All** se ven los campos principales
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-08.png)
 
 TODO
 
 Ejemplos de datos (en xml y json)
 
 * https://aws.random.cat/meow  
-* https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-19:-API-REST
 * Chuck norris: http://www.icndb.com/api/
-* Tiempo: https://www.metaweather.com/api/
-* Sobre JSON: https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-17:-API-REST.-JSON
 * https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=20
 * https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=text/xml;end=20
 

@@ -85,8 +85,13 @@ El servidor nos ha devuelto los datos en **formato JSON**. Si examinamos las **c
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-02.png)
 
-Esto mismo lo podemos hacer desde el **navegador**. El **firefox** tiene un modo que permite ver los datos recibidos. Si escribimos la **URL de acceso a los datos** obtendremos lo siguiente:
+Esto mismo lo podemos hacer desde el **navegador**. El **firefox** tiene un modo que permite ver los **datos JSON** recibidos. Si escribimos la **URL de acceso a los datos** obtendremos lo siguiente:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-03.png)
+
+**¡¡ESTO NO ES UNA PÁGINA WEB!!** Es un modo resaltado que tiene Firefox para ver los ficheros JSON devueltos por el servidor. Si pinchamos en la pestaña **Raw Data** veremos el **fichero JSON en crudo**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-04.png)
 
 
 TODO

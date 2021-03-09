@@ -141,7 +141,22 @@ Ejemplos de datos (en xml y json)
 
 https://www.json.org/json-en.html
 
+## Conversiones
 
+* De json a variable js
+* De variable js a JSON
+
+## Accediendo a datos JSON
+
+* Navegar??
+* Convertir a variable
+* Acceder a sus diferentes partes
+
+## JSON y XML
+
+## Clientes JSON
+
+Ejemplo de cliente en nodejs??
 
 # Autor
 

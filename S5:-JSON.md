@@ -25,7 +25,7 @@ El **protocolo HTTP** nació para servir **páginas web**, que están pensadas p
 
 Sin embargo, HTTP también se usa para que las **aplicaciones** intercambien **datos** con el **servidor**. Así, los servidores atienden tanto peticiones para **humanos** (páginas web) como peticiones para **aplicaciones** (servicios web)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/intro-01.svg)
 
 TODO
 

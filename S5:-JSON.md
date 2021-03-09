@@ -105,6 +105,11 @@ También podemos acceder a las cabeceras los mensajes HTTP intercambiados, pinch
 
 ### Accediendo a información meteorológica
 
+Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servicios web** para que nuestras aplicaciones los puedan utilizar (Por ejemplo en los teléfonos móviles). Uno de estos servidores es <https://www.metaweather.com/>
+
+Si nos conectamos, por defecto aparecerá una **página web** con el tiempo de tu zona, y la **previsión** para los **próximos 5 días**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-06.png)
 
 TODO
 

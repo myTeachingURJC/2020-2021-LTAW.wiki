@@ -30,9 +30,20 @@ Sin embargo, HTTP también se usa para que las **aplicaciones** intercambien **d
 
 El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza mediante **formatos** que permiten estructurar estos datos, como **XML** o **JSON**. Recordemos que el protocolo HTTP intercambia **mensajes de texto**. Tanto XML como JSON utilizan texto
 
+## Ejemplos de acceso a datos
+
 TODO
 
 Ejemplos de datos (en xml y json)
+
+* https://aws.random.cat/meow  
+* https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-19:-API-REST
+* Chuck norris: http://www.icndb.com/api/
+* Tiempo: https://www.metaweather.com/api/
+* Github: https://api.github.com/users/Obijuan
+* Sobre JSON: https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-17:-API-REST.-JSON
+* https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=20
+* https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=text/xml;end=20
 
 # Autor
 

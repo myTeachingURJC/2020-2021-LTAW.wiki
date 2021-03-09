@@ -32,6 +32,8 @@ El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza 
 
 TODO
 
+Ejemplos de datos (en xml y json)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

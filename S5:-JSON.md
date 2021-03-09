@@ -85,11 +85,11 @@ El servidor nos ha devuelto los datos en **formato JSON**. Si examinamos las **c
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-02.png)
 
+Esto mismo lo podemos hacer desde el **navegador**. El **firefox** tiene un modo que permite ver los datos recibidos. Si escribimos la **URL de acceso a los datos** obtendremos lo siguiente:
+
+
+
 TODO
-
-
-
-Ejemplo de acceso a github
 
 
 Ejemplos de datos (en xml y json)

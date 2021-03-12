@@ -152,7 +152,9 @@ Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La
 
 ## El formato JSON
 
-https://www.json.org/json-en.html
+El **formato JSON** es muy sencille, y es legible por los humanos, aunque tiene una sintáxis escueta. En la [web oficial de JSON](https://www.json.org/json-en.html) está descrito en detalle
+
+
 
 ## Conversiones
 

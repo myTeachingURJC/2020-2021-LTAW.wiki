@@ -182,6 +182,14 @@ Es el valor estándar usado para indicar que no hay valor
 ```json
 "null"
 ```
+##### "true"
+
+Valor estándar para indicar que algo es verdadero o que está activado
+
+```json
+"true"
+```
+
 
 TODO
 

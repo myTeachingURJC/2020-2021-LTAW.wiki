@@ -319,7 +319,7 @@ Y este es el archivo **JSON**:
   }
 ]
 ```
-Si los ponemos en paralelo se comparan mejor. La relación es prácticamente uno a uno
+Si los ponemos en **paralelo** se comparan mejor. La relación es prácticamente uno a uno
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/json-xml-01.svg)
 

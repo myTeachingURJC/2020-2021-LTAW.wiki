@@ -138,11 +138,10 @@ https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/js
 
 ### Otros servicios
 
+Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La mayoría de ellos son simples experimentos que han hecho para aprender. Algunos de estos servicios son muy útiles para aprender a hacer tus propias aplicaciones que accdeden a información remota
 
+* **Chistes sobre Chuck Norris**: <http://www.icndb.com/api/>
 
-### Chuck Norris
-
-* Chuck norris: http://www.icndb.com/api/
 
 ### Imágenes de gatos
 

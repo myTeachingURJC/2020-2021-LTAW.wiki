@@ -169,6 +169,20 @@ Estas son algunas de sus **características**:
 
 ### Elementos de JSON
 
+Dado que JSON está pensado para ser **un valor** pasado como **parámetro** a una función o bien el **valor devuelto** por una función, el archivo json está formado por UN **UNICO ELEMENTO**. Este elemento puede ser bien un **Elemento simple** o un **elemento compuesto** (formado por otros elementos)
+
+#### Elementos simples
+
+Son 5 tipos: "null", "true", "false", Cadenas y números
+
+##### "null"
+
+Es el valor estándar usado para indicar que no hay valor
+
+```json
+"null"
+```
+
 TODO
 
 ## Conversiones

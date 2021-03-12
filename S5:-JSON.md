@@ -280,6 +280,10 @@ En la pestaña de OUTLINE vemos su estructura. Sabemos que es un **fichero bien 
 
 En el editor está resaltado en **rojo** la **propiedad x**. Si ponemos el cursos encima nos indica la causa del error: Las propiedades deben estar siempre entre comillas. También vemos en la parte del esquema (OUTLINE) que hay elementos en rojo: hay errores
 
+## JSON y XML
+
+TODO
+
 ## Conversiones
 
 * De json a variable js
@@ -290,8 +294,6 @@ En el editor está resaltado en **rojo** la **propiedad x**. Si ponemos el curso
 * Navegar??
 * Convertir a variable
 * Acceder a sus diferentes partes
-
-## JSON y XML
 
 ## Clientes JSON
 

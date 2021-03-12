@@ -329,7 +329,7 @@ Las **principales diferencias** son:
 * En XML hay que definir la codificación (En Json es UTF-8 por defecto)
 * XML permite validar los datos (pero JSON no)
 
-## Conversiones
+## JSON y Javascript
 
 * De json a variable js
 * De variable js a JSON

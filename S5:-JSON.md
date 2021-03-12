@@ -141,16 +141,14 @@ https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/js
 
 Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La mayoría de ellos son simples experimentos que han hecho para aprender. Algunos de estos servicios son muy útiles para aprender a hacer tus propias aplicaciones que acceden a información remota
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-11.png)
+
 * **Chistes sobre Chuck Norris**: API: <http://www.icndb.com/api/>. Colección de chistes cortos sobre Chuck Norris, en inglés. Estos son algunos ejemplos:
   * <http://api.icndb.com/jokes/count>: Leer la cantidad de chistes disponibles en la base de datos
   * <http://api.icndb.com/jokes/random>: Obtener un chiste aleatorio
+* **Imágenes de gatos**: <https://aws.random.cat/meow>. Los gatos han sido los grandes impulsores de Internet. Accediendo a este servicio se obtiene una imagen aleatoria de gatos (Devuelve la URL de la foto)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-11.png)
-
-
-### Imágenes de gatos
-
-* https://aws.random.cat/meow  
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-12.png)
 
 ## El formato JSON
 

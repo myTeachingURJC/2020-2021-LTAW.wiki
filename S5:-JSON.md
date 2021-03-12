@@ -153,11 +153,11 @@ Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La
 
 ## El formato JSON
 
-**JSON** es un **formato ligero** para el **intercambio de datos** entre aplicaciones. Tiene dos **ventajas** fundamentale:
+**JSON** es un **formato ligero** para el **intercambio de datos** entre aplicaciones. Tiene dos **ventajas** fundamentales:
 * Es sencillo y legible por humanos
 * Es fácil para las máquinas generarlo y analizarlo
 
-Todos los detalles de su gramática se encuentran en la [web oficial de JSON](https://www.json.org/json-en.html)
+Todos los **detalles** de su **gramática** se encuentran en la [web oficial de JSON](https://www.json.org/json-en.html)
 
 
 

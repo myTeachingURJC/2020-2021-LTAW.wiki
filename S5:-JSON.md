@@ -152,7 +152,11 @@ Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La
 
 ## El formato JSON
 
-El **formato JSON** es muy sencille, y es legible por los humanos, aunque tiene una sintáxis escueta. En la [web oficial de JSON](https://www.json.org/json-en.html) está descrito en detalle
+**JSON** es un **formato ligero** para el **intercambio de datos** entre aplicaciones. Tiene dos **ventajas** fundamentale:
+* Es sencillo y legible por humanos
+* Es fácil para las máquinas generarlo y analizarlo
+
+Todos los detalles de su gramática se encuentran en la [web oficial de JSON](https://www.json.org/json-en.html)
 
 
 

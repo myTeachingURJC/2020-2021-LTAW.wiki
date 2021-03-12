@@ -332,6 +332,11 @@ Las **principales diferencias** son:
 
 ## JSON y Javascript
 
+TODO:
+
+* estándar los objetos literales ECMAScript: copy & paste
+
+
 * De json a variable js
 * De variable js a JSON
 

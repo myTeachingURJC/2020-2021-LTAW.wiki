@@ -323,7 +323,11 @@ Si los ponemos en paralelo se comparan mejor. La relación es prácticamente uno
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/json-xml-01.svg)
 
-TODO
+Las **principales diferencias** son:
+
+* XML es más "verboso"
+* En XML hay que definir la codificación (En Json es UTF-8 por defecto)
+* XML permite validar los datos (pero JSON no)
 
 ## Conversiones
 

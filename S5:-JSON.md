@@ -176,21 +176,22 @@ Dado que JSON está pensado para ser **un valor** pasado como **parámetro** a u
 
 Son **5 tipos**: "null", "true", "false", Cadenas y números
 
-##### "null"
-
-Es el valor estándar usado para indicar que no hay valor
+* "null": Es el valor estándar usado para indicar que no hay valor
 
 ```json
 "null"
 ```
-##### "true"
 
-Valor estándar para indicar que algo es verdadero o que está activado
+* "true": Valor estándar para indicar que algo es verdadero o que está activado
 
 ```json
 "true"
 ```
+* "false": Valor estándar para indicar que algo es falso o que no está activado
 
+```json
+"false"
+```
 
 TODO
 

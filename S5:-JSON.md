@@ -269,7 +269,15 @@ Todos estos son **ejemplos** de ficheros json válidos, que contienen **1 objeto
 
 ## JSON y VSCode
 
-TODO
+El VSCode hace el **análisis sintáctico** de los **ficheros json** sobre la marcha, por lo que resulta muy útil. En este pantallazo vemos un ejemplo de un fichero json que contiene un objecto con las propiedades **nombre** y **posición**. Esta última es a su vez otro objeto
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/json-vscode-01.png)
+
+En la pestaña de OUTLINE vemos su estructura. Sabemos que es un **fichero bien formado** porque no hay elementos en rojo en esta estructura. Si ahora cometemos un error, lo que aparece es esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/json-vscode-02.png)
+
+En el editor está resaltado en **rojo** la **propiedad x**. Si ponemos el cursos encima nos indica la causa del error: Las propiedades deben estar siempre entre comillas. También vemos en la parte del esquema (OUTLINE) que hay elementos en rojo: hay errores
 
 ## Conversiones
 

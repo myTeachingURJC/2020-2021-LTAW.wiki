@@ -15,6 +15,7 @@
   * [Accediendo a información meteorológica](#accediendo-a-informaci%C3%B3n-meteorol%C3%B3gica)  
   * [Genoma humano](#genoma-humano)  
   * [Otros servicios](#otros-servicios)  
+* [El formato JSON](#el-formato-json)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

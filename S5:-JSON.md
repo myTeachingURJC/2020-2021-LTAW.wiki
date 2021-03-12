@@ -20,6 +20,7 @@
     * [Elementos simples](#elementos-simples)  
     * [Elementos compuestos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON#elementos-compuestos)  
 * [JSON y VSCode](#json-y-vscode)  
+* [JSON y xml](#json-y-xml)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

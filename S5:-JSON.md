@@ -192,6 +192,81 @@ Son **5 tipos**: "null", "true", "false", Cadenas y números
 ```json
 "false"
 ```
+* **Cadenas**: Cualquier valor  situado entre comillas. Se usa el carácter '\' como secuencia de escape para dotar de significado especial a los siguientes caracteres:
+  * `\\`: Carácter '\'
+  * `\/`: Carácter '/'
+  * `\b`: Retroceso (Backspace)
+  * `\n`: Salto de linea (LF)
+  * '\r`: Salto de carro (CR)
+  * `\t`: Tabulador (TAB)
+  * `\uxxxx`: Numero hexadecimal. Donde x son dígitos hexadecimales: `\u01ab`
+
+Ejemplo de fichero json con una cadena
+
+```json
+"Esta es una cadena valida\n"
+```
+* **Números**: Expresados en base 10 (decimal). Ej: `3424`, `-34`. Con parte entera y decimales: `3.1415` ó en notación científica: `3e8`
+
+```json
+3.1415
+```
+#### Elementos compuestos
+
+Son elementos que contienen otros elmentos a su vez (tanto simples como compuestos)
+
+* **Objeto**: Contiene una colección de pares Nombre/valor. El nombre SIEMPE va entrecomillado (`"`), igual que las cadenas. El valor puede ser cualquiera de los elementos conocidos (simples o compuestos)
+
+Todos estos son **ejemplos** de ficheros json válidos, que contienen **1 objeto**:
+
+**Objeto vacio**
+
+```json
+{}
+```
+
+**Objeto con dos propiedades**: x, y
+
+```json
+{ "x":5, "y": 6 }
+```
+**Objeto con otro objeto dentro**
+
+```json
+{
+    "nombre": "bola",
+    "posicion": {
+        "x": 5.3,
+        "y": 2.0
+    }
+}
+```
+
+* **Array**: Una lista ordenada de elementos (que pueden ser simples o compuestos a su vez)
+
+**Arrray vacio**
+
+```json
+[]
+```
+**Array con dos elementos**
+
+```json
+[ 534.3, "null"]
+```
+
+**Array con varios elementos**
+```json
+[ 3, "true", "hola", {"a":2, "b": "false"}]
+```
+
+**Array con arrays**
+
+```json
+[ [1,2], ["hola", ":-)"]]
+```
+
+## JSON y VSCode
 
 TODO
 

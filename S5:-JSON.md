@@ -159,7 +159,16 @@ Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La
 
 Todos los **detalles** de su **gramática** se encuentran en la [web oficial de JSON](https://www.json.org/json-en.html)
 
+Estas son algunas de sus **características**:
 
+* **Codificación UTF-8** por defecto. No se especifica explícitamente en el fichero
+* Su notación es un **subconjunto** de [ECMAScript](https://es.wikipedia.org/wiki/ECMAScript) para los objetos literales. Por ello es especialmente fácil trabajar con JSON desde Javascript
+* **Tipo MIME**: `application/json`
+* Integrado en casi todos los lenguajes de programación
+
+### Elementos de JSON
+
+TODO
 
 ## Conversiones
 

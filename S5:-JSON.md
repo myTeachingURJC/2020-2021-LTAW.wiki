@@ -327,8 +327,8 @@ Si los ponemos en **paralelo** se comparan mejor. La relación es prácticamente
 Las **principales diferencias** son:
 
 * XML es más "verboso"
-* En XML hay que definir la codificación (En Json es UTF-8 por defecto)
-* XML permite validar los datos (pero JSON no)
+* En XML hay que **definir la codificación** (En Json es UTF-8 por defecto)
+* XML permite **validar** los datos contra una gramática (pero JSON no)
 
 ## JSON y Javascript
 

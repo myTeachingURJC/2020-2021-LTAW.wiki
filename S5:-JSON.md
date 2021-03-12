@@ -122,12 +122,23 @@ Si pinchamos en el botón superior de **Collapse All** se ven los campos princip
 
 ### Genoma humano
 
-TODO
+El [Proyecto Ensembl](https://www.ensembl.org/index.html) contiene el gnome completo de varios vertebrados, incluidos los humanos. Accediendo a sus páginas web se pueden hacer búsquedas de los genes. Por ejemplo, en esta captura se muestran la página con información sobre el [gen humano FRAT1](https://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165879;r=10:97319271-97321915)
 
-Ejemplos de datos (en xml y json)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-09.png)
 
-* https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=20
-* https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=text/xml;end=20
+Ensembl tiene una enorme **base de datos** con muchísima información a la que se puede acceder vía **páginas web** (para humanos) o bien hacer búsquedas a través de **sus web services** (aplicaciones). Aquí puedes encontrar la [API completa](https://rest.ensembl.org/), que es pública
+
+Este es un ejemplo de petición, en el que se obtienen las 100 primeras bases del cromosoma humano FRAT1, cuyo identificador es `ENSG00000165879`. La información se solicita en **formato JSON** mediante el parámetro `content-type=application/json`. Con el parámetro `end=100` se indica que sólo se quieren ver las **100** primeras **bases** del cromosoma
+
+```
+https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=100
+```
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-10.png)
+
+### Otros servicios
+
+
 
 ### Chuck Norris
 

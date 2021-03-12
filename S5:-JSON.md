@@ -21,6 +21,7 @@
     * [Elementos compuestos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON#elementos-compuestos)  
 * [JSON y VSCode](#json-y-vscode)  
 * [JSON y XML](#json-y-xml)  
+* [JSON y Javascript](#json-y-javascript)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

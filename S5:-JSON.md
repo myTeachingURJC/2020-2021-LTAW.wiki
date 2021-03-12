@@ -17,6 +17,7 @@
   * [Otros servicios](#otros-servicios)  
 * [El formato JSON](#el-formato-json)  
   * [Elementos de JSON](#elementos-de-json)  
+    * [Elementos simples](#elementos-simples)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

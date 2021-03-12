@@ -174,7 +174,7 @@ Dado que JSON está pensado para ser **un valor** pasado como **parámetro** a u
 
 #### Elementos simples
 
-Son 5 tipos: "null", "true", "false", Cadenas y números
+Son **5 tipos**: "null", "true", "false", Cadenas y números
 
 ##### "null"
 

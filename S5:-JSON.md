@@ -283,6 +283,46 @@ En el editor está resaltado en **rojo** la **propiedad x**. Si ponemos el curso
 
 ## JSON y XML
 
+JSON y XML son ambos **lenguajes** para **definir una estructura** en los datos. Como ejemplo de comparación usaremos el **ejemplo** del elemento **tienda**, que contiene **productos**
+
+Este es el **archivo en XML**: (Se ha omitido la gramática de definición del lenguaje)
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tienda>
+    <producto>
+        <nombre>Alhambra II</nombre>
+        <descripcion>Placa con FPGA ice40HX8K</descripcion>
+        <stock>3</stock>
+    </producto>
+
+    <producto>
+        <nombre>Icestick</nombre>
+        <stock>10</stock>
+    </producto>
+</tienda>
+```
+
+Y este es el archivo **JSON**:
+
+```json
+[
+  {
+    "nombre": "Alhambra II",
+    "descripción": "Placa con FPGA ice40HX8K",
+    "stock": 3
+  },
+  {
+    "nombre": "Icestick",
+    "stock": 10
+  }
+]
+```
+Si los ponemos en paralelo se comparan mejor. La relación es prácticamente uno a uno
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/json-xml-01.svg)
+
 TODO
 
 ## Conversiones

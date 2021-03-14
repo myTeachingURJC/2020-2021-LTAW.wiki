@@ -505,6 +505,8 @@ console.log("Información guardada en fichero: " + FICHERO_JSON_OUT);
 
 ## Clientes JSON
 
+
+
 Ejemplo de cliente en nodejs??
 
 # Autor
@@ -519,5 +521,6 @@ Ejemplo de cliente en nodejs??
 
 # Enlaces
 
+* [Clientes HTTP en node](https://www.digitalocean.com/community/tutorials/how-to-create-an-http-client-with-core-http-in-node-js)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

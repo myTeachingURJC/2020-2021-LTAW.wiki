@@ -4,7 +4,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 15-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender el formato JSON
+  * Saber cómo se intercambian datos entre cliente y servidor
+  * Manejo de JSON desde VSCode
 
 ## Contenido
 

@@ -409,8 +409,9 @@ console.log("Productos en la tienda: " + tienda.length);
 tienda.forEach((element, index)=>{
   console.log("Producto: " + (index + 1) + ": " + element["nombre"]);
 });
-
 ```
+
+#### Ejemplo 3: Elemento tienda en formato JSON en un fichero
 
 TODO:
 

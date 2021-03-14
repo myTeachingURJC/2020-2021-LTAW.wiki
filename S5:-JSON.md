@@ -37,7 +37,7 @@
 
 ## Introducción
 
-TODO
+El **formato JSON** es una **forma sencilla** de **estructurar los datos** y de **intercambiarlos** entre aplicaciones. Aprenderemos más sobre este formato y cómo usarlo desde nuestros **programas en node.js**
 
 ## HTTP: Páginas web y datos
 

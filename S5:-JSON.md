@@ -24,6 +24,7 @@
 * [JSON y Javascript](#json-y-javascript)  
   * [Ejemplo 1: Elemento tienda](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON#ejemplo-1-elemento-tienda)  
   * [Conversión de JSON a variables Javascript](#conversi%C3%B3n-de-json-a-variables-javascript)  
+    * [Ejemplo 2: Elemento tienda en formato Json en una cadena](#ejemplo-2-elemento-tienda-en-formato-json-en-una-cadena)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

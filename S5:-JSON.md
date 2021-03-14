@@ -27,7 +27,7 @@
     * [Ejemplo 2: Elemento tienda en formato Json en una cadena](#ejemplo-2-elemento-tienda-en-formato-json-en-una-cadena)  
     * [Ejemplo 3: Elemento tienda formato JSON en un fichero](#ejemplo-3-elemento-tienda-en-formato-json-en-un-fichero)  
   * [Conversión de variable a formato JSON](#conversi%C3%B3n-de-variable-a-formato-json)  
-    * [Ejemplo 4: Modificación de la tienda y escritura a un fichero](#ejemplo-4-modificaci%C3%B3n-de-la-tienda-y-escritura-a-un-fichero))  
+    * [Ejemplo 4: Modificación de la tienda y escritura a un fichero](#ejemplo-4-modificaci%C3%B3n-de-la-tienda-y-escritura-a-un-fichero) 
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

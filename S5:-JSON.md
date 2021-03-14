@@ -513,7 +513,7 @@ El siguiente programa es un cliente que se conecta a la URL de **metaweather** q
 
 Los datos recibidos, si la petición es correcta, se reciben por el stream de entrada y se van almacenando en la variable data. Cuando se ha terminado de recibir todos los datos convierte a variable y se accede a los campos de la estructura para obtener el lugar, la temperatura y la hora:
 
-```nodejs
+```node
 const https = require('https');
 
 const ENDPOINT = "https://www.metaweather.com/api/location/766273/";

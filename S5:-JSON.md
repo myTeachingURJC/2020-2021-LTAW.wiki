@@ -460,11 +460,11 @@ tienda.forEach((element, index)=>{
 ```
 ### Conversión de variable a formato JSON
 
+También podemos hacer la **operación inversa**: pasar una **variable** a **formato JSON**. Se hace con el método: `JSON.stringify(variable)`
 
+#### Ejemplo 4: Modificación de la tienda y escritura a un fichero
 
-#### Ejemplo 4: 
-
-* De variable js a JSON
+TODO
 
 ## Accediendo a datos JSON
 

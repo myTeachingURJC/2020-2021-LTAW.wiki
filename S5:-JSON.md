@@ -385,7 +385,7 @@ Para acceder al **nombre de los productos** se puede utilizar bien la notación 
 
 El funcionamiento del ejemplo es el mismo que el anterior
 
-```json
+```js
 //-- Cadena con la estructura de la tienda en JSON
 const tienda_json = `[
   {

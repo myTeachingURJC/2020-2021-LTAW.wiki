@@ -178,23 +178,23 @@ Dado que JSON está pensado para ser **un valor** pasado como **parámetro** a u
 
 #### Elementos simples
 
-Son **5 tipos**: "null", "true", "false", Cadenas y números
+Son **5 tipos**: null, true, false, Cadenas y números
 
-* **"null"**: Es el valor estándar usado para indicar que no hay valor
+* **null**: Es el valor estándar usado para indicar que no hay valor
 
 ```json
-"null"
+null
 ```
 
 * **"true"**: Valor estándar para indicar que algo es verdadero o que está activado
 
 ```json
-"true"
+true
 ```
 * **"false"**: Valor estándar para indicar que algo es falso o que no está activado
 
 ```json
-"false"
+false
 ```
 * **Cadenas**: Cualquier valor  situado entre comillas. Se usa el carácter '\' como secuencia de escape para dotar de significado especial a los siguientes caracteres:
   * `\\`: Carácter '\'
@@ -331,6 +331,43 @@ Las **principales diferencias** son:
 * XML permite **validar** los datos contra una gramática (pero JSON no)
 
 ## JSON y Javascript
+
+El **formato JSON** es un subconjunto de la forma en la que se crean **objetos literles en Javascript**. Veremos ejemplos de creación de objetos literales directament en javascript y luego leyéndolos de un fichero .json
+
+### Ejemplo 1: Elemento tienda
+
+Creamos el elemento tienda que contiene dos productos. Luego recorremos la estructura y mostrarmos en la consola información:
+
+```js
+//-- Crear la variable tienda, que es una estructura formada
+//-- por dos productos
+const tienda = [
+  {
+    nombre: "Alhambra II",
+    descripcion: "Placa con FPGA ice40HX8K",
+    stock: 3
+  },
+  {
+    nombre: "Icestick",
+    stock: 10
+  }
+];
+
+//-- Mostrar informacion sobre la tienda
+console.log("Productos en la tienda: " + tienda.length);
+
+//-- Recorrer el array de productos
+tienda.forEach((element, index)=>{
+  console.log("Producto: " + (index + 1) + ": " + element.nombre);
+});
+```
+
+### Ejemplo 2: Elemento tienda en formato JSON en una cadena
+
+Para definir la **misma estructura** de la tienda pero en **formato JSON**, los nombres de las propiedades de los objetos se deben poner entre **comillas**. Para **obtener una variable** a partir de un **texto en JSON** utilizamos el método `JSON.parse(cadena)`
+
+```json
+```
 
 TODO:
 

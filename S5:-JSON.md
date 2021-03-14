@@ -505,6 +505,11 @@ console.log("Información guardada en fichero: " + FICHERO_JSON_OUT);
 
 ## Clientes JSON
 
+Los **clientes HTTP **se crean muy fácilmente en nodo, usando el módulo http/https. Esto nos permite crear scripts muy fácilmente para obtener datos de los servidores. Para realizar una petición GET basta con usar el método: `https.get(URL, callback)`
+
+### Ejemplo 5: Cliente para obtener la temperatura de madrid
+
+El siguiente programa es un cliente que se conecta a la URL de **metaweather** que vimos en la sección 
 
 
 Ejemplo de cliente en nodejs??

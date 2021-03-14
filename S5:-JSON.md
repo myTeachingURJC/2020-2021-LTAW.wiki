@@ -416,7 +416,7 @@ tienda.forEach((element, index)=>{
 
 Este es el mismo ejemplo pero ahora la **cadena JSON** se lee directamente de este **fichero**:
 
-Fichero: Ej-03-tienda-json-fich.json:
+Fichero: **Ej-03-tienda-json-fich.json**:
 
 ```json
 [
@@ -432,9 +432,9 @@ Fichero: Ej-03-tienda-json-fich.json:
 ]
 ```
 
-Desde el programa en javascript se lee este fichero y se crea la variable tienda con esta estructura
+Desde el **programa en javascript** se **lee** este **fichero** y se **crea** la **variable tienda** con esta estructura
 
-```json
+```js
 //-- Crear una variable con la estructura definida
 //-- en un fichero JSON
 
@@ -457,7 +457,11 @@ tienda.forEach((element, index)=>{
   console.log("Producto: " + (index + 1) + ": " + element["nombre"]);
 });
 ```
+### Conversión de variable a formato JSON
 
+
+
+#### Ejemplo 4: 
 
 * De variable js a JSON
 

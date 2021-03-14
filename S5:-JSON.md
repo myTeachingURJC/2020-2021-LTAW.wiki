@@ -509,10 +509,45 @@ Los **clientes HTTP **se crean muy fácilmente en nodo, usando el módulo http/h
 
 ### Ejemplo 5: Cliente para obtener la temperatura de madrid
 
-El siguiente programa es un cliente que se conecta a la URL de **metaweather** que vimos en la sección 
+El siguiente programa es un cliente que se conecta a la URL de **metaweather** que vimos en la sección [Accediendo a la información meteorológica](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON#accediendo-a-informaci%C3%B3n-meteorol%C3%B3gica)
 
+Los datos recibidos, si la petición es correcta, se reciben por el stream de entrada y se van almacenando en la variable data. Cuando se ha terminado de recibir todos los datos convierte a variable y se accede a los campos de la estructura para obtener el lugar, la temperatura y la hora:
 
-Ejemplo de cliente en nodejs??
+```nodejs
+const https = require('https');
+
+const ENDPOINT = "https://www.metaweather.com/api/location/766273/";
+
+let request = https.get(ENDPOINT, (res) => { 
+    if (res.statusCode !== 200 ) {
+        console.error("Error");
+        console.log("Código de respuesta: " + res.statusCode);
+        res.resume();
+        return;
+    }
+
+    let data = '';
+
+    res.on('data', (chunk) => {
+        data += chunk;
+    });
+
+    res.on('close', () => {
+        console.log('Datos recibidos');
+
+        //-- Obtener la variable con la informacion
+        let tiempo = JSON.parse(data);
+
+        let temp = tiempo.consolidated_weather[0].the_temp;
+
+        console.log("Lugar: " + tiempo.title);
+        console.log("Temperatura: " + temp);
+        console.log("Hora: " + tiempo.time);
+        
+    });
+   
+});
+```
 
 # Autor
 

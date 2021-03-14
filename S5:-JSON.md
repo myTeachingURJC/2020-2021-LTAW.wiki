@@ -26,6 +26,7 @@
   * [Conversión de JSON a variables Javascript](#conversi%C3%B3n-de-json-a-variables-javascript)  
     * [Ejemplo 2: Elemento tienda en formato Json en una cadena](#ejemplo-2-elemento-tienda-en-formato-json-en-una-cadena)  
     * [Ejemplo 3: Elemento tienda formato JSON en un fichero](#ejemplo-3-elemento-tienda-en-formato-json-en-un-fichero)  
+  * [Conversión de variable a formato JSON](#conversi%C3%B3n-de-variable-a-formato-json)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

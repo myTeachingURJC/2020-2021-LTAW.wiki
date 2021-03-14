@@ -414,7 +414,49 @@ tienda.forEach((element, index)=>{
 
 #### Ejemplo 3: Elemento tienda en formato JSON en un fichero
 
-TODO:
+Este es el mismo ejemplo pero ahora la **cadena JSON** se lee directamente de este **fichero**:
+
+Fichero: Ej-03-tienda-json-fich.json:
+
+```json
+[
+    {
+      "nombre": "Alhambra II",
+      "descripcion": "Placa con FPGA ice40HX8K",
+      "stock": 3
+    },
+    {
+      "nombre": "Icestick",
+      "stock": 10
+    }
+]
+```
+
+Desde el programa en javascript se lee este fichero y se crea la variable tienda con esta estructura
+
+```json
+//-- Crear una variable con la estructura definida
+//-- en un fichero JSON
+
+const fs = require('fs');
+
+//-- Npmbre del fichero JSON a leer
+const FICHERO_JSON = "Ej-03-tienda-json-fich.json"
+
+//-- Leer el fichero JSON
+const  tienda_json = fs.readFileSync(FICHERO_JSON);
+
+//-- Crear la estructura tienda a partir del contenido del fichero
+const tienda = JSON.parse(tienda_json);
+
+//-- Mostrar informacion sobre la tienda
+console.log("Productos en la tienda: " + tienda.length);
+
+//-- Recorrer el array de productos
+tienda.forEach((element, index)=>{
+  console.log("Producto: " + (index + 1) + ": " + element["nombre"]);
+});
+```
 
 
 * De variable js a JSON

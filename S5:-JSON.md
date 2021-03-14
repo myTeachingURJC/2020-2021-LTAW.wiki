@@ -22,6 +22,7 @@
 * [JSON y VSCode](#json-y-vscode)  
 * [JSON y XML](#json-y-xml)  
 * [JSON y Javascript](#json-y-javascript)  
+ * [Ejemplo 1: Elemento tienda](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON#ejemplo-1-elemento-tienda)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

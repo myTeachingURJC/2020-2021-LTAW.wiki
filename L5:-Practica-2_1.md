@@ -48,7 +48,7 @@ Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas caracter
 
 La tienda deberá tener una **base de datos** implementada en el fichero **tienda.json**. Debe contener los siguientes **datos**:
 
-* **Usuarios**: Todos los usuarios registrados en la tienda. Debe haber al menos dos: el usuario root y un usuario normal. Cada usuario tiene un nombre (el que se usa para el login), un nombre real y una dirección de correo
+* **Usuarios**: Todos los usuarios registrados en la tienda. Debe haber al menos dos: el usuario **root** y un **usuario normal**. Cada usuario tiene un **nombre** (el que se usa para el login), un **nombre real** y una **dirección de correo**
 
 * **Productos**: Todos los productos disponibles en la tienda. Para cada producto, al menos se deberá tener la siguiente información: nombre, descripción, precio y cantidad en stock
 

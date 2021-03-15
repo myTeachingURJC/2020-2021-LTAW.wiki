@@ -37,8 +37,8 @@
 
 # Estudiantes
 
-* [RAQUEL GALÁN MONTES](https://github.com/raquelgalan) ([Repositorio](https://github.com/raquelgalan/2020-2021-LTAW-Practicas)) (Wiki no creada)  
-* [SERGIO ALADID DE ANDRES](https://github.com/sergioaladid)
+
+* [SERGIO ALADID DE ANDRES](https://github.com/sergioaladid) ([Repo](https://github.com/sergioaladid/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/sergioaladid/2020-2021-LTAW-Practicas/wiki))
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr)
 * [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti)
 * [JONATHAN ALEXANDER TOCTAGUANO QUEZADA](https://github.com/tqjonathan)
@@ -74,6 +74,8 @@
 * [ALBERTO GARCIA ZAFRA](https://github.com/perto97)
 * [RAUL MESONERO FERNANDEZ](https://github.com/RaulMesoneroFernandezz)
 
+-----
+* [RAQUEL GALÁN MONTES](https://github.com/raquelgalan) ([Repositorio](https://github.com/raquelgalan/2020-2021-LTAW-Practicas)) (Wiki no creada)  
 
 ### Erasmus
 

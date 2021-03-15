@@ -16,6 +16,7 @@
   * [Base de datos en fichero JSON](#base-de-datos-en-fichero-json)  
   * [Front-end](#front-end)  
   * [Mejoras](#mejoras)  
+  * [Usuarios](#usuarios)  
 * [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)

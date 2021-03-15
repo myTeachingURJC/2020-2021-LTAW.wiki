@@ -19,6 +19,7 @@
   * [Usuarios](#usuarios)  
   * [Login](#login)  
   * [Carrito de la compra](#carrito-de-la-compra)  
+  * [Procesamiento de la compra](#procesamiento-de-la-compra)  
 * [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)

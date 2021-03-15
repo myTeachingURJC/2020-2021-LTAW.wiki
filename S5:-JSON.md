@@ -197,12 +197,12 @@ Son **5 tipos**: null, true, false, Cadenas y números
 null
 ```
 
-* **"true"**: Valor estándar para indicar que algo es verdadero o que está activado
+* **true**: Valor estándar para indicar que algo es verdadero o que está activado
 
 ```json
 true
 ```
-* **"false"**: Valor estándar para indicar que algo es falso o que no está activado
+* **false**: Valor estándar para indicar que algo es falso o que no está activado
 
 ```json
 false

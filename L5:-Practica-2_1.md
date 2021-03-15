@@ -6,8 +6,8 @@
 * **Fecha**: Martes, 16 de Febrero de 2021
 * **Objetivos de la sesión**: 
   * Enunciado práctica 2
-  * Practicar con JSON
-  * Aprender a utilizar los paquetes de Node: NPM
+  * Practicar con JSON desde node
+  * Definir la estructura de datos de nuestra tienda (Base de datos en JSON)
 
 ## Contenido 
 

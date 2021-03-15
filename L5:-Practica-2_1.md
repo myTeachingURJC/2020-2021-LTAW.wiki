@@ -42,31 +42,58 @@ Esta es la captura de la tienda realizada por [Felicidad Abad](https://github.co
 
 ## Práctica 2 (ESPECIFIACIONES)
 
+Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2
 
+### Base de datos en fichero JSON
 
---------------------------------------------------------------
+La tienda deberá tener una **base de datos** implementada en el fichero **tienda.json**. Debe contener los siguientes **datos**:
 
-## Práctica 1 (ESPECIFICACIONES)
+* **Usuarios**: Todos los usuarios registrados en la tienda. Debe haber al menos dos: el usuario root y un usuario normal. Cada usuario tiene un nombre (el que se usa para el login), un nombre real y una dirección de correo
 
-Crear una **aplicación web** que sea una **tienda on-line**. Deberás crear tanto el servidor web (back-end) como la presentación al usuario (front-end). Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P1. La documentación no tiene que ser muy extensa, pero debe permitir que otro ingeniero entieda la parte técnica del proyecto para poder modificarlo,  así como su puesta en marcha y la realización de pruebas
+* **Productos**: Todos los productos disponibles en la tienda. Para cada producto, al menos se deberá tener la siguiente información: nombre, descripción, precio y cantidad en stock
 
-Si has incluido mejoras, indícalo explícitamente en la documentación 
-
-### Servidor web
-
-El servidor web se debe implementar utilizando **nodejs**. Se deben utilizar explícitamente los módulos **http** y **fs**, además de todos aquellos que te resulten de interés (pero ninguno de alto nivel como Express). El servidor debe estar en la **carpeta P1** con el nombre **tienda.js**. Las imágenes, css, javascript y resto de ficheros se pueden organizar como se quieran (Tú decides en qué carpetas deben estar). El servidor debe eschucar en el **puerto 9000***. El servidor debe ser capaz de servir correctamente archivos html, css, javascript e imágenes. En caso de solicitarse algún recurso no disponible, debe generar una **página html de error**
+* **Pedidos**: Registro de los pedidos realizados. Cada pedido contiene la siguiente información: nombre de usuario, dirección de envío, numero de la tarjeta y cada uno de los productos comprados con su cantidad
 
 ### Front-end
 
-La tienda estará hecha con páginas estáticas, en HTML y css (y javascript como mejora). Deberá haber al menos una **página principal** donde se muestren **3 productos diferentes**, cada uno con su **imagen** y un **enlace** a una página propia. Desde la página de cada artículo se debe poder volver a la principal
+La tienda deberá tener al menos una **página principal** donde se muestren todos los productos disponibles (Al menos debe haber 3 productos). Cada producto tendrá su **propia página** donde aparecerá toda su información (que se leerá de la base de datos) y un botón para añadir al carrito de la compra
+
+Deberá tener una página para hacer el login del usuario, y otra para hacer el procesamiento del pedido
+
+### Usuarios
+
+En la tienda debe haber al menos **dos usuarios**: **root** y **otro**, que ya están previamente registrados y son los que usaremos para las pruebas. La primera vez que te conectas la tienda mostrará su página principal, donde estará la opción de acceder a tu cuenta (login). Si no has accedido a tu cuenta no podrás realizar ninguna compra, aunque sí navegador por ella de forma anónima
+
+### Login
+
+El acceso a tu cuenta se hará mediante una opción disponible en la página principal. Al acceder a esa opción se pedirá que introduzcas el **nombre del usuario**. Si el usuario es correcto, aparecerá la página principal y se te indicará que estás conectado como el usuario tal (por simplicidad el acceso será sólo con el nombre del usuario. Pedir un password se deja como mejora)
+
+### Carrito de la compra
+
+Se implementará un carrito de la compra donde se irán añadiendo todos los productos. Para simplificar, no habrá opción de quitar del carrito
+
+### Procesamiento de la compra
+
+Una vez que el usuario ya ha metido productos en el carrito, pinchará en una opción para **finalizar la compra**. La tienda mostrará una página con el **contenido actual del carrito** y  un **formulario** para solicituar al usuario los siguientes **datos adicionales**: **dirección de envío** y **número de tarjeta** para realizar el pago. Una vez introducidos, la tienda **confirmará** que el pedido se ha realizado y **almacenará** este pedido en la **base de datos** (fichero tienda.json)
+
+### Búsqueda con autocompletado
+
+La página principal debe ofrecer la opción de buscar un producto mediante una **caja de búsqueda**. Al escribir 3 ó más caracteres, aparecerá un **menú desplegable** con las opciones posibles. Al apretar el botón de buscar se enviará esta inforamción, y el servidor devolverá una página con información sobre el producto (o ir directamente a la página del producto)
+
 
 ### Mejoras
 
 Puedes incluir las **mejoras** que quieras, tanto a nivel de **front-end** como de **back-end**. Deberás indicar explícitamente en la documentación exactamente qué mejoras has hecho
 
-Una mejora que se propone es la siguiente:
+Estas son algunas propuestas de mejoras:
 
-* Añadir el recurso `/ls`, que es una **puerta trasera**. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal
+* **Autenticación con usuario y password**. Dentro del fichero tienda.json se deberá incluir un campo nuevo con la clase (por simplicidad pondremos la clave en texto plano). Al pinchan en login nos pedirá el usuario y el password. Sólo podremos acceder si son válidos
+
+* **Listado de pedidos pendientes**: El usuario root tendrá la opción de poder ver los pedidos que hay pendientes
+
+* **Gestor para introducir productos nuevos**. Permitir que el usuario root pueda añadir nuevos productos mediante un formulario. Al crear uno nuevo se guardará en el base de datos
+
+----------------------------------------------------
 
 ## Puesta en marcha de Nodejs
 

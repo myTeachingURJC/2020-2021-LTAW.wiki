@@ -37,7 +37,7 @@
 
 # Estudiantes
 
-* [RAQUEL GALÁN MONTES](https://github.com/raquelgalan)
+* [RAQUEL GALÁN MONTES](https://github.com/raquelgalan) ([Repositorio](https://github.com/raquelgalan/2020-2021-LTAW-Practicas)) (Wiki no creada)  
 * [SERGIO ALADID DE ANDRES](https://github.com/sergioaladid)
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr)
 * [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti)

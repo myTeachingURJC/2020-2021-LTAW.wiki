@@ -58,7 +58,7 @@ La tienda deberá tener una **base de datos** implementada en el fichero **tiend
 
 La tienda deberá tener al menos una **página principal** donde se muestren todos los productos disponibles (Al menos debe haber 3 productos). Cada producto tendrá su **propia página** donde aparecerá toda su información (que se leerá de la base de datos) y un botón para añadir al carrito de la compra
 
-Deberá tener una página para hacer el login del usuario, y otra para hacer el procesamiento del pedido
+Deberá tener una página para hacer el **login** del usuario, y otra para hacer el **procesamiento del pedido**
 
 ### Usuarios
 

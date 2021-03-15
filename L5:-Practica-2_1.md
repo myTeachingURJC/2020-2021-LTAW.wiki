@@ -12,7 +12,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n)
-* [Práctica 1 (ESPECIFICACIONES)](#pr%C3%A1ctica-1-especificaciones)  
+* [Práctica 2 (ESPECIFICACIONES)](#pr%C3%A1ctica-2-especifiaciones)  
   * [Servidor web](#servidor-web)  
   * [Front-end](#front-end)  
   * [Mejoras](#mejoras)  

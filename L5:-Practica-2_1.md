@@ -3,11 +3,11 @@
 # Sesión Laboratorio 3: Práctica 1-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 22 de Febrero de 2021
+* **Fecha**: Martes, 16 de Febrero de 2021
 * **Objetivos de la sesión**: 
-  * Especificaciones de la práctica 1
-  * Puesta en marcha de node.js
-  * Poner en marcha tu primer servidor web básico
+  * Enunciado práctica 2
+  * Practicar con JSON
+  * Aprender a utilizar los paquetes de Node: NPM
 
 ## Contenido 
 
@@ -29,6 +29,10 @@
 * [Enlaces](#enlaces)
 
 ## Introducción
+
+
+----------------------------------------------------------------------------------
+
 
 En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) y la del **navegador** (front-end). El objetivo de esta práctica será hacer la **aplicación web** de una **tienda básica**, que integre estas dos partes. Aunque nos centraremos en **aprender node.js** e implementar el **servidor web**, también tendrás que desarrollar la parte del *front-end*, que ya conoces de la asignatura de CSAAI
 

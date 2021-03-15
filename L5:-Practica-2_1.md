@@ -99,76 +99,49 @@ Estas son algunas propuestas de mejoras:
 
 * **Gestor para introducir productos nuevos**. Permitir que el usuario root pueda añadir nuevos productos mediante un formulario. Al crear uno nuevo se guardará en el base de datos
 
-----------------------------------------------------
-
-## Puesta en marcha de Nodejs
-
-**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **14.15.5**
-
-Desde **Ubuntu 20.04** lo puedes instalar con los siguientes comandos:
-
-* Instalar *curl*:
-
-```
-sudo apt install curl
-```
-
-* Instala *Nodejs*:
-
-```
-curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
-sudo apt-get install -y nodejs
-```
-
-Esto se bajará el **script de configuración** y te instalará la **última vesión estable**
-
-Una vez instalado comprueba que tienes la **versión correcta** y que se puede ejecutar bien desde el **terminal de VSCode**. Abre el terminal en la carptea P1 (botón derecho, open in Integrated terminal) y ejecuta este comando:
-
-```
-node -v
-```
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L03/intro-02.png)
-
-Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 
 ## Actividades NO guiadas
 
-Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicas y aprender node.js se sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carptea P1/S2**
+Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para realizarla deberás practicar y asimilar los conceptos dados en las clases de teoría. Como punto de partida puedes comenzar practicando con el formato JSON. Te propongo los siguientes ejercicios
 
-### Ejercicio 1: Javascript
+### Ejercicio 1: Formato JSON
 
-Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
+Haz los ejemplos del 1 al 5 que vimos en la sesión de teoría: [S5: JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON). Prueba los ejemplos y estúdialos. Haz cambios para probar. Deja los ejemplos que hagas en la carpeta P2/S5
 
-### Ejercicio 2: Temporizadores
+### Ejercicio 2: Estructura del fichero tienda.json
 
-Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
+Piensa sobre la **estructura** del fichero **tienda.json**. Créate un fichero inicial **tienda.json** que contenga al menos **3 productos**, **dos usuarios** y un **pedido**. Haz un programa en node.js que abra este fichero y muestre la siguiente información:
 
-### Ejercicio 3: Servidores web Hola mundo
+* Número de usuarios registrados en la tienda
+* Listado con los nombres de los usuarios
+* Número de productos en la tienda
+* Listado de los productos de la tienda
+* Número de pedidos pendientes, y los detalles del pedido 
 
-Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
+Deja estas pruebas en la carpeta P2/L5
 
-Cuando llegues al servidor 5, pruébalo también desde el teléfono móvil
+### Ejercicio 3: Modificación del fichero tienda.json
 
-### Ejercicio 4: Analiza los mensajes de solicitud y respuesta http
+Practica con la creación de ficheros JSON. Haz un programa que **lea el fichero tienda.json**, que **incremente el stock** de todos los productos en **1 unidad** y que **guarde el resultado** en el fichero tienda.json. Si tras ejecutarlo pruebas el programa del ejercicio 2, deberías ver que efectivamente los datos se han actualizado
 
-Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la herramienta Network del navegador
+### Ejercicio 4: Página web dinámica
+
+Modifica el servidor de tu tienda para que al acceder al recurso **/productos** se muestre un listado de los productos disponibles, que se deberán leer del fichero tienda.json.
 
 ## Resumen de tareas a realizar
 
-- [ ] Instala node 14.5.5
-- [ ] Prueba los ejemplos de repaso de javascript
-- [ ] Prueba el ejemplo del temporizador
-- [ ] Prueba los ejemplos de servidores web, desde el 1 hasta el 5
-- [ ] Usa la herramienta Network del navegador
+- [ ] Haz los ejercicios propuestos para familiarizarte con JSON y su manejo desde Javascript
+- [ ] Piensa sobre cómo funcionará ahora la tienda: las páginas web devueltas al usuario tienen información dinámica (no basta con leer un fichero .html del servidor y devolverlo al usuario)
+- [ ] Piensa en cómo organizar la tienda para que las páginas sean dinámicas
+- [ ] No te agobies. Todavía hay muchas cosas que no sabemos hacer. Las veremos en las clases de Teoría
 
 ## Conclusiones
 
-Tras finalizar la práctica P1-1, deberías saber lo siguiente:
+Tras finalizar la práctica P2-1, deberías saber lo siguiente:
 
-* Ejecutar programas en nodejs
-* Entender el servidor web básico (servidor-5)
-* Saber analizar las peticiones y respuestas usando la herramienta network del navegador
+* Entender el formato JSON
+* Saber hacer ejemplos sencillos en node.js para leer ficheros JSON, procesar la información y escribirla de nuevo en fichero JSON
+* Comprender cómo funciona una página dinámica que muestra información obtenida desde un fichero .json
 
 # Autores
 

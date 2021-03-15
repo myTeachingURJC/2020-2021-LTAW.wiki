@@ -13,7 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Práctica 2 (ESPECIFICACIONES)](#pr%C3%A1ctica-2-especifiaciones)  
-  * [Servidor web](#servidor-web)  
+  * [Base de datos en fichero JSON](#base-de-datos-en-fichero-json)  
   * [Front-end](#front-end)  
   * [Mejoras](#mejoras)  
 * [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  

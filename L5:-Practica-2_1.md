@@ -22,7 +22,6 @@
   * [Procesamiento de la compra](#procesamiento-de-la-compra)  
   * [Búsqueda con autocompletado](#b%C3%BAsqueda-con-autocompletado)  
   * [Mejoras](#mejoras)  
-* [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)

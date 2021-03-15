@@ -37,14 +37,14 @@
 
 # Estudiantes
 
-([Repo]())  ([Wiki]())
+([Repo]()) ([Wiki]())
 
 
 * [SERGIO ALADID DE ANDRES](https://github.com/sergioaladid) ([Repo](https://github.com/sergioaladid/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/sergioaladid/2020-2021-LTAW-Practicas/wiki)) 
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr) ([Repo](https://github.com/cvillarr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki))
-* [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti)
-* [JONATHAN ALEXANDER TOCTAGUANO QUEZADA](https://github.com/tqjonathan)
-* [LUCIA LEO GARCIA](https://github.com/lleo-32)
+* [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti) ([Repo](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas))  ([Wiki](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas/wiki))
+* [JONATHAN ALEXANDER TOCTAGUANO QUEZADA](https://github.com/tqjonathan) ([Repo](https://github.com/tqjonathan/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki)) 
+* [LUCIA LEO GARCIA](https://github.com/lleo-32) ([Repo](https://github.com/lleo-32/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/lleo-32/2020-2021-LTAW-Practicas/wiki))
 * [ANA POVEDA GARCIA HERRERO](https://github.com/anapgh)
 * [IVÁN MIGUEL MOLINERO](https://github.com/ivanmiguelmolinero)
 * [ALFONSO MEJUTO GRACIA](https://github.com/Fonchi98)

@@ -63,8 +63,7 @@
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru) ([Repo](https://github.com/nachocru/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nachocru/2020-2021-LTAW-Practicas/wiki))
 * [ALEJANDRO NUÑEZ DONIGA](https://github.com/anunezd) ([Repo](https://github.com/anunezd/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki))
 * [JORGE LUIS GRANDE GONZALEZ](https://github.com/jorgegragon) ([Repo](https://github.com/jorgegragon/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/jorgegragon/2020-2021-LTAW-Practicas/wiki))
-
-* [RAUL MESONERO FERNANDEZ](https://github.com/RaulMesoneroFernandezz) ([Repo]()) ([Wiki]())
+* [RAUL MESONERO FERNANDEZ](https://github.com/RaulMesoneroFernandezz) ([Repo](https://github.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas/wiki/LTAW-20-21))
 
 -----
 * [EDUARDO JESUS ZEBALLOS CABALA](https://github.com/eduzc)  ([Repo](https://github.com/eduzc/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/eduzc/2020-2021-LTAW-Practicas/wiki)) 2021-marzo-15: No tiene el panel lateral

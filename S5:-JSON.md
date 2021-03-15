@@ -121,6 +121,8 @@ También podemos acceder a las cabeceras los mensajes HTTP intercambiados, pinch
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S05/Images/Intro-05.png)
 
+Puedes encontrar más información sobre la API de Github en este enlace: <https://docs.github.com/en/rest>
+
 ### Accediendo a información meteorológica
 
 Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servicios web** para que nuestras aplicaciones los puedan utilizar (Por ejemplo en los teléfonos móviles). Uno de estos servidores es <https://www.metaweather.com/>
@@ -564,6 +566,7 @@ let request = https.get(ENDPOINT, (res) => {
 
 # Enlaces
 
+* [API REST de Github](https://docs.github.com/en/rest)  
 * [Clientes HTTP en node](https://www.digitalocean.com/community/tutorials/how-to-create-an-http-client-with-core-http-in-node-js)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

@@ -71,11 +71,9 @@
 * [ALEJANDRO NUÑEZ DONIGA](https://github.com/anunezd)
 * [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl)
 * [JORGE LUIS GRANDE GONZALEZ](https://github.com/jorgegragon)
+* [ALBERTO GARCIA ZAFRA](https://github.com/perto97)
+* [RAUL MESONERO FERNANDEZ](https://github.com/RaulMesoneroFernandezz)
 
-### A Falta de enviar usuario github
-
-* [ALBERTO GARCIA ZAFRA]()
-* [RAUL MESONERO FERNANDEZ]()
 
 ### Erasmus
 

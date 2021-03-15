@@ -34,11 +34,14 @@ En la **práctica 1** hemos aprendido a hacer un **servidor web básico** con no
 
 En la **práctica 2** vamos a añadir **mecanismos** que permitan una **interacción entre el cliente** y **el servidor**. Las páginas que nos devuelva el servidor será dinámicas, y contendrán información obtenida al vuelo
 
-Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de la compra** y el **procesamiento de la compra** realizada
+Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de la compra**, **búsqueda con autocompletado** y el **procesamiento de la compra**. Todo ello programado usando node.js
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L05/intro-01.png)
 
 Esta es la captura de la tienda realizada por [Felicidad Abad](https://github.com/felicidadaqm) en el curso 2019-2020
+
+## Práctica 2 (ESPECIFIACIONES)
+
 
 
 --------------------------------------------------------------

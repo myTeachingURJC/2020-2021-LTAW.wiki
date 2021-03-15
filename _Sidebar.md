@@ -27,4 +27,4 @@ Prácticas y sesiones de laboratorio
 * [L4: Módulos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L4:-Practica-1_2)  
 
 ### Práctica 2: Interacción cliente-servidor  
-* L5: API de Datos de la tienda
+* [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1)  

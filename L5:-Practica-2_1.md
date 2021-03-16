@@ -105,7 +105,7 @@ Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarroll
 
 ### Ejercicio 1: Formato JSON
 
-Haz los ejemplos del 1 al 5 que vimos en la sesión de teoría: [S5: JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON). Prueba los ejemplos y estúdialos. Haz cambios para probar. Deja los ejemplos que hagas en la carpeta P2/S5
+Haz los ejemplos del 1 al 5 que vimos en la sesión de teoría: [S5: JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON). Prueba los ejemplos y estúdialos. Haz cambios para probar. Deja los ejemplos que hagas en la carpeta **P2/S5**
 
 ### Ejercicio 2: Estructura del fichero tienda.json
 

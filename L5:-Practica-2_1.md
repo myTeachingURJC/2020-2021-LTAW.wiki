@@ -117,7 +117,7 @@ Piensa sobre la **estructura** del fichero **tienda.json**. Créate un fichero i
 * Listado de los productos de la tienda
 * Número de pedidos pendientes, y los detalles del pedido 
 
-Deja estas pruebas en la carpeta P2/L5
+Deja estas pruebas en la carpeta **P2/L5**
 
 ### Ejercicio 3: Modificación del fichero tienda.json
 

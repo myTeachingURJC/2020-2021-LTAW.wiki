@@ -47,7 +47,7 @@ Esta es la captura de la tienda realizada por [Felicidad Abad](https://github.co
 
 ## Práctica 2 (ESPECIFIACIONES)
 
-Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2
+Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2. Si haces mejoras, índicalas explícitamente en la documentación
 
 ### Base de datos en fichero JSON
 

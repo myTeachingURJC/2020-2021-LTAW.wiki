@@ -57,7 +57,7 @@ La tienda deberá tener una **base de datos** implementada en el fichero **tiend
 
 * **Productos**: Todos los productos disponibles en la tienda. Para cada producto, al menos se deberá tener la siguiente información: **nombre**, **descripción**, **precio** y cantidad en **stock**
 
-* **Pedidos**: Registro de los pedidos realizados. Cada pedido contiene la siguiente información: nombre de usuario, dirección de envío, numero de la tarjeta y cada uno de los productos comprados con su cantidad
+* **Pedidos**: Registro de los pedidos realizados. Cada pedido contiene la siguiente información: nombre de usuario, dirección de envío, numero de la tarjeta y el nombre de los productos comprados (Supondremos que la cantidad es siempre 1 para simplificar)
 
 ### Front-end
 

@@ -31,12 +31,12 @@ Prácticas y sesiones de laboratorio
 * L6: Login, carrito, pedidos
 * L7: Búsquedas
 
-### Práctica 3: Chat
+### Práctica 3: Websockets
 * L8
 * L9
 * L10
 
-### Electron 4
+### Practica 4: Electron
 
 * L11
 * L12

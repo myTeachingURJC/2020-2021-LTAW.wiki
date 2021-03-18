@@ -28,3 +28,5 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 2: Interacción cliente-servidor  
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1)  
+* L6: Login, carrito, pedidos
+* L7: Búsquedas

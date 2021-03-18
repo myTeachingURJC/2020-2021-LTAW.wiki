@@ -17,6 +17,16 @@
 
 ## Introducción
 
+TODO
+
+## Intercambio de datos entre cliente y servidor
+
+(Dibujo)
+
+### Del servidor al Cliente
+
+### Del cliente al servidor
+
 
 
 # Autor

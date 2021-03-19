@@ -181,19 +181,21 @@ server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
 ```
 
--------------------------------------
-
 **Arrancamos** el servidor y lanzamos la **petición** de la página principal. En la **consola** nos aparecerá lo siguiente:
 
 ```
-$ node form-1.js 
-Servidor LISTO!
+$ node print-req.js 
 Escuchando en puerto: 8080
-Petición: /
-Petición: /favicon.ico
+
+Método: GET
+Recurso: /
+  Ruta: /
+  Parametros:
 ```
 
 Y en el **navegador** veremos la página del formulario:
+
+-------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-01.png)
 

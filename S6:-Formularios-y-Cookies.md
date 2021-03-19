@@ -195,30 +195,40 @@ Recurso: /
 
 Y en el **navegador** veremos la página del formulario:
 
--------------------------------------
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-03.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-01.png)
-
-Introducimos un valor (por ejemplo Testing...) y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/myform**. En la consola veremos este mensaje:
+Introducimos datos en los campos. Por ejemplo Nombre: Chuck y Apellidos: Norris y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/procesar**. En la consola veremos este mensaje:
 
 ```
-$ node form-1.js 
-Servidor LISTO!
+$ node Ej-01.js 
 Escuchando en puerto: 8080
-Petición: /
-Petición: /favicon.ico
-Petición: /myform
-Datos recibidos: Nombre=Testing...
-Petición: /favicon.ico
+
+Método: GET
+Recurso: /
+  Ruta: /
+  Parametros: 
+
+Método: GET
+Recurso: /procesar?nombre=Chuck&apellidos=Norris
+  Ruta: /procesar
+  Parametros: nombre=Chuck&apellidos=Norris
 ```
 
-La cadena que se ha recibido del servidor es **Nombre=Testing**, donde **Nombre** es el texto que hemos puesto en el **atributo name** de la entrada de texto, y **Testing...** es el texto que hemos introducido
+Y en el navegador veremos la **página web de respuesta:**
 
-En el navegador vemos la **página HTML** con la respuesta, donde también aparece la **cadena recibida**: Nombre=Testing. Es responsabilidad del servidor **analizar la cadena** recibida (parsing) y **separarla** en sus campos. En este ejemplo NO se ha hecho
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-04.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-02.png)
+El recurso al que se accede desde el navegador es:
+
+```
+/procesar?nombre=Chuck&apellidos=Norris
+```
+
+Se le están pasando los parámetros **nombre** y **apellidos** con los valores **Chuck** y **Norris** respectivamente
 
 En esta **animación** se muestra su funcionamiento
+
+-------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-04.gif)
 

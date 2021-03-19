@@ -405,6 +405,7 @@ En la **página de respuesta** vemos esto
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-06.png)
 
+## Cookies
 
 -------------------------
 

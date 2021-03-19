@@ -16,6 +16,7 @@
   * [Ejemplo 1: Recibiendo datos en el servidor](#ejemplo-1-recibiendo-datos-en-el-servidor)  
   * [Ejemplo 2: Probando el método POST](#ejemplo-2-probando-el-m%C3%A9todo-post)  
   * [Ejemplo 3: Procesando los datos recibidos](#ejemplo-3-procesando-los-datos-recibidos)  
+* [Cookies](#cookies)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

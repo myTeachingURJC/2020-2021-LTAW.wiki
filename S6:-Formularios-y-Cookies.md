@@ -230,6 +230,56 @@ En esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-05.gif)
 
+### Ejemplo 2: Probando el método POST
+
+Vamos a probar lo mismo pero con el método POST. La página web del formulario es la misma, pero ahora se usa el atributo `method="post"`. El fichero del formulario es este (form2.html):
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="/procesar" method="post">
+        Nombre:
+        <input type="text" name="nombre"/>
+        <p></p>
+        Apellidos:
+        <input type="text" name="apellidos" />
+        <p></p>
+          <input type="submit" value="Enviar"/>
+    </form>
+</body>
+</html>
+```
+
+El fichero javascript es igual, pero cambiamos el nombre del fichero form1.html por **form2.html**. Ahora, al enviar los datos desde el formulario llegan en el **cuerpo del mensaje** (en lugar de en la URL). En la consola veremos:
+
+```
+$ node Ej-02.js 
+Escuchando en puerto: 8080
+
+Método: GET
+Recurso: /
+  Ruta: /
+  Parametros: 
+
+Método: POST
+Recurso: /procesar
+  Ruta: /procesar
+  Parametros: 
+Cuerpo (29 bytes)
+ nombre=Chuck&apellidos=Norris
+```
+
+Primero hay una **petición GET** de la **URL del formulario*. Luego hay una **petición POST** con la **URL de procesamiento**. Ahora no hay parámetros. Pero en el **cuerpo** podemos ver la información enviada: ` nombre=Chuck&apellidos=Norris`
+
+
+
 -------------------------
 
 

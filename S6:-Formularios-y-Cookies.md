@@ -63,34 +63,40 @@ El usuario introduce los datos en las casillas del formulario que aparecen en la
 
 ### Formulario hola mundo
 
-Para practicar usaremos un **formulario muy simple**, que sólo tiene dos **campo de texto** y un **botón de envío**. El fichero HTML lo almacenamos en el fichero **form1.html**. Es el siguiente:
-
-----------------------------------
+Para practicar usaremos un **formulario muy simple**, que sólo tiene dos **campo de texto** y un **botón de envío**. El **fichero HTML** lo almacenamos en el fichero **form1.html**. Es el siguiente:
 
 ```html
 <!DOCTYPE html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <title>FORM 1</title>
-  </head>
-  <body>
-    <form action="/myform" method="post">
-      Nombre:
-      <input type="text" name="Nombre"/> <br />
-      <input type="submit" value="Enviar"/>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="/procesar" method="get">
+        Nombre:
+        <input type="text" name="nombre"/>
+        <p></p>
+        Apellidos:
+        <input type="text" name="apellidos" />
+        <p></p>
+          <input type="submit" value="Enviar"/>
     </form>
-  </body>
+</body>
 </html>
 ```
 
-Si vemos la página desde el **navegador** (o con el previsualizador del Atom), nos saldrá esto:
+Si vemos la página desde el **navegador** nos saldrá esto:
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-02.png)
 
-Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type** se define el tipo de entrada. En este caso estamos colocando dos entradas. Una es de tipo texto (text), y la otra es el botón de envía (submit). Con el **atributo nam**e establecemos el nombre de la entrada, y será lo que el formulario enviará. En este caso enviará la cadena "Nombre=lo introducido por el usuario"
+Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type** se define el tipo de entrada. En este caso estamos colocando tres entradas. Dos son de **tipo texto** (text), el **Nombre** y los **Apellidos**, y la otra es el **botón de envíar** (submit). Con el **atributo name** establecemos el nombre de la entrada, y será lo que el formulario enviará. En este formulario las dos entradas de texto se llaman **nombre** y **apellidos**
 
-En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón
+En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón. Cuando se pulse este botón, el navegador generará una petición de tipo **GET** en el recurso **/procesar** del servidor. Esto se ha especificado en los atributios **method** y **action** del formulario
+
+---------------------------------------
 
 ### Ejemplo 2: Recibiendo datos en el servidor
 

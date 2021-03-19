@@ -60,6 +60,240 @@ En este dibujo se muestra un ejemplo de funcionamiento. Supongamos que un usuari
 
 El usuario introduce los datos en las casillas del formulario que aparecen en la página y aprieta el **botón de enviar**. El navegador realiza una petición al servidor en la **URL de procesamiento de datos**. El servidor recibe los datos, los procesa y genera una **página web de respuesta** con el resultado
 
+### Formulario hola mundo
+
+Para practicar usaremos un **formulario muy simple**, que sólo tiene dos **campo de texto** y un **botón de envío**. El fichero HTML lo almacenamos en el fichero **form1.html**. Es el siguiente:
+
+----------------------------------
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>FORM 1</title>
+  </head>
+  <body>
+    <form action="/myform" method="post">
+      Nombre:
+      <input type="text" name="Nombre"/> <br />
+      <input type="submit" value="Enviar"/>
+    </form>
+  </body>
+</html>
+```
+
+Si vemos la página desde el **navegador** (o con el previsualizador del Atom), nos saldrá esto:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-01.png)
+
+Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type** se define el tipo de entrada. En este caso estamos colocando dos entradas. Una es de tipo texto (text), y la otra es el botón de envía (submit). Con el **atributo nam**e establecemos el nombre de la entrada, y será lo que el formulario enviará. En este caso enviará la cadena "Nombre=lo introducido por el usuario"
+
+En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón
+
+### Ejemplo 2: Recibiendo datos en el servidor
+
+Usaremos el **formulario Hola mundo** para enviar una **cadena de texto** al **servidor**. El servidor leerá el texto recibido y generará un **mensaje de respuesta** con la cadena recibida (sin procesar). Simplemente para ver cómo los datos han viajado del cliente al servidor, y de vuelta al cliente
+
+En vez de leer el formulario del fichero .html, lo incluimos directamente en una variable en node (por simplicidad del ejemplo). El ejemplo en node.js es este:
+
+```js
+//-- Puerto donde recibir las peticiones
+const PUERTO = 8080;
+
+//-- Modulos a usar
+const http = require('http');
+const url = require('url');
+
+
+//-- Funcion para atender a una Peticion
+//-- req: Mensaje de solicitud
+//-- res: Mensaje de respuesta
+function peticion(req, res) {
+
+  //-- Mostrar en la consola el recurso al que se accede
+  const q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname)
+
+  //-- Segun el recurso al que se accede
+  switch (q.pathname) {
+
+    //-- Pagina principal
+    case "/":
+      content = `
+        <!DOCTYPE html>
+        <html lang="es">
+          <head>
+            <meta charset="utf-8">
+            <title>FORM 1</title>
+          </head>
+          <body>
+            <form action="/myform" method="post">
+              Nombre:
+              <input type="text" name="Nombre"/> <br />
+              <input type="submit" value="Enviar"/>
+            </form>
+          </body>
+        </html>
+      `
+      res.statusCode = 200;
+      break;
+
+      //-- Pagina de acceso
+      case "/myform":
+
+        if (req.method === 'POST') {
+          // Handle post info...
+
+          var content = `
+          <!DOCTYPE html>
+          <html lang="es">
+            <head>
+              <meta charset="utf-8">
+              <title>FORM 1</title>
+            </head>
+            <body>
+              <p>Recibido: `
+
+          req.on('data', chunk => {
+              //-- Leer los datos (convertir el buffer a cadena)
+              data = chunk.toString();
+
+              //-- Añadir los datos a la respuesta
+              content += data;
+
+              //-- Fin del mensaje. Enlace al formulario
+              content += `
+                  </p>
+                  <a href="/">[Formulario]</a>
+                </body>
+              </html>
+              `
+              //-- Mostrar los datos en la consola del servidor
+              console.log("Datos recibidos: " + data)
+              res.statusCode = 200;
+           });
+
+           req.on('end', ()=> {
+             //-- Generar el mensaje de respuesta
+             res.setHeader('Content-Type', 'text/html')
+             res.write(content);
+             res.end();
+           })
+           return
+        }
+
+        break
+
+    //-- Se intenta acceder a un recurso que no existe
+    default:
+      content = "Error";
+      res.statusCode = 404;
+  }
+
+  //-- Generar el mensaje de respuesta
+  res.setHeader('Content-Type', 'text/html')
+  res.write(content);
+  res.end();
+
+}
+
+//-- Inicializar el servidor
+//-- Cada vez que recibe una petición
+//-- invoca a la funcion peticion para atenderla
+const server = http.createServer(peticion)
+
+//-- Configurar el servidor para escuchar en el
+//-- puerto establecido
+server.listen(PUERTO);
+
+console.log("Servidor LISTO!")
+console.log("Escuchando en puerto: " + PUERTO)
+```
+
+**Arrancamos** el servidor y lanzamos la **petición** de la página principal. En la **consola** nos aparecerá lo siguiente:
+
+```
+$ node form-1.js 
+Servidor LISTO!
+Escuchando en puerto: 8080
+Petición: /
+Petición: /favicon.ico
+```
+
+Y en el **navegador** veremos la página del formulario:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-01.png)
+
+Introducimos un valor (por ejemplo Testing...) y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/myform**. En la consola veremos este mensaje:
+
+```
+$ node form-1.js 
+Servidor LISTO!
+Escuchando en puerto: 8080
+Petición: /
+Petición: /favicon.ico
+Petición: /myform
+Datos recibidos: Nombre=Testing...
+Petición: /favicon.ico
+```
+
+La cadena que se ha recibido del servidor es **Nombre=Testing**, donde **Nombre** es el texto que hemos puesto en el **atributo name** de la entrada de texto, y **Testing...** es el texto que hemos introducido
+
+En el navegador vemos la **página HTML** con la respuesta, donde también aparece la **cadena recibida**: Nombre=Testing. Es responsabilidad del servidor **analizar la cadena** recibida (parsing) y **separarla** en sus campos. En este ejemplo NO se ha hecho
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-02.png)
+
+En esta **animación** se muestra su funcionamiento
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-04.gif)
+
+**Analicemos** el código. Cuando se realiza la petició de la página principal (/) se genera una página html al vuelo, con el formulario "hola mundo"
+
+Cuando el usuario ha rellenado la entrada de texto y pulsado en el botón de envío, se invoca el recurso **/myform**. En el código se comprueba primero que se ha recibido una **solicitud** de tipo **POST**:
+
+```javascript
+    case "/myform":
+
+      if (req.method === 'POST') {
+        // ...
+```
+En la **variable content** se sitúa la primera parte del HTML de respuesta a enviar. Para leer la información recibida en el **cuerpo**, se usa este código:
+
+```javascript
+    req.on('data', chunk => {
+        //-- Leer los datos (convertir el buffer a cadena)
+        data = chunk.toString();
+
+        //-- Añadir los datos a la respuesta
+        content += data;
+
+        //-- Fin del mensaje. Enlace al formulario
+        content += `
+            </p>
+              <a href="/">[Formulario]</a>
+              </body>
+          </html>
+            `
+        //-- Mostrar los datos en la consola del servidor
+        console.log("Datos recibidos: " + data)
+        res.statusCode = 200;
+     });
+```
+
+Javascript es un lenguaje **orientado a eventos**. Con la instrucción **req.on()** se está estableciendo la **función de retrollamada** para el evento de llegada de datos en el cuerpo, y se le pasa como parámetro el buffer con los datos. Estos datos se convierten a **tipo cadena** y se insertan en la variable con el HTML
+
+Mediante **req.on('end', ...)** generamos el mensaje de respuesta, una vez que se ha terminado de procesar el mensaje de solicitud
+
+## Actividades NO guiadas
+
+Con los **ejemplos** que hemos visto en **esta sesión** ya puedes hacer las dos primeras partes de la práctica: El **carrito de la compra** y el **formulario de compra**
+
+* Comienza haciendo un **sistema de registro**: El usuario debe pinchar en un enlace para acceder. Esto se podría hacer también con formularios (enviando el login y password). Sin embargo lo haremos como en el ejemplo 1: Simplemente generando una cookie con nombre conocido, para simplificar
+
+* Implementa el **carrito de la compra**. Cada vez que se pulse el botón de añadir un producto al carrito, se generará una cookie en la que se añade el producto
+
+* Implementa el **formulario de compra**. Al acceder a la página, el servidor sabrá los productos que se quieren comprar porque tiene acceso al carrito. Al enviar los datos del formulario el servidor generará una página indicando todo lo que se ha comprado y confirando los datos recibidos
 
 
 # Autor

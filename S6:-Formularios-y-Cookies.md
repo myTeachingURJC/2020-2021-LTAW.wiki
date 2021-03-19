@@ -363,6 +363,47 @@ server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
 ```
 
+Arrancamos el ejemplo. Primero se accede a la URL del formulario, por lo que los parámetros leidos están a `null`
+
+```
+$ node Ej-03.js 
+Escuchando en puerto: 8080
+ Nombre: null
+ Apellidos: null
+```
+
+En el **formulario** introducimos un nombre. Por ejemplo **Darth Vader**. En la consola vemos aparece esto:
+
+```
+$ node Ej-03.js 
+Escuchando en puerto: 8080
+ Nombre: null
+ Apellidos: null
+ Nombre: Darth
+ Apellidos: Vader
+```
+
+En la **página de respuesta** está el nombre de **Darth Vader** también:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-05.png)
+
+Volvemos al formulario e introducimos el nombre de **Chuck Norris**:
+
+``` node Ej-03.js 
+Escuchando en puerto: 8080
+ Nombre: null
+ Apellidos: null
+ Nombre: Darth
+ Apellidos: Vader
+ Nombre: null
+ Apellidos: null
+ Nombre: Chuck
+ Apellidos: Norris
+```
+
+En la **página de respuesta** vemos esto
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-06.png)
 
 
 -------------------------

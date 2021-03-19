@@ -277,7 +277,7 @@ Cuerpo (29 bytes)
  nombre=Chuck&apellidos=Norris
 ```
 
-Primero hay una **petición GET** de la **URL del formulario*. Luego hay una **petición POST** con la **URL de procesamiento**. Ahora no hay parámetros. Pero en el **cuerpo** podemos ver la información enviada: ` nombre=Chuck&apellidos=Norris`
+Primero hay una **petición GET** de la **URL del formulario**. Luego hay una **petición POST** con la **URL de procesamiento**. Ahora no hay parámetros. Pero en el **cuerpo** podemos ver la información enviada: ` nombre=Chuck&apellidos=Norris`
 
 
 

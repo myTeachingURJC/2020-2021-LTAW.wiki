@@ -282,6 +282,87 @@ Primero hay una **petición GET** de la **URL del formulario**. Luego hay una **
 
 ### Ejemplo 3: Procesando los datos recibidos
 
+En este ejemplo **procesamos los datos recibidos**. Tanto el nombre como el apellido que se han enviado con el formulario se añaden a la página de respuesta. Además, si el usuario es **Chuck Norris**, se añade un mensaje adicional en la respuesta
+
+El nombre y apellidos recibidos se obtienen **ejecutando** estos métodos:
+
+```js
+//-- Leer los parámetros
+  let nombre = myURL.searchParams.get('nombre');
+  let apellidos = myURL.searchParams.get('apellidos');
+```
+En las peticiones en las que no se incluyan estos parámetros, su valor será `null`
+
+Para la página de respuesta, que está en el fichero **form1-resp2.html**, se utiliza una plantilla. Es una página HTML normal que tiene definidos unos nombres especiales: `NOMBRE`, `APELLIDOS` y `HTML_EXTRA`:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 3</title>
+</head>
+<body>
+    <h1>¡Datos Recibidos!</h1>
+    <p>Gracias por su compra</p>
+    <p>Nombre: NOMBRE</p>
+    <P>Apellidos: APELLIDOS</P>
+    HTML_EXTRA
+    <p></p>
+    <a href="/">Acceso al formulario</a>
+</body>
+</html>
+```
+Desde el código javascript se sustituyen estos nombres por su correspondientes valores utilizando el método `replace`
+
+El código completo es el siguiente:
+
+```js
+const server = http.createServer((req, res) => {
+
+  //-- Construir el objeto url con la url de la solicitud
+  const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+
+  //-- Leer los parámetros
+  let nombre = myURL.searchParams.get('nombre');
+  let apellidos = myURL.searchParams.get('apellidos');
+  console.log(" Nombre: " + nombre);
+  console.log(" Apellidos: " + apellidos);
+  
+
+  //-- Por defecto entregar formulario
+  let content_type = "text/html";
+  let content = FORMULARIO;
+
+  if (myURL.pathname == '/procesar') {
+      content_type = "text/html";
+
+      //-- Reemplazar las palabras claves por su valores
+      //-- en la plantilla HTML
+      content = RESPUESTA.replace("NOMBRE", nombre);
+      content = content.replace("APELLIDOS", apellidos);
+
+      //-- si el usuario es Chuck Norris se añade HTML extra
+      let html_extra = "";
+      if (nombre=="Chuck" & apellidos=="Norris") {
+         html_extra = "<h2>Chuck Norris no necesita registrarse</h2>";
+      }
+      content = content.replace("HTML_EXTRA", html_extra);
+  }
+
+  //-- Enviar la respuesta
+  res.setHeader('Content-Type', content_type);
+  res.write(content);
+  res.end()
+
+});
+
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
 
 
 -------------------------

@@ -13,6 +13,7 @@
 * [Formularios Web](#formularios-web)  
   * [URLs asociadas a los formularios](#urls-asociadas-a-los-formularios)  
   * [Formulario Hola mundo](#formulario-hola-mundo)  
+  * [Ejemplo 1: Recibiendo datos en el servidor](#ejemplo-1-recibiendo-datos-en-el-servidor)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

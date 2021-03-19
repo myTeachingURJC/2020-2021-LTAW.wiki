@@ -37,9 +37,11 @@ Los datos del **servidor al cliente** se reciben de dos formas:
 * A través del cuerpo
 * A través de las cabeceras
 
-### Del servidor al Cliente
+Mediante los **formularios web**, el cliente envía información al servidor mediante los métodos GET o POST. Y por tanto, los datos van bien en los **parámetros de la URL** o bien en el **cuerpo**
 
-### Del cliente al servidor
+Mediante las **Cookies**, cliente y servidor intercambian información en ambos sentidos, a través de las **cabeceras**
+
+## Formularios web
 
 
 

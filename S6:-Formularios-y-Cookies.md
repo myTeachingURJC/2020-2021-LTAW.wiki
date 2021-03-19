@@ -44,6 +44,16 @@ Mediante las **Cookies**, cliente y servidor intercambian información en ambos 
 
 ## Formularios web
 
+Los **formularios Web** son **elementos HTML** que permiten organizar la **entrada de datos** para el usuario y definir cómo se enviarán estos datos al servidor: qué método usar (Get o Post), a qué recurso del servidor acceder, qué nombres dar a los datos enviados...
+
+### URLs asociadas a los formularios
+
+Con los formularios hay **dos URLs** implicadas:
+
+* **La URL del formulario**: Es donde se encuentra el fichero html con el formulario
+* **La URL de procesamiento de datos**: Es la URL a la que **enviar** los datos al servidor
+
+(Dibujo)
 
 
 # Autor

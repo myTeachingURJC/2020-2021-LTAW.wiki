@@ -97,8 +97,6 @@ Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type
 
 En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón. Cuando se pulse este botón, el navegador generará una petición de tipo **GET** en el recurso **/procesar** del servidor. Esto se ha especificado en los atributios **method** y **action** del formulario
 
----------------------------------------
-
 ### Ejemplo 1: Recibiendo datos en el servidor
 
 Usaremos el **formulario Hola mundo** para enviar el **nombre** y los **apellidos** introducidos por el usuario al **servidor**. El servidor responderá devolviendo una página estática de confirmación de los datos

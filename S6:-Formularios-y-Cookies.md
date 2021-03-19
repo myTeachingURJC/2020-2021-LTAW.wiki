@@ -17,11 +17,24 @@
 
 ## Introducción
 
-TODO
+Estudiaremos **dos mecanismos** de **intercambio de información** entre el cliente y el servidor: **formularios** y **cookies**. Con los **formularios** el cliente envía información al servidor a través de los **parámetros de la URL** o bien en el **cuerpo** del mensaje. Con las **Cookies** el intercambio de información se hace en las **cabeceras**
 
 ## Intercambio de datos entre cliente y servidor
 
+Repasemos los **mecanismos de interecambio de datos** entre el cliente y servidor. Lo realizan a través de los **mensajes del protocolo HTTP**. Recordemos que hay dos: **mensajes de respuesta** y **mensajes de solicitud**. Ambos mensajes tiene una **línea de comienzo**, **cabeceras** y **cuerpo**
+
 (Dibujo)
+
+Los datos del **cliente al servidor** se envían de **tres formas** diferentes:
+
+* **Método GET**: A través de los parámetros de la URL. Ej. http://localhost:8080/recurso?campo1=valor&campo2=valor
+* **Método POST**: A través del cuerpo (además de poder enviar también información extra por los parámetros de la URL)
+* **Cabeceras**: A través de las cabeceras
+
+Los datos del **servidor al cliente** se reciben de dos formas:
+
+* A través del cuerpo
+* A través de las cabeceras
 
 ### Del servidor al Cliente
 

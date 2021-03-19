@@ -98,125 +98,91 @@ En el caso del **botón de enviar**, el **atributo value** determina el **texto*
 
 ---------------------------------------
 
-### Ejemplo 2: Recibiendo datos en el servidor
+### Ejemplo 1: Recibiendo datos en el servidor
 
-Usaremos el **formulario Hola mundo** para enviar una **cadena de texto** al **servidor**. El servidor leerá el texto recibido y generará un **mensaje de respuesta** con la cadena recibida (sin procesar). Simplemente para ver cómo los datos han viajado del cliente al servidor, y de vuelta al cliente
+Usaremos el **formulario Hola mundo** para enviar el **nombre** y los **apellidos** introducidos por el usuario al **servidor**. El servidor responderá devolviendo una página estática de confirmación de los datos
 
-En vez de leer el formulario del fichero .html, lo incluimos directamente en una variable en node (por simplicidad del ejemplo). El ejemplo en node.js es este:
+Este es el código del servidor de ejemplo. Sus dos **páginas web asociadas** son:
+
+* URL del formulario: `/` (raiz). El HTML se encuentra en el fichero **form1.html** (formulario "Hola mundo*)
+* URL del procesamiento: `/procesar`. El HTML se encuentra en el fichero **form1-resp.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 1</title>
+</head>
+<body>
+    <h1>¡Datos Recibidos!</h1>
+    <p>Gracias por su compra</p>
+    <a href="/">Acceso al formulario</a>
+</body>
+</html>
+```
+
+Para hacer más sencillo el ejemplo, antes de arrancar el servidor ambas páginas web **se cargan desde fichero** y se almacenan en las variables **FORMULARIO** y **RESPUESTA**. Cada vez que se recibe una peticion se imprime en la consola la información sobre el método, la ruta y los parámetros
 
 ```js
-//-- Puerto donde recibir las peticiones
+//-- Imprimir información sobre la solicitud recibida
+
+const http = require('http');
+const fs = require('fs');
 const PUERTO = 8080;
 
-//-- Modulos a usar
-const http = require('http');
-const url = require('url');
+//-- Cargar pagina web del formulario
+const FORMULARIO = fs.readFileSync('form1.html','utf-8');
 
+//-- HTML de la página de respuesta
+const RESPUESTA = fs.readFileSync('form1-resp.html', 'utf-8');
 
-//-- Funcion para atender a una Peticion
-//-- req: Mensaje de solicitud
-//-- res: Mensaje de respuesta
-function peticion(req, res) {
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
 
-  //-- Mostrar en la consola el recurso al que se accede
-  const q = url.parse(req.url, true);
-  console.log("Petición: " + q.pathname)
+  //-- Construir el objeto url con la url de la solicitud
+  const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+  console.log("");
+  console.log("Método: " + req.method);
+  console.log("Recurso: " + req.url);
+  console.log("  Ruta: " + myURL.pathname);
+  console.log("  Parametros: " + myURL.searchParams);
 
-  //-- Segun el recurso al que se accede
-  switch (q.pathname) {
+  //-- Por defecto entregar formulario
+  let content_type = "text/html";
+  let content = FORMULARIO;
 
-    //-- Pagina principal
-    case "/":
-      content = `
-        <!DOCTYPE html>
-        <html lang="es">
-          <head>
-            <meta charset="utf-8">
-            <title>FORM 1</title>
-          </head>
-          <body>
-            <form action="/myform" method="post">
-              Nombre:
-              <input type="text" name="Nombre"/> <br />
-              <input type="submit" value="Enviar"/>
-            </form>
-          </body>
-        </html>
-      `
-      res.statusCode = 200;
-      break;
-
-      //-- Pagina de acceso
-      case "/myform":
-
-        if (req.method === 'POST') {
-          // Handle post info...
-
-          var content = `
-          <!DOCTYPE html>
-          <html lang="es">
-            <head>
-              <meta charset="utf-8">
-              <title>FORM 1</title>
-            </head>
-            <body>
-              <p>Recibido: `
-
-          req.on('data', chunk => {
-              //-- Leer los datos (convertir el buffer a cadena)
-              data = chunk.toString();
-
-              //-- Añadir los datos a la respuesta
-              content += data;
-
-              //-- Fin del mensaje. Enlace al formulario
-              content += `
-                  </p>
-                  <a href="/">[Formulario]</a>
-                </body>
-              </html>
-              `
-              //-- Mostrar los datos en la consola del servidor
-              console.log("Datos recibidos: " + data)
-              res.statusCode = 200;
-           });
-
-           req.on('end', ()=> {
-             //-- Generar el mensaje de respuesta
-             res.setHeader('Content-Type', 'text/html')
-             res.write(content);
-             res.end();
-           })
-           return
-        }
-
-        break
-
-    //-- Se intenta acceder a un recurso que no existe
-    default:
-      content = "Error";
-      res.statusCode = 404;
+  if (myURL.pathname == '/procesar') {
+      content_type = "text/html";
+      content = RESPUESTA;
   }
 
-  //-- Generar el mensaje de respuesta
-  res.setHeader('Content-Type', 'text/html')
-  res.write(content);
-  res.end();
+  //-- Si hay datos en el cuerpo, se imprimen
+  req.on('data', (cuerpo) => {
 
-}
+    //-- Los datos del cuerpo son caracteres
+    req.setEncoding('utf8');
+    console.log(`Cuerpo (${cuerpo.length} bytes)`)
+    console.log(` ${cuerpo}`);
+  });
 
-//-- Inicializar el servidor
-//-- Cada vez que recibe una petición
-//-- invoca a la funcion peticion para atenderla
-const server = http.createServer(peticion)
+  //-- Esto solo se ejecuta cuando llega el final del mensaje de solicitud
+  req.on('end', ()=> {
+    //-- Generar respuesta
+    res.setHeader('Content-Type', content_type);
+    res.write(content);
+    res.end()
+  });
 
-//-- Configurar el servidor para escuchar en el
-//-- puerto establecido
+});
+
 server.listen(PUERTO);
-
-console.log("Servidor LISTO!")
-console.log("Escuchando en puerto: " + PUERTO)
+console.log("Escuchando en puerto: " + PUERTO);
 ```
+
+-------------------------------------
 
 **Arrancamos** el servidor y lanzamos la **petición** de la página principal. En la **consola** nos aparecerá lo siguiente:
 

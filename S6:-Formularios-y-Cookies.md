@@ -53,7 +53,12 @@ Con los formularios hay **dos URLs** implicadas:
 * **La URL del formulario**: Es donde se encuentra el fichero html con el formulario
 * **La URL de procesamiento de datos**: Es la URL a la que **enviar** los datos al servidor
 
-(Dibujo)
+En este dibujo se muestra un ejemplo de funcionamiento. Supongamos que un usuario está en la página de una tienda. En un momento determinado ve un prodcuto que quiere comprar. Pincha en el botón de comprar. Esto es un **enlace a la URL del formulario**: una página web donde está el formulario para que introduzca los datos para formalizar la compra
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/form-01.svg)
+
+El usuario introduce los datos en las casillas del formulario que aparecen en la página y aprieta el **botón de enviar**. El navegador realiza una petición al servidor en la **URL de procesamiento de datos**. El servidor recibe los datos, los procesa y genera una **página web de respuesta** con el resultado
+
 
 
 # Autor

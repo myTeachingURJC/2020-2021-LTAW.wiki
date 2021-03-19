@@ -23,7 +23,7 @@ Estudiaremos **dos mecanismos** de **intercambio de información** entre el clie
 
 Repasemos los **mecanismos de interecambio de datos** entre el cliente y servidor. Lo realizan a través de los **mensajes del protocolo HTTP**. Recordemos que hay dos: **mensajes de respuesta** y **mensajes de solicitud**. Ambos mensajes tiene una **línea de comienzo**, **cabeceras** y **cuerpo**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/intro-01.svg)
 
 Los datos del **cliente al servidor** se envían de **tres formas** diferentes:
 

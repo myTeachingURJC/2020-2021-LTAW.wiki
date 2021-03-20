@@ -673,6 +673,128 @@ Por tanto, sólo en el caso en que se encuentre la cadena *user=nombre* en la co
 
 #### Ejemplo 6: Login simple
 
+En este ejemplo se muestra un sistema de login muy básico. Partimos del estado inicial: no tenemos cookie en el navegador, y accedermos a la página principal. Nos aparece lo siguiente:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-14.png)
+
+Como tenemos la cookie, no nos reconoce como usuario. En la página principal tenemos la opción de Conectarnos. Pinchamos en **Login**. Aquí nos debería sacar un formulario para realizar la autenticación (usuario y login), pero como es un ejemplo básico para entender cómo funciona, directamente accedemos al recurso **/login** donde suponemos que la autenticación ha sido correcta, y que nuestro usuario es **chuck**
+
+El servidor asigna la cookie `user=chuck` y la devuelve junto con la página que indica que el login se ha realizado correctamente:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-15.png)
+
+Ahora pinchamos en el enlace de la **página principal**. Al volver a acceder a ella el navegador **envía la cookie** y el servidor nos **reconoce** como el **usuario Chuck** y nos lo indica en la página
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-16.png)
+
+El código completo es este:
+
+```js
+//-- Página dinámica que detecta si la petición ha
+//-- venido de un usuario
+//-- Para ello se detecta si en la cookie hay un par
+//-- nombre-valor de la forma "user=nombre";
+
+const http = require('http');
+const fs = require('fs');
+const PUERTO = 8080;
+
+//-- Cargar pagina web de prueba
+const EJ6_HTML = fs.readFileSync('Ej-06.html','utf-8');
+const LOGIN = fs.readFileSync('Ej-06-login.html', 'utf-8');
+
+//-- Analizar la cookie y devolver el nombre del
+//-- usuario si existe, o null en caso contrario
+function get_user(req) {
+
+  //-- Leer la Cookie recibida
+  const cookie = req.headers.cookie;
+
+  //-- Hay cookie
+  if (cookie) {
+    
+    //-- Obtener un array con todos los pares nombre-valor
+    let pares = cookie.split(";");
+    
+    //-- Variable para guardar el usuario
+    let user;
+
+    //-- Recorrer todos los pares nombre-valor
+    pares.forEach((element, index) => {
+
+      //-- Obtener los nombres y valores por separado
+      let [nombre, valor] = element.split('=');
+
+      //-- Leer el usuario
+      //-- Solo si el nombre es 'user'
+      if (nombre.trim() === 'user') {
+        user = valor;
+      }
+    });
+
+    //-- Si la variable user no está asignada
+    //-- se devuelve null
+    return user || null;
+  }
+}
+
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
+
+  //-- Construir el objeto url con la url de la solicitud
+  const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+
+  //-- Determinar el contenido del mensaje de respuesta
+  let content_type = "text/html";
+  let content = EJ6_HTML.replace("HTML_EXTRA","");
+
+  //-- Obtener le usuario que ha accedido
+  //-- null si no se ha reconocido
+  let user = get_user(req);
+
+  console.log("User: " + user);
+
+  //-- Acceso al recurso raiz
+  if (myURL.pathname == '/') {
+
+    //--- Si la variable user está asignada
+    if (user) {
+
+        //-- Añadir a la página el nombre del usuario
+        console.log("user: " + user);
+        content = EJ6_HTML.replace("HTML_EXTRA", "<h2>Usuario: " + user + "</h2>");
+    } else {
+        //-- Mostrar el enlace a la página de login
+        content = EJ6_HTML.replace("HTML_EXTRA", `
+        <a href="login">[Login]</a>
+        `);
+    }
+
+    //-- Acceso a otro recurso: Se hace login
+  } else {
+
+    //-- Asignar la cookie de usuario Chuck
+    res.setHeader('Set-Cookie', "user=Chuck");
+
+    //-- Asignar la página web de login ok
+    content = LOGIN;
+
+  }
+     
+  //-- Enviar la respuesta
+  res.setHeader('Content-Type', content_type);
+  res.write(content);
+  res.end();
+
+});
+
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+Se ha creado la función **get_user()** para **obtener el usuario** a partir de la **cookie**. Al recibir una solicitud se analiza el **recurso** al que acceder. Si es la **página principal**, se añade al final uno HTML u otro dependiendo de si se ha detectado al usuario o no. Cualquier otro recurso se considera que es el de **login** (para simplificar). En ese caso se establecer el nombre del usuario en la cookie `user=Chuck`y se devuelve la **página de login correcto**
+
+
 ## Carrito de la compra
 
 ----------------------------------

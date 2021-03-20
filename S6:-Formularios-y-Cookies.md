@@ -21,7 +21,7 @@
   * [Viendo las Cookies en el navegador](#viendo-las-de-cookies-en-el-navegador)  
   * [Usando Cookies en Node.js](#usando-cookies-en-nodejs)
     * [Ejemplo 4: Mostrando la Cookie recibida](#ejemplo-4-mostrando-la-cookie-recibida)  
-
+    * [Ejemplo 5: Página de saludo](#ejemplo-5-p%C3%A1gina-de-saludo)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -561,6 +561,8 @@ Si ahora **recargamos la página**, la cookie se incluye en la petición, y la v
 En cualquier petición que hagamos se incluye la cookie. Si la borramos comprobaremos que no aparece en el mensaje recibido por el servidor
 
 #### Ejemplo 5: Página de saludo
+
+
 
 #### Ejemplo 6: Login simple
 

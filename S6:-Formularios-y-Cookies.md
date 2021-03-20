@@ -528,9 +528,37 @@ server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
 ```
 
+Con **Curl** se prueba muy fácilmente. Lanzamos **dos peticiones**. La primera no tiene cookie. En la segunda se especifican dos valores dentro de la cookie. Usamos la opción `-H "Cookie: valor"` de curl para establecer la cookie
 
+Peticiones:
 
-TODO:
+```
+curl localhost:8080
+curl -H "Cookie: user=obijuan; carrito=FPGA" localhost:8080
+```
+
+En la consola de node veremos lo siguiente:
+
+```
+$ node Ej-04.js 
+Escuchando en puerto: 8080
+Petición sin cookie
+Cookie: user=obijuan; carrito=FPGA
+```
+
+También lo podemos probar con el **navegador**. Lanzamos la primera petición: `http://localhost:8080/` y abrimos el visualizador de cookies. Como es la primera vez, no tenemos ninguna definida para este dominio:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-08.png)
+
+Pinchando en la tecla `+` de la derecha y a continuación en el símbolo de recarga que está a su derecha añadimos una **cookie aleatoria**, que podemos editar haciendo doble click en su nombre si queremos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-09.png)
+
+Si ahora **recargamos la página**, la cookie se incluye en la petición, y la veremos en la consola:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-10.png)
+
+En cualquier petición que hagamos se incluye la cookie. Si la borramos comprobaremos que no aparece en el mensaje recibido por el servidor
 
 #### Ejemplo 5: Página de saludo
 

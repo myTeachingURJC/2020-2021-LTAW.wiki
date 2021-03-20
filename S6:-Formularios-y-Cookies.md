@@ -20,6 +20,7 @@
   * [Sintáxis de las cookies](#sint%C3%A1xis-de-las-cookies)  
   * [Viendo las Cookies en el navegador](#viendo-las-de-cookies-en-el-navegador)  
   * [Usando Cookies en Node.js](#usando-cookies-en-nodejs)
+    * [Ejemplo 4: Mostrando la Cookie recibida](#ejemplo-4-mostrando-la-cookie-recibida)  
 
 * TODO
 * [Autor](#autores)

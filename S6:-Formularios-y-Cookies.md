@@ -562,11 +562,113 @@ En cualquier petición que hagamos se incluye la cookie. Si la borramos comproba
 
 #### Ejemplo 5: Página de saludo
 
-En este ejemplo se muestra una **página de prueba** de una tienda. Si en la **solicitud** se encuentra que en la **cookie** está definido el nombre **user**, se leerá su valor y se imprimirá un **mensaje de saludo**. Por el contrario, si no está este nombre, se mostrará la **página original**
+En este ejemplo se muestra una **página de prueba** de una tienda. Si en la solicitud NO hay una cookie con el valor `user` definido se muestra esta página:
 
-(ejemplo)  
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-11.png)
 
+Si la solicitud tiene una cookie en la que se encuentra el identificador `user` asignado al nombre del usuario (`user=nombre`) entonces se muestra el **nombre del usuario**: el servidor ha recocido al usuario
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-12.png)
+
+Se pueden hacer pruebas fácilmente desde el **Storage Inpector**, asignando nuevos identificadores en la cookie, o eliminándonos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-13.png)
+
+El código es el siguiente, y su funcionamiento se explica a continuación:
+
+```js
+//-- Página dinámica que detecta si la petición ha
+//-- venido de un usuario
+//-- Para ello se detecta si en la cookie hay un par
+//-- nombre-valor de la forma "user=nombre";
+
+const http = require('http');
+const fs = require('fs');
+const PUERTO = 8080;
+
+//-- Cargar pagina web de prueba
+const EJ5_HTML = fs.readFileSync('Ej-05.html','utf-8');
+
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
+
+  //-- Determinar el contenido del mensaje de respuesta
+  let content_type = "text/html";
+  let content = EJ5_HTML.replace("HTML_EXTRA","");
+
+  //-- Leer la Cookie recibida y mostrarla en la consola
+  const cookie = req.headers.cookie;
+
+  //-- Hay cookie
+  if (cookie) {
+    
+    //-- Obtener un array con todos los pares nombre-valor
+    let pares = cookie.split(";");
+    
+    //-- Variable para guardar el usuario
+    let user;
+
+    //-- Recorrer todos los pares nombre-valor
+    pares.forEach((element, index) => {
+
+      //-- Obtener los nombres y valores por separado
+      let [nombre, valor] = element.split('=');
+
+      //-- Leer el usuario
+      //-- Solo si el nombre es 'user'
+      if (nombre.trim() === 'user') {
+        user = valor;
+      }
+    });
+
+    //--- Si la variable user está asignada
+    if (user) {
+
+      //-- Añadir a la página el nombre del usuario
+      console.log("user: " + user);
+      content = EJ5_HTML.replace("HTML_EXTRA", "<h2>Usuario: " + user + "</h2>");
+    }
+
+  }
+
+  //-- Enviar la respuesta
+  res.setHeader('Content-Type', content_type);
+  res.write(content);
+  res.end()
+
+});
+
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+La plantilla de la página está en el fichero **Ej-05.html**. Es un HTML en el que se ha definido el parámetro `HTML_EXTRA` para incluir información adicional, utilizando el método **replace**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 5</title>
+</head>
+<body>
+    <h2>Bienvenido a mi tienda</h2>
+    <p>Página para pruebas.....</p>
+    <p></p>
+    HTML_EXTRA
+</body>
+</html>
+```
+
+Esta plantilla se carga inicialmente (de forma síncrona) en la variable **EJ5_HTML**. Al llegar una solicitud puede pasar dos cosas
+
+* **Que NO tenga cookie**. En ese caso no se añade nada adicional a la página, por lo que el identificador HTML_EXTRA se sustituye por la cadena vacía y lo que se muestra es la página normal
+
+* **Que tenga cookie**. Hay que obtener todos los pares nombre-valor. La separación de estos pares se realiza de forma muy sencilla utilizando el **método spli(";")**. Devuelve un Array con todos los fragmentos de cadena que están separados por el carácter `;`. Ahora hay que recorrer estos fragmentos obteniendo los nombres y los valores, que se almacenan en las variables *nombre* y *valor*. Dentro de cada par, la separación se realiza utilizando el **método split('=')**.  Si resulta que se la variable nombre contiene la palabra 'user', entonces se asignal el nombre del usuario a la variable *user*
+
+Por tanto, sólo en el caso en que se encuentre la cadena *user=nombre* en la cookie se identifica al usuario que ha accedido. Ya sólo falta sustituri HTML_EXTRA por el código html para mostrar el usuario en la web
 
 
 #### Ejemplo 6: Login simple

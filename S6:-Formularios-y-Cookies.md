@@ -446,7 +446,9 @@ Cookie: user=Chuck; cart=producto1
 
 ### Usando Cookies en Node.js
 
+TODO:
 
+(Ejemplo 4: Estableciendo una cookie)  
 
 ----------------------------------
 

@@ -454,14 +454,16 @@ Para probarlo vamos a conectarnos a nuestra página de usuario de github y a abr
 
 En el panel inferior izquierdo vemos todos los elementos que se **almacenan* en el Navegador. Pinchamos en **Cookies** y en el dominio **https://github.com**. Las dos primeras columnas se correspondens con los **pares nombre - valor** que están actualmente almacenados. Si seleccionamos un valor obtenemos más información en la parte de la derecha. Por ejemplo, la propiedad `dotcom_user` es el nombre de usuario de github. En mi caso su valor es **Obijuan**
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-05.png)
 
+Pinchando en el valor con el **botón derecho** nos aparece un **menú contextual** que nos permite añadir valores, borrarlos, etc... Esto será necesario utilizarlo para hacer pruebas de nuestra tienda, en las prácticas
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-06.png)
 
+Ahora nos vamos al **monitor de red** (Pestaña Network) y recargamos la página de github. Pinchamos en la **primera solicitud** y en la pestaña **Headers** para ver sus cabeceras. Desplazamos el **panel derecho** hacia abajo para ver las **cabeceras** del **mensaje de solicitud**. Ahi podemos ver cómo efectivamente en el mensaje de solicutd se han enviado **todos** los pares nombre-valor que tiene el navegador almacenados. Están dentro de la cabecera `Cookie`
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-07.png)
 
-TODO
-
-(Ir a github
 
 ### Usando Cookies en Node.js
 

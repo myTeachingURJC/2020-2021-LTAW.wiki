@@ -690,10 +690,10 @@ Ahora pinchamos en el enlace de la **página principal**. Al volver a acceder a 
 El código completo es este:
 
 ```js
-//-- Página dinámica que detecta si la petición ha
-//-- venido de un usuario
-//-- Para ello se detecta si en la cookie hay un par
-//-- nombre-valor de la forma "user=nombre";
+//-- Ejemplo de login básico
+//-- La página principal detecta al usuario
+//-- Se puede acceder como usuario Chuck desde
+//-- el recurso /login
 
 const http = require('http');
 const fs = require('fs');
@@ -771,14 +771,15 @@ const server = http.createServer((req, res) => {
     }
 
     //-- Acceso a otro recurso: Se hace login
-  } else {
+  } else if (myURL.pathname == '/login') {
 
     //-- Asignar la cookie de usuario Chuck
     res.setHeader('Set-Cookie', "user=Chuck");
 
     //-- Asignar la página web de login ok
     content = LOGIN;
-
+  } else {
+      content = "ERROR!!!";
   }
      
   //-- Enviar la respuesta
@@ -792,15 +793,22 @@ server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
 ```
 
-Se ha creado la función **get_user()** para **obtener el usuario** a partir de la **cookie**. Al recibir una solicitud se analiza el **recurso** al que acceder. Si es la **página principal**, se añade al final uno HTML u otro dependiendo de si se ha detectado al usuario o no. Cualquier otro recurso se considera que es el de **login** (para simplificar). En ese caso se establecer el nombre del usuario en la cookie `user=Chuck`y se devuelve la **página de login correcto**
+Se ha creado la función **get_user()** para **obtener el usuario** a partir de la **cookie**. Al recibir una solicitud se analiza el **recurso** al que acceder. Si es la **página principal**, se añade al final uno HTML u otro dependiendo de si se ha detectado al usuario o no. Si el recurso es **/login** se establece el nombre del usuario en la cookie `user=Chuck`y se devuelve la **página de login correcto**
 
+En esta animación se muestra el funcionamiento. Se ha dejado abierto el *Store inspector* para ver el estado de las cookies
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-17.gif)
 
 ## Carrito de la compra
 
-----------------------------------
+Una forma de implementar un **carrito de la compra** es utilizar las **cookies** para almacenar ahí los productos que se han añadido al carrito. Cada vez que el usuario le pida al servidor que quiere añadir un producto al carrito, el servidor lo añade en una cookie
 
-TODO
+Es el programador el que tiene que **definir** cómo organizar **los productos en la cookie**. Una posibilidad es definir el identificador *carrito* y meter en su cadena los diferentes productos separados por ejemplo por el carácter `:`
 
+```
+carrito=producto1:producto2;
+```
+Una vez que la compra se ha realizado, el carrito ya se puede vaciar, asignando por ejemplo la cadena nula: `carrito=`
 
 # Autor
 

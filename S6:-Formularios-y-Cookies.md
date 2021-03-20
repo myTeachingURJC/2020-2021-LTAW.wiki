@@ -444,7 +444,20 @@ Cookie: user=Chuck; cart=producto1
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-03.svg)
 
-### Inspector de cookies en el navegador
+### Viendo las de cookies en el navegador
+
+Entre las herramientas del desarrollador disponibles en el navegador encontramos el **Storage Inspector** que nos permite ver todo lo que está almacenado en el Navegador. Entre otras cosas podemos ver las **cookies** que están actualmente **almacenadas** para **cada dominio**
+
+Para probarlo vamos a conectarnos a nuestra página de usuario de github y a abrir el inspector de almacenamiento desde **Web developer/Storage inspector**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-04.png)
+
+En el panel inferior izquierdo vemos todos los elementos que se **almacenan* en el Navegador. Pinchamos en **Cookies** y en el dominio **https://github.com**. Las dos primeras columnas se correspondens con los **pares nombre - valor** que están actualmente almacenados. Si seleccionamos un valor obtenemos más información en la parte de la derecha. Por ejemplo, la propiedad `dotcom_user` es el nombre de usuario de github. En mi caso su valor es **Obijuan**
+
+
+
+
+
 
 TODO
 

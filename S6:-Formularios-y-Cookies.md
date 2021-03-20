@@ -432,6 +432,9 @@ Set-Cookie: user=Chuck
 Set-Cookie: cart=producto1
 ```
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-02.svg)
+
+
 El **cliente** envía la cookie completa (todos los pares nombre-valor) en cada mensaje de solicitud con la cabecera: `Cookie`
 
 ```

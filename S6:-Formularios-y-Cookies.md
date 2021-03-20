@@ -469,19 +469,33 @@ Ahora nos vamos al **monitor de red** (Pestaña Network) y recargamos la página
 
 ### Usando Cookies en Node.js
 
+La **cookie** que vienen en el **mensaje de solicitud** la leemos mediante el método `req.headers.cookie`. El código que usaremos será:
+
+```js
+//-- Leer la cookie
+const cookie = req.headers.cookie;
+
+if (cookie) {
+    //-- Si hay cookie definida...
+    //-- Hacer lo que toque...
+} else {  //-- NO hay ninguna cookie definida
+    //-- Hacer lo que toque
+}
+```
+
+Para **establecer un valor** de la cookie en el **mensaje de respuestas** usamos el método `res.setHeader('Set-Cookie', Valor)`, donde valor es una cadena
+
+#### Ejemplo 4: Mostrando la cookie recibida 
+
 TODO:
+
+#### Ejemplo 5: Página de saludo
+
+#### Ejemplo 6: Login simple
 
 (Ejemplo 4: Estableciendo una cookie)  
 
 ----------------------------------
-
-TODO
-
-Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el **mensaje de respuesta** del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
-
--------------------------
-
-
 
 TODO
 

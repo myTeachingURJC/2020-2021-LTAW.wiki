@@ -443,6 +443,10 @@ Cookie: user=Chuck; cart=producto1
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-03.svg)
 
+### Usando Cookies en Node.js
+
+
+
 ----------------------------------
 
 TODO

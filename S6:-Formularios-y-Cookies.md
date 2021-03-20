@@ -574,7 +574,7 @@ Se pueden hacer pruebas fácilmente desde el **Storage Inpector**, asignando nue
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-13.png)
 
-El código es el siguiente, y su funcionamiento se explica a continuación:
+El **código** es el siguiente, y su **funcionamiento** se explica a continuación:
 
 ```js
 //-- Página dinámica que detecta si la petición ha
@@ -642,7 +642,7 @@ server.listen(PUERTO);
 console.log("Escuchando en puerto: " + PUERTO);
 ```
 
-La plantilla de la página está en el fichero **Ej-05.html**. Es un HTML en el que se ha definido el parámetro `HTML_EXTRA` para incluir información adicional, utilizando el método **replace**
+La **plantilla** de la página está en el fichero **Ej-05.html**. Es un HTML en el que se ha definido el parámetro `HTML_EXTRA` para incluir información adicional, utilizando el método **replace**
 
 ```html
 <!DOCTYPE html>
@@ -662,14 +662,13 @@ La plantilla de la página está en el fichero **Ej-05.html**. Es un HTML en el 
 </html>
 ```
 
-Esta plantilla se carga inicialmente (de forma síncrona) en la variable **EJ5_HTML**. Al llegar una solicitud puede pasar dos cosas
+Esta plantilla se carga inicialmente (de forma síncrona) en la variable **EJ5_HTML**. Al **llegar una solicitud** pueden pasar dos cosas
 
-* **Que NO tenga cookie**. En ese caso no se añade nada adicional a la página, por lo que el identificador HTML_EXTRA se sustituye por la cadena vacía y lo que se muestra es la página normal
+* **Que NO tenga cookie**. En ese caso no se añade nada adicional a la página, por lo que el identificador HTML_EXTRA se sustituye por la **cadena vacía** y lo que se muestra es la página normal
 
-* **Que tenga cookie**. Hay que obtener todos los pares nombre-valor. La separación de estos pares se realiza de forma muy sencilla utilizando el **método spli(";")**. Devuelve un Array con todos los fragmentos de cadena que están separados por el carácter `;`. Ahora hay que recorrer estos fragmentos obteniendo los nombres y los valores, que se almacenan en las variables *nombre* y *valor*. Dentro de cada par, la separación se realiza utilizando el **método split('=')**.  Si resulta que se la variable nombre contiene la palabra 'user', entonces se asignal el nombre del usuario a la variable *user*
+* **Que tenga cookie**. Hay que obtener todos los **pares nombre-valor**. La separación de estos pares se realiza de forma muy sencilla utilizando el **método spli(";")**. Devuelve un **Array** con todos los fragmentos de cadena que están separados por el carácter `;`. Ahora hay que recorrer estos fragmentos obteniendo los nombres y los valores, que se almacenan en las variables *nombre* y *valor*. Dentro de cada par, la separación se realiza utilizando el **método split('=')**.  Si resulta que se la variable *nombre* contiene la palabra 'user', entonces se asignal el nombre del usuario a la variable *user*
 
-Por tanto, sólo en el caso en que se encuentre la cadena *user=nombre* en la cookie se identifica al usuario que ha accedido. Ya sólo falta sustituri HTML_EXTRA por el código html para mostrar el usuario en la web
-
+Por tanto, sólo en el caso en que se encuentre la cadena *user=nombre* en la cookie se **identifica al usuario** que ha accedido. Ya sólo falta sustituri HTML_EXTRA por el código html para mostrar el usuario en la web
 
 #### Ejemplo 6: Login simple
 

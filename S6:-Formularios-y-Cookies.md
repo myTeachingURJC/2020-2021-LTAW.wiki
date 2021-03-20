@@ -17,6 +17,7 @@
   * [Ejemplo 2: Probando el método POST](#ejemplo-2-probando-el-m%C3%A9todo-post)  
   * [Ejemplo 3: Procesando los datos recibidos](#ejemplo-3-procesando-los-datos-recibidos)  
 * [Cookies](#cookies)  
+  * [Sintáxis de las cookies](#sint%C3%A1xis-de-las-cookies)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

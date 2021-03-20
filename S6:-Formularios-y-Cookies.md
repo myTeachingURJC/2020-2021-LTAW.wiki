@@ -408,6 +408,19 @@ En la **página de respuesta** vemos esto
 
 ## Cookies
 
+Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían los **servidores web** y que se almacenan en el **navegador**. De esta forma el **servidor** puede **recordar** a un usuario que se haya conectado previamente y **retomar su sesión**. La **transferencia** de las Cookies se hace en las **Cabeceras** de los **mensajes de respuesta** y **solicitud**
+
+Cuando un **Navegador** tiene Cookies de un determinado servidor, las incluye en **TODAS las peticiones** que haga a este **servidor**. De esta forma, el **servidor sabe cosas sobre el cliente**: quién es o si tiene productos en su carrito de la compra por ejemplo
+
+(Dibujo)
+
+
+----------------------------------
+
+Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie como la siguiente: "**nombre1=valor1; nombre2=valor2**"
+
+Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el **mensaje de respuesta** del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
+
 -------------------------
 
 

@@ -22,6 +22,7 @@
   * [Usando Cookies en Node.js](#usando-cookies-en-nodejs)
     * [Ejemplo 4: Mostrando la Cookie recibida](#ejemplo-4-mostrando-la-cookie-recibida)  
     * [Ejemplo 5: Página de saludo](#ejemplo-5-p%C3%A1gina-de-saludo)  
+    * [Ejemplo 6: Login simple](#ejemplo-6-login-simple)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

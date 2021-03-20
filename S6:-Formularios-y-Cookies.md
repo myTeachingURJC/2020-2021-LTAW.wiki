@@ -441,9 +441,11 @@ El **cliente** envía la cookie completa (todos los pares nombre-valor) en cada 
 Cookie: user=Chuck; cart=producto1
 ```
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-03.svg)
 
 ----------------------------------
+
+TODO
 
 Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el **mensaje de respuesta** del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
 

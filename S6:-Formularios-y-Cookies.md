@@ -412,12 +412,34 @@ Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían l
 
 Cuando un **Navegador** tiene Cookies de un determinado servidor, las incluye en **TODAS las peticiones** que haga a este **servidor**. De esta forma, el **servidor sabe cosas sobre el cliente**: quién es o si tiene productos en su carrito de la compra por ejemplo
 
-(Dibujo)
+En esta figura se resume el funcionamiento de una **cookie** utilizada para la **autenticación** del usuaruio **Chuck Norris** (Aunque Chuck Norris no necesita autenticarse: todos los servidores lo conocen 😂️)
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-01.svg)
 
-----------------------------------
+A través de un formulario introduce su información para **autenticarse**: nombre de usuario y password. Al apretar el botón de **Login** se envía la información al servidor. Esto comprueba si los datos son correctos y como es el caso, crea un **identificador único** para Chuck Norris y se lo envía en la **cabecera del mensaje de respuesta** (A esto se le llama establecer una cookie)
+
+El **navegador** recibe el mensaje de respuesta. Lee la cookie y la **almacena**. A partir de ahora, en **TODAS LAS PETICIONES** que realice al servidor X **incluirá** esta cookie. El servidor recibe miles de peticiones. La petición que llegue con esta cookie sabe que es de Chuck Norris
+
+### Sintáxis de las Cookies
 
 Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie como la siguiente: "**nombre1=valor1; nombre2=valor2**"
+
+El **servidor** envía la cookie por medio de la cabecera `Set-Cookie`. Se usa una para cada par nombre - valor
+
+```
+Set-Cookie: user=Chuck
+Set-Cookie: cart=producto1
+```
+
+El **cliente** envía la cookie completa (todos los pares nombre-valor) en cada mensaje de solicitud con la cabecera: `Cookie`
+
+```
+Cookie: user=Chuck; cart=producto1
+```
+
+(Dibujo)
+
+----------------------------------
 
 Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el **mensaje de respuesta** del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
 

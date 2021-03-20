@@ -562,11 +562,16 @@ En cualquier petición que hagamos se incluye la cookie. Si la borramos comproba
 
 #### Ejemplo 5: Página de saludo
 
+En este ejemplo se muestra una **página de prueba** de una tienda. Si en la **solicitud** se encuentra que en la **cookie** está definido el nombre **user**, se leerá su valor y se imprimirá un **mensaje de saludo**. Por el contrario, si no está este nombre, se mostrará la **página original**
+
+(ejemplo)  
+
+
 
 
 #### Ejemplo 6: Login simple
 
-(Ejemplo 4: Estableciendo una cookie)  
+## Carrito de la compra
 
 ----------------------------------
 

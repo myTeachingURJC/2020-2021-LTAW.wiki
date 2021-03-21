@@ -20,7 +20,7 @@
 
 * **b)** Al no incluirse esa línea, el analizador sintáctico no sabrá de qué tipo de documento se trata, y por tanto no podrá analizarlo. Se producirá un error
 
-* **c)** En el documento DTD están definidas las etiquetas de nuestro lenguaje. Sin saber su contendio no tenemos ni idea de si las etiquetas usadas son válidas o no. Por ello NO PODEMOS DETERMINAR si es correcto o no. (Por ejemplo, la etiqueta <nombre> podría ser que no estuviese definida, o que la etiqueta para definir un nomobre fuese <name>. No lo sabemos)
+* **c)** En el documento DTD están definidas las etiquetas de nuestro lenguaje (Su gramática). Sin saber su contendio no tenemos ni idea de si las etiquetas usadas son válidas o no. Por ello NO PODEMOS DETERMINAR si es válido o no. (Por ejemplo, la etiqueta <nombre> podría ser que no estuviese definida, o que la etiqueta para definir un nomobre fuese <name>. No lo sabemos). Sin embargo, sí podemos ver que es sintáticamente correcto (o bien formado), ya que todas las etiquetas siguen la sintáxis de SGML. Resumiendo: Sí es un documento sintacticamente correcto, pero no podemos determinar si es válido o no.
 
 * **d)** La tercera línea es un comentario que ha puesto el creador del archivo. POr tantao, NO HACE NADA. Es información para el creador
 

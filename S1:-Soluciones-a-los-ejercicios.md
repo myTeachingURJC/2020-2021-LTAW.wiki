@@ -24,7 +24,7 @@
 
 * **d)** La tercera línea es un comentario que ha puesto el creador del archivo. POr tantao, NO HACE NADA. Es información para el creador
 
-* **e)** En total hay 9 etiquetas de apertura. Si las ponemos en orden sería: <urjc_ml>, <campus>, <nombre>, <escuela>, <nombre>, <grado>, <nombre>, <asignatura> y <asignatura>. Y de cierra hay otras 9. Las mismas pero con el símbolo / delante del nombre de la etiqueta. La Primer etiqueta es especial: Es autocontenida. Lo mismo con la etiqueta dle comentario
+* **e)** En total hay 9 etiquetas de apertura. Si las ponemos en orden sería: \<urjc_ml\>, \<campus\>, \<nombre\>, \<escuela\>, \<nombre\>, \<grado\>, \<nombre\>, \<asignatura\> y \<asignatura\>. Y de cierra hay otras 9. Las mismas pero con el símbolo / delante del nombre de la etiqueta. La Primer etiqueta es especial: Es autocontenida. Lo mismo con la etiqueta dle comentario
 
 * **f)** Diagrama de contenedores:
 

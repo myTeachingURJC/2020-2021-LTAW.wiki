@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Peticiones AJAX](#peticiones-ajax)  
 * [Servidor de datos JSON](#servidor-de-datos-json)  
+  * [Ejemplo 1: Servidor JSON de productos](#ejemplo-1-servidor-json-de-productos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

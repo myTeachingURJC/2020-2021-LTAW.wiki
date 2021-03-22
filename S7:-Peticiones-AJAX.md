@@ -135,31 +135,19 @@ const server = http.createServer((req, res) => {
 
 Lo probamos primero desde el navegador, conectándonos a su página principal `localhost:8080`
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/servidor-json-01.png)
+
+Ahora pinchamos en el **enlace** y vemos los **datos JSON**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/servidor-json-02.png)
+
+¡Ya tenemos la parte del servidor lista! Desde cualquier cliente ya tenemos acceso a los productos de la tienda
+
+También lo podemos probar desde **curl**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/servidor-json-03.png)
+
 -------------------
-
-
-
-
-
-Desde el **navegador** accedemos a la **página principal**
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-01.png)
-
-El servidor nos devuelve la **página HTML** para humanos. Ahora accedemos al **recurso /myquery** para obtener los **datos**. Esta petición en realidad la reliza el **cliente en javascript**, pero vamos a realizarla nosotros a mano para comprobar que se recibe el **fichero JSON** con los datos
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-02.png)
-
-El **Firefox** por defecto cuando recibe un fichero JSON cambia la vista y nos permite visualizarlo para distinguir mejor su estructura. Si pinchamos en el **botón de SAVE** se nos grabará una copia local del JSON
-
-Si pinchamos en la pestaña **RAW Data** veremos la **cadeja JSON** en **crudo**:
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-02-1.png)
-
-En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte inferior podemos ver las **trazas del servidor**
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-03.gif)
-
-En resumen, al llamar al invocar el **recurso /myquery**, el servidor nos devuelve el **array** de nuestros **productos**, en **formato JSON**
 
 ### Ejemplo 2: Mi primera petición AJAX
 

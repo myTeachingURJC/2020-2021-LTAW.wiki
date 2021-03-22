@@ -16,6 +16,7 @@
   * [Ejercicio 2: Página de acceso en la tienda](#ejercicio-2-p%C3%A1gina-de-acceso-en-la-tienda)  
   * [Ejercicio 3: Formulario de compra](#ejercicio-3-formulario-de-compra)  
   * [Ejercicio 4: Practicar con Cookies](#ejercicio-4-practicar-con-cookies)  
+  * [Ejercicio 5: Página de acceso (Versión 2)](#ejercicio-5-p%C3%A1gina-de-acceso-versi%C3%B3n-2)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

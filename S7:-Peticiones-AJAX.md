@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Peticiones AJAX](#peticiones-ajax)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

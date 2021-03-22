@@ -18,8 +18,13 @@
 
 ## Introducción
 
+se mantiene la comunicación asíncrona con el servidor en segundo plano. De esta forma es posible realizar cambios sobre las páginas sin necesidad de recargarlas, mejorando la interactividad, velocidad y usabilidad en las aplicaciones
+
 TODO
 AJAX = Asynchronous JavaScript And XML  
+
+
+
 ----------------------------------------
 
 ## Peticiones AJAX

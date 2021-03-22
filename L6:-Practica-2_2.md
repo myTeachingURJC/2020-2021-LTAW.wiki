@@ -15,7 +15,7 @@
   * [Ejercicio 1: Practicar con formularios](#ejercicio-1-practicar-con-formularios)  
   * [Ejercicio 2: Página de acceso en la tienda](#ejercicio-2-p%C3%A1gina-de-acceso-en-la-tienda)  
   * [Ejercicio 3: Formulario de compra](#ejercicio-3-formulario-de-compra)  
-  * [Ejercicio 4](#ejercicio-4)
+  * [Ejercicio 4: Practicar con Cookies](#ejercicio-4-practicar-con-cookies)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

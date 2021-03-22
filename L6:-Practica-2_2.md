@@ -19,6 +19,7 @@
   * [Ejercicio 5: Página de acceso (Versión 2)](#ejercicio-5-p%C3%A1gina-de-acceso-versi%C3%B3n-2)  
   * [Ejercicio 6: Nombre de usuario en página principal](#ejercicio-6-nombre-de-usuario-en-p%C3%A1gina-principal)  
   * [Ejercicio 7: Añadir al carrito](#ejercicio-7-a%C3%B1adir-al-carrito)  
+  * [Ejercicio 8: Formalizar la compra](#ejercicio-8-formalizar-la-compra-versi%C3%B3n-2)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

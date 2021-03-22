@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L05/Portada/Portada.png)
 
-# Sesión Laboratorio 3: Práctica 2-1
+# Sesión Laboratorio 5: Práctica 2-1
 
 * **Tiempo**: 2h
 * **Fecha**: Martes, 16 de Febrero de 2021

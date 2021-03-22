@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 6 de Abril de 2021
 * **Objetivos de la sesión**: 
-  * TODO
+  * Practicar con formularios y Cookies
+  * Continuar con la implementación de la práctica 2
 
 ## Contenido 
 
@@ -23,7 +24,7 @@
 
 ## Introducción
 
-TODO 
+En la sesión anterior del laboratorio ya tenemos una **base de datos mínima** creada en JSON, y somos capaces de **leer** información de ella así como **realizar escrituras**
 
 ## ¡A practicar!
 
@@ -67,7 +68,7 @@ Para implementarlo, en la página pricipal se deberá leer la Cookie y comprobar
 
 ### Ejercicio 7: Añadir al carrito
 
-En las páginas web de cada producto crea una opción de **añadir al carrito**. Al hacerlo, el producto se **añadirá a la cookie del carrito** que se devolverá en el **mensaje de respuesta**. Por simplicidad, puedes hacer que se añada tantas veces como se quiera
+En las páginas web de cada producto crea una opción de **añadir al carrito**. Al hacerlo, el producto se **añadirá a la cookie del carrito** que se devolverá en el **mensaje de respuesta**. Por simplicidad, puedes hacer que se añada tantas veces como se quiera. En este ejercicio no hagas todavía el control del stock. Eso añadelo como **mejora** cuando lo básico te funcione (al añadir al carrito se deberá decrementar el stock del producto seleccionado y actualizarlo en la base de datos)
 
 ### Ejercicio 8: formalizar la compra (versión 2)
 

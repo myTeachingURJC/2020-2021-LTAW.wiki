@@ -56,115 +56,90 @@ El servidor de datos debe devolver en el **cuerpo** los datos en formato JSON, y
 
 ### Ejemplo 1: Servidor JSON de productos
 
+Este servidor tiene el punto de acceso de datos **/productos** para devolver un Array con los **nombres** de **los productos disponibles** en la tienda. Cualquier otro punto de acceso hace que se devuelva una **página principal html**, para humanos
 
+El fichero con lo datos es muy básico, para que el ejemplo sea sencillo. Lo nombramos **Ej-01.json**:
 
-------------------------
+```json
+[
+    "FPGA-1", "RISC-V", "74LS00",
+    "FPGA-2", "74ls01", "AVR",
+    "Arduino-UNO"
+]
+```
+Es un **Array** con los nombres de 7 productos de la tienda. En la aplicación real de la tiendas estos nombres estarán en la **base de datos**, que se leerá y se procesará para obtener el array con los nombres de los productos
 
-Como ejemplo, haremos un **servidor** que tiene dos puntos de acceso: **/** (Página principal, para humanos) y **/myquery** (datos, para aplicaciones).  La parte de los datos se hace exactamente igual que si fuese un archivo HTML. Lo **único** que tenemos que hacer es generar una **cadena** (o leerla de un fichero) con los **datos en formato JSON** y asignar a la cabecera **Content-Type** el valor **application/json**
+El fichero HTML es **Ej-01.html**, y sólo está formado por un encabezado y dos párrafos. Contiene un enlace al recurso de datos (/productos)
 
-Los **productos** de nuestra tienda los almacenamos en un **array**. En una aplicación real estarán en la **base de datos**, y serán objetos con una estructura más compleja. Pero, para este ejemplo supondremos que tenemos los nombres ya disponibles en el **array productos**
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 1</title>
+</head>
+<body>
+    <h2>Servidor JSON</h2>
+    <p>Prueba de acceso a fichero JSON</p>
+    <p>Accede al recurso <a href="/productos">/productos</a> para recibir 
+    un objeto JSON con información sobre todos los productos disponibles
+    en la tienda </p>
+</body>
+</html>
+```
+
+Este es el **javascript** del **servidor**
+
+* Fichero: **Ej-01.js**
 
 ```js
-let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
-```
+//-- Servidor JSON
 
-Este es el **javascript** del **servidor** a probar
-
-* Fichero: **server-json-1.js**
-
-```javascript
-//-- Modulos utilizados
 const http = require('http');
-const url = require('url');
-
-//-- Puerto donde recibir las peticiones
+const fs = require('fs');
 const PUERTO = 8080;
 
-//-- Array con los productos disponibles en la tienda
-//-- Usamos un array, pero podría ser un objeto genérico
-//-- Por simplicidad lo inicializamos con valores constantes, pero
-//-- en una aplicación real este array se obtendría de la base
-//-- de datos
-let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
+//-- Cargar pagina web principal
+const MAIN = fs.readFileSync('Ej-01.html','utf-8');
 
-//-- Funcion para atender a una Peticion
-//-- req: Mensaje de solicitud
-//-- res: Mensaje de respuesta
-function peticion(req, res) {
-  //-- Mostrar en la consola el recurso al que se accede
-  const q = url.parse(req.url, true);
-  console.log("Petición: " + q.pathname);
+//-- Leer fichero JSON con los productos
+const PRODUCTOS_JSON = fs.readFileSync('Ej-01.json');
 
-  //-- Segun el recurso al que se accede
-  switch (q.pathname) {
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
 
-    //-- Pagina principal
-    case "/":
-      content = `
-      <!DOCTYPE html>
-      <html lang="en" dir="ltr">
-        <head>
-          <meta charset="utf-8">
-          <title>JSON Test</title>
-        </head>
-        <body>
-          <p>Prueba de acceso a fichero JSON</p>
-          <p>Accede al recurso <a href="myquery">/myquery</a> para
-          recibir un objeto JSON con información</p>
-        </body>
-      </html>`
-
-      res.statusCode = 200;
-      break;
-
-    //-- Acceso al recurso JSON
-    case "/myquery":
-
-      //-- El array de productos lo pasamos a una cadena de texto,
-      //-- en formato JSON:
-      content = JSON.stringify(productos) + '\n';
-
-      //-- Generar el mensaje de respuesta
-      //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
-      //-- en la cabecera Content-Type
-      res.setHeader('Content-Type', 'application/json')
-      res.write(content);
-      res.end();
-      return
-      break
-
-    //-- Se intenta acceder a un recurso que no existe
-    default:
-      content = "Error";
-      res.statusCode = 404;
-  }
-
-  //-- Generar el mensaje de respuesta
-  res.setHeader('Content-Type', 'text/html')
-  res.write(content);
-  res.end();
-}
-
-//-- Inicializar el servidor
-//-- Cada vez que recibe una petición
-//-- invoca a la funcion peticion para atenderla
-const server = http.createServer(peticion)
-
-//-- Configurar el servidor para escuchar en el
-//-- puerto establecido
-server.listen(PUERTO);
-
-console.log("Servidor LISTO!")
-console.log("Escuchando en puerto: " + PUERTO)
+    //-- Construir el objeto url con la url de la solicitud
+    const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+  
+    //-- Por defecto entregar página web principal
+    let content_type = "text/html";
+    let content = MAIN;
+  
+    if (myURL.pathname == '/productos') {
+        content_type = "application/json";
+        content = PRODUCTOS_JSON;
+    }
+  
+    //-- Generar respuesta
+    res.setHeader('Content-Type', content_type);
+    res.write(content);
+    res.end()
+  
+  });
+  
+  server.listen(PUERTO);
+  console.log("Escuchando en puerto: " + PUERTO);
 ```
 
-La **página pricipal** es un HTML generado al vuelo, con información para humanos, y que incluye un enlace al recurso /myquery para probarlo. **Lanzamos el servidor**:
+Lo probamos primero desde el navegador, conectándonos a su página principal `localhost:8080`
 
-```
-$ nodejs server-json-1.js 
-Servidor LISTO!
-Escuchando en puerto: 8080
-```
+-------------------
+
+
+
+
 
 Desde el **navegador** accedemos a la **página principal**
 

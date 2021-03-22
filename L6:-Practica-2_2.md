@@ -24,7 +24,7 @@
 
 ## Introducción
 
-En la sesión anterior del laboratorio ya tenemos una **base de datos mínima** creada en JSON, y somos capaces de **leer** información de ella así como **realizar escrituras**
+En la sesión anterior del laboratorio ya tenemos una **base de datos mínima** creada en JSON, y somos capaces de **leer** información de ella así como **realizar escrituras**. En esta sesión añadiremos **formularios** y gestión de acceso y del carrito mediante **cookies**
 
 ## ¡A practicar!
 

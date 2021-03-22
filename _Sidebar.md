@@ -10,7 +10,11 @@
 * [S5: JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON)  
 * [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S6:-Formularios-y-Cookies)  
 * S7: Peticiones AJAX (12-Abril)
-* 
+* S8: NPM. Paquetes node.js (19-Abril)
+* S9: Websockets (26-Abril)
+* S10: Electron (3-Mayo)
+* S11: A-frame (10-Mayo)
+* S12: DJANGO 
 
 ### SOLUCIONES  
 
@@ -32,15 +36,16 @@ Prácticas y sesiones de laboratorio
 ### Práctica 2: Interacción cliente-servidor  
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1)  
 * [L6: Login, carrito, pedidos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L6:-Practica-2_2)  
-* L7: Búsquedas
+* L7: Búsquedas (6-Abril)
 
 ### Práctica 3: Websockets
-* L8
-* L9
-* L10
+* L8: (20-Abril)
+* L9: (27-Abril)
+* L10 (4-mayo)
 
 ### Practica 4: Electron
 
-* L11
-* L12
+* L11: (11-Mayo)
+* L12: (18-Mayo)
 
+### Practica 5: Django

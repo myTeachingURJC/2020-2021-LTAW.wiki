@@ -28,7 +28,7 @@ En la sesión anterior del laboratorio ya tenemos una **base de datos mínima** 
 
 ## ¡A practicar!
 
-Para implementar la práctica 2, e ir aprendiendo durante el camino, te propongo los siguientes ejercicios. Si los haces, súbelos a las carpetas indicadas de tu repositorio
+Para **implementar la práctica 2**, e ir aprendiendo durante el camino, te propongo los siguientes ejercicios. Si los haces, súbelos a las carpetas indicadas de tu repositorio
 
 ### Ejercicio 1: Practicar con formularios
 

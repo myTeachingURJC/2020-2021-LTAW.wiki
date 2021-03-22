@@ -76,13 +76,16 @@ Modifica lo que hiciste en el **ejercicio 3** para **guardar en la base de datos
 
 ## Resumen de tareas a realizar
 
-- [ ] xxx
+- [ ] Ejemplos 1-6 de la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6**
+- [ ] Ejercicios 2-8 propuestos en esta sesión para implementar tu práctica. Súbelos a la carpeta **P2**
+- [ ] Asimila todo lo visto e integralo para construir tu tienda según las especificaciones de la práctica 2
 
 ## Conclusiones
 
 Tras finalizar la práctica P2-2, deberías saber lo siguiente:
 
-* 
+* Manejar las cookies
+* Enviar información desde el cliente al servidor mediante formularios
 
 # Autores
 

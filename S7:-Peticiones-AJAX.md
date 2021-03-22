@@ -18,24 +18,23 @@
 
 ## Introducción
 
-se mantiene la comunicación asíncrona con el servidor en segundo plano. De esta forma es posible realizar cambios sobre las páginas sin necesidad de recargarlas, mejorando la interactividad, velocidad y usabilidad en las aplicaciones
+Para lograr que las páginas web sean **más interactivas** se pueden añadir **programas en javascript** que **intercambian** pequeños **trozos de datos** con el **servidor**, en **segundo plano**, mientras el usuario navega normalmente por la página. Un **ejemplo** de esto son las **sugerencias** que nos muestran los buscadores mientras escribimos nuestro elemento a buscar 
 
-TODO
-AJAX = Asynchronous JavaScript And XML  
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Portada/Portada.png)
 
-
-
-----------------------------------------
+En este ejemplo se está buscando a **Chuck Norris** en Google. Antes de terminar de escribirlo, el navegador nos ofrece **sugerencias de posibles búsquedas**. ¿De dónde han salido si todavía no le hemos dado al botón de buscar? El javascript que se ha ejecutado al entrar en la página del buscador es el que realiza estas peticiones al servidor, según vamos escribiendo
 
 ## Peticiones AJAX
 
-[AJAX](https://es.wikipedia.org/wiki/AJAX) es una **técnica de desarrollo web** mediante la cual hacemos que nuestros **programas javascript** del cliente realicen **peticiones de datos** al servidor web
+Estas peticiones reciben el nombre de **peticiones AJAX** (AJAX = Asynchronous JavaScript And XML). Son **peticiones de datos** al servidor, que originalmente se hacían en XML, pero que actualmente se implementan mayormente en JSON
 
 Así, el **servidor web** deberá atender a **dos tipos** de peticiones:
 * Las **peticiones del usuario**, que serán páginas html, imágenes, etc.
 * Las **peticiones de la aplicación**: serán datos (JSON)
 
 El **protocolo** usado en ambos casos es **HTTP**
+
+------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/src/ajax-01.svg?sanitize=true)
 

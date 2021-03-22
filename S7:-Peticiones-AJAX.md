@@ -35,13 +35,13 @@ Así, el **servidor web** deberá atender a **dos tipos** de peticiones:
 
 El **protocolo** usado en ambos casos es **HTTP**
 
-------------------------
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/src/ajax-01.svg?sanitize=true)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/ajax-01.svg)
 
 Los datos se devuelven con **estructura**, y se usan formatos como **XML** o **JSON**. Originalmente AJAX estaba diseñado para trabajar con XML, sin embargo, actualmente se maneja con JSON. Es lo que haremos nosotros
 
-La única diferencia entre las peticiones de usuario y de datos es que en las segundas se devuelve un **fichero JSON**, mientras que en las primeras será un **HTML** o algo que el usuario pueda entender
+La única diferencia entre las peticiones de usuario y de datos es que en las segundas se devuelve un **fichero JSON**, mientras que en las primeras será un **HTML** (que a su vez generarán peticiones de CSS, imágenes o javascript)
+
+------------------------
 
 ### Ejemplo 1: Servidor-json
 

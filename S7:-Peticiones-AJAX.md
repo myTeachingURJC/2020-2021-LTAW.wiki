@@ -19,7 +19,7 @@
 ## Introducción
 
 TODO
-
+AJAX = Asynchronous JavaScript And XML  
 ----------------------------------------
 
 ## Peticiones AJAX

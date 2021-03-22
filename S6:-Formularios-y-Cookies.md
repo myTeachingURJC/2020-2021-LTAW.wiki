@@ -4,7 +4,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 22-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender el funcionamiento de los formularios web
+  * Entender las Cookies su implementación
+  * Ejemplos de implementación de formularios y cookies en node.js
 
 ## Contenido
 

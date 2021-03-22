@@ -147,6 +147,9 @@ También lo podemos probar desde **curl**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/servidor-json-03.png)
 
+
+## Cliente AJAX
+
 -------------------
 
 ### Ejemplo 2: Mi primera petición AJAX

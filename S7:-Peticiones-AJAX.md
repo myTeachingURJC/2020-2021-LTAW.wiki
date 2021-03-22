@@ -49,11 +49,15 @@ Para **implementar páginas con AJAX** hay que trabajar en ambos lados:
 
 ## Servidor de datos JSON
 
+En el **lado del servidor** debe haber unos recursos que permitan acceder a la **lectura de los datos** que requiera la aplicación. Para hacerlo más práctico vamos a trabajar con un ejemplo concreto: La lectura de los productos disponibles en mi tienda
+
+El servidor de datos debe devolver en el **cuerpo** los datos en formato JSON, y asegurarse que la **cabecera** `Content-Type` es del tipo `application/json`
+
+### Ejemplo 1: Servidor JSON de productos
+
 
 
 ------------------------
-
-### Ejemplo 1: Servidor-json
 
 Como ejemplo, haremos un **servidor** que tiene dos puntos de acceso: **/** (Página principal, para humanos) y **/myquery** (datos, para aplicaciones).  La parte de los datos se hace exactamente igual que si fuese un archivo HTML. Lo **único** que tenemos que hacer es generar una **cadena** (o leerla de un fichero) con los **datos en formato JSON** y asignar a la cabecera **Content-Type** el valor **application/json**
 

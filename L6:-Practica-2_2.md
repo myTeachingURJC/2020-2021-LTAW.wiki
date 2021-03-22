@@ -32,7 +32,7 @@ Para **implementar la práctica 2**, e ir aprendiendo durante el camino, te prop
 
 ### Ejercicio 1: Practicar con formularios
 
-Haz los ejemplos del 1 al 3 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender cómo funcionan los formularios
+Haz los ejemplos del 1 al 3 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan los formularios**
 
 ### Ejercicio 2: Página de Acceso en la tienda
 

@@ -13,6 +13,7 @@
 * [Peticiones AJAX](#peticiones-ajax)  
 * [Servidor de datos JSON](#servidor-de-datos-json)  
   * [Ejemplo 1: Servidor JSON de productos](#ejemplo-1-servidor-json-de-productos)  
+  * [Ejemplo 2: Servidor JSON con carga de ficheros JS](#ejemplo-2-servidor-json-con-carga-de-ficheros-js)  
 * [Cliente AJAX](#cliente-ajax)  
 * TODO
 * [Autor](#autores)

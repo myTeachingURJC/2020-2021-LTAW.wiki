@@ -41,6 +41,15 @@ Los datos se devuelven con **estructura**, y se usan formatos como **XML** o **J
 
 La única diferencia entre las peticiones de usuario y de datos es que en las segundas se devuelve un **fichero JSON**, mientras que en las primeras será un **HTML** (que a su vez generarán peticiones de CSS, imágenes o javascript)
 
+Para **implementar páginas con AJAX** hay que trabajar en ambos lados:
+
+* **Servidor**: Hay que implementar puntos de entrada al servidor que provean de los servicios necesarios  
+* **Cliente**: Hay que implementar un cliente js que se ejecute en el navegador y que realice las peticiones a estos servicios
+
+## Servidor de datos JSON
+
+
+
 ------------------------
 
 ### Ejemplo 1: Servidor-json

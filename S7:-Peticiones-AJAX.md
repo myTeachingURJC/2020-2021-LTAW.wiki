@@ -148,6 +148,10 @@ También lo podemos probar desde **curl**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/servidor-json-03.png)
 
+### Ejemplo 2: Servidor JSON con carga de ficheros JS
+
+TODO
+
 
 ## Cliente AJAX
 

@@ -269,6 +269,26 @@ Repasemos **todo lo que ha ocurrido** cuando desde el navegador accedemos a nues
 
 ## Cliente AJAX
 
+Nuestros programas javascript que se ejecutan en el navegador del cliente realizan peticiones de datos al servidor utilizando la **API XMLHttpRequest**
+
+### XMLHttpRequest
+
+Esta API está disponible en los navegadores a través del **método XMLHttpRequest** del objeto **window**. Alguno de los métodos de interés son:
+
+* **Métodos**:
+  * **open(método, url, asíncrono)**: Configurar la petición
+  * **send()**: Enviar la petición
+* **Propiedades**:
+  * **onreadystatechange**: Evento que se emite cuando hay algún cambio en el estado de la petición, una vez lanzada
+  * **readyState**: Estado de la petición:
+    * 0: Sin inicializar. Objeto creado pero no inicializado (no se ha llamado a open())
+    * 1: Loading: Objeto creado e inicializado, pero no se ha enviado la petición todavía (no se ha llamado a send())
+    * 2: Loaded: Se ha llamado al método send, pero todavía no están disponibles los datos
+    * 3: Interactive: Se ha recibido parte de los datos, pero no todos todavía
+    * 4: Completed: Todos los datos recibidos. La información está disponible en la propiedad ResponseText
+
+– responseText– responseXML– status– statusText
+
 -------------------
 
 ### Ejemplo 2: Mi primera petición AJAX

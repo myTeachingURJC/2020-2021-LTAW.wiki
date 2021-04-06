@@ -151,6 +151,114 @@ También lo podemos probar desde **curl**:
 
 ### Ejemplo 2: Servidor JSON con carga de ficheros JS
 
+En este siguiente ejemplos vamos a asegurarnos que el servidor es capaz de entregar el cliente javascript pedido: **cliente-1.js** y que se ejecuta correctamente en el cliente
+
+Este es el código del servidor:
+
+```js
+//-- Servidor JSON
+
+const http = require('http');
+const fs = require('fs');
+const PUERTO = 8080;
+
+//-- Cargar pagina web principal
+const MAIN = fs.readFileSync('Ej-02.html','utf-8');
+
+//-- Leer fichero JSON con los productos
+const PRODUCTOS_JSON = fs.readFileSync('Ej-01.json');
+
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
+
+    //-- Construir el objeto url con la url de la solicitud
+    const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+  
+    //-- Por defecto entregar página web principal
+    let content_type = "text/html";
+    let content = MAIN;
+  
+    //-- Leer recurso y eliminar la / inicial
+    let recurso = myURL.pathname;
+    recurso = recurso.substr(1); 
+
+    switch (recurso) {
+        case 'productos':
+            content_type = "application/json";
+            content = PRODUCTOS_JSON;
+            break;
+
+        case 'cliente-1.js':
+            //-- Leer fichero javascript
+            console.log("recurso: " + recurso);
+            fs.readFile(recurso, 'utf-8', (err,data) => {
+                if (err) {
+                    console.log("Error: " + err)
+                    return;
+                } else {
+                  res.setHeader('Content-Type', 'application/javascript');
+                  res.write(data);
+                  res.end();
+                }
+            });
+            
+            return;
+            break;
+    }
+  
+    //-- Generar respuesta
+    res.setHeader('Content-Type', content_type);
+    res.write(content);
+    res.end()
+  
+  });
+  
+  server.listen(PUERTO);
+  console.log("Escuchando en puerto: " + PUERTO);
+```
+ 
+En el fichero html **Ej-02.html** añadimos un botón para usarlo desde Javascript, y que se añada el texto "Hola desde JS!" en el párrafo identificado como **display**. Se carga el fichero **cliente-1.js**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="cliente-1.js" defer></script>
+    <title>Ejemplo 2</title>
+</head>
+<body>
+    <h2>Servidor JSON</h2>
+    <p>Prueba de acceso a fichero JSON</p>
+    <p>Accede al recurso <a href="/productos">/productos</a> para recibir 
+    un objeto JSON con información sobre todos los productos disponibles
+    en la tienda </p>
+    <p>Botón de prueba: <button id="boton_test">Test JS</button></p>
+    <h2>Mensaje desde Javascript:</h2>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+Este es el fichero **cliente-1.js** que se ejecuta en el navegador cliente:
+
+```js
+console.log("Ejecutando Javascript...");
+
+const display = document.getElementById("display");
+const boton_test = document.getElementById("boton_test");
+
+boton_test.onclick = ()=> {
+    display.innerHTML+="<p>Hola desde JS!</p>";
+}
+```
+
+En esta **animación** se muestra su funcionamiento:
+
+
+
 TODO
 
 

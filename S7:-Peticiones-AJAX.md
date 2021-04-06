@@ -257,10 +257,15 @@ boton_test.onclick = ()=> {
 
 En esta **animación** se muestra su funcionamiento:
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/Ej-01-anim-1.gif)
 
+Repasemos **todo lo que ha ocurrido** cuando desde el navegador accedemos a nuestro servidor:
 
-TODO
-
+1. En el servidor se ejecuta el fichero **Ej-2.js**
+2. El navegador hace una petición GET para obtener la página principal: **Ej-2.html**
+3. El navegador hace otra petición get para obtener el fichero javascript **cliente-1.js**
+4. El navegador ejecuta el fichero Javascript. Si el usuario pulsa el botón, el Javascript toma el control e imprime en el párrafo el mensaje "Hola desde JS!"
+5. Si el usuario pulsa en **/productos** se hace una petición GET y se obtiene el fichero JSON con la lista de productos
 
 ## Cliente AJAX
 

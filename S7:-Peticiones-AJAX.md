@@ -345,6 +345,8 @@ m.onreadystatechange = () => {
 }
 ```
 
+### Ejemplo 3: Mi primera petición AJAX
+
 -------------------
 
 ### Ejemplo 2: Mi primera petición AJAX

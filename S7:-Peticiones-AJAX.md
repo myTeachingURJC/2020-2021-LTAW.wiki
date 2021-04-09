@@ -497,12 +497,13 @@ Además del botón **Test-JS** del ejemplo anterior, se ha añadido uno nuevo: *
 </html>
 ```
 
--------------------
-
-
 #### Cliente javascript: client-2.js
 
-Este es el **cliente** que corre en el **navegador**. Lo primero que se hace es imprimir la traza "Hola" en la consola para comprobar que está funcionando bien
+Este es el **cliente** que corre en el **navegador**. 
+
+-------------------
+
+. Lo primero que se hace es imprimir la traza "Hola" en la consola para comprobar que está funcionando bien
 
 Cuando se aprieta el **botón de VER** se lanza la **petición AJAX** para obtener el objeto JSON con los productos. Se recorren todos los productos recibidos y se **añaden** al **párrafo** identificado como **"resultado"**, por lo que nos aparecen **renderizados** en la pantalla del navegador
 

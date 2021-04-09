@@ -281,7 +281,7 @@ Esta API está disponible en los navegadores a través del **método XMLHttpRequ
 * **Propiedades**:
   * **onreadystatechange**: Evento que se emite cuando hay algún cambio en el estado de la petición, una vez lanzada
   * **readyState**: Estado de la petición:
-    * **0+*: **Sin inicializar**. Objeto creado pero no inicializado (no se ha llamado a open())
+    * **0**: **Sin inicializar**. Objeto creado pero no inicializado (no se ha llamado a open())
     * **1**: **Loading**: Objeto creado e inicializado, pero no se ha enviado la petición todavía (no se ha llamado a send())
     * **2**: **Loaded**: Se ha llamado al método send, pero todavía no están disponibles los datos
     * **3**: **Interactive**: Se ha recibido parte de los datos, pero no todos todavía

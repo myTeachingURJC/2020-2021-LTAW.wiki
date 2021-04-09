@@ -446,31 +446,58 @@ const server = http.createServer((req, res) => {
 
 #### Páginas estáticas: Principal y de error
 
--------------------
+* Fichero: **error_page.html**
 
-
-#### Fichero HTML: index.html
-
-El **fichero HTML** principal carga el cliente javascript (client-2.js). Cuando se ha terminado de cargar la página completa, se llama a la función **main()** de client-2.js
-
-Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mostrar el resultado de la petición AJAX, identificado como **"resultado"**
+Aquí está implementada la página de error, que se carga al arrancar el servidor
 
 ```html
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>AJAX test</title>
-    <script src="client-2.js" defer></script>
-  </head>
-  <body>
-    <p>Bienvenido a mi tienda</p>
-    <p>Prueba de petición AJAX</p>
-    <input type="button" id="ver" value="Ver productos"/>
-    <p id="resultado"></p>
-  </body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+</head>
+<body>
+    <h1>ERROR 404: Página no encontrada</h1>
+</body>
 </html>
 ```
+
+* Fichero: **Ej-03.html**
+
+Esta es la **página principal**. En ella se especifica que se cargue el fichero javascript en el cliente (cliente-2.js). Al finalizar la carga de la página se comienza a ejecutar el fichero **cliente-2.js**
+
+Además del botón **Test-JS** del ejemplo anterior, se ha añadido uno nuevo: **Ver productos** que es el que lanza la petición AJAX e imprime los resultados en un contenedor `<div>`
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="cliente-2.js" defer></script>
+    <title>Ejemplo 3</title>
+</head>
+<body>
+    <h2>Ej 3: Servidor JSON</h2>
+    <p>Prueba de acceso a ficheros JSON</p>
+    <p>Accede al recurso manualmente <a href="/productos">/productos</a> para recibir 
+    un objeto JSON con información sobre todos los productos disponibles
+    en la tienda </p>
+    <p>Botón de prueba: <button id="boton_test">Test JS</button></p>
+    <h2>Mensaje desde Javascript:</h2>
+    <p id="display1"> -> </p>
+    <p>Botón para realizar peticion Ajax: <button id="boton_ajax">Ver productos</button></p>
+    <div id="display2"></div>
+</body>
+</html>
+```
+
+-------------------
+
 
 #### Cliente javascript: client-2.js
 

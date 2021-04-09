@@ -17,6 +17,7 @@
 * [Cliente AJAX](#cliente-ajax)  
   * [XMLHttpRequest](#xmlhttprequest)  
   * [Pasos para realizar la petición AJAX](#pasos-para-realizar-la-petici%C3%B3n-ajax)  
+  * [Ejemplo 3: Mi primera petición AJAX](#ejemplo-3-mi-primera-petici%C3%B3n-ajax)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

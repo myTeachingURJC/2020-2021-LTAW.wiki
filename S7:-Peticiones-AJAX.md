@@ -294,12 +294,54 @@ Esta API está disponible en los navegadores a través del **método XMLHttpRequ
 
 1. **Crear un objeto XMLHttpRequest** 
 
-```
+```js
 const m = new XMLHttpRequest();
 ```
 
-2. **Establecer la función de retrollamada** asociada al evento de cambio de estado
+2. **Establecer la función de retrollamada** asociada al evento de cambio de estado. Tendrá esta forma:
 
+```js
+m.onreadystatechange = () => {
+
+  //-- Hay un cambio de estado en la peticion
+  //-- Típicamente sólo estremos interesados en lo que ha ocurrido
+  //-- cuando se complete
+  if (m.readyState==4) {
+    //-- Peticion completada
+    //...procesar la respuesta
+  }
+}
+```
+3. **Enviar la petición al servidor**. Se hace en dos paso. Primero llamando a open() y luego a send()
+
+```js
+//-- Configurar la petición
+m.open("GET", "/recurso", true);
+
+//-- Enviar la peticion
+m.send();
+```
+
+El último parámetro de open() indica si la petición es **asíncrona** (true) o **síncrona** (false). Típicamente se usará la asíncrona. Si se usa la síncrona el navegador se queda **bloqueado** hasta que se reciba la respuesta del servidor
+
+4. **Procesar la respuesta**, si es correcta. Dentro de la función de retrollamada se hace el procesamiento. Antes de analizar la respuesta hay que verificar si el servidor ha respondido con un OK:
+
+```js
+//-- Funcion de retrollamada de la peticion
+m.onreadystatechange = () => {
+
+  //-- Peticion completa
+  if (m.readyState==4) {
+
+    //-- El mensaje recibido es ok
+    if (m.status == 200) {
+      //-- Procesar la respuesta
+      //-- que se encuentra en m.responseText
+      //-- ....
+     }
+  }
+}
+```
 
 -------------------
 

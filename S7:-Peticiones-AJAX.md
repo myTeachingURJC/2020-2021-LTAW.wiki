@@ -22,7 +22,7 @@
     * [Páginas estáticas principal y de error](#p%C3%A1ginas-est%C3%A1ticas-principal-y-de-error)  
     * [Cliente Javascript: cliente-2.js](#cliente-javascript-client-2js)  
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
-  * [Ejemplo 4: ](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX#ejemplo-4-petici%C3%B3n-ajax)
+  * [Ejemplo 4: Petición AJAX con paso de parámetros](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX#ejemplo-4-petici%C3%B3n-ajax-con-paso-de-par%C3%A1metros)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

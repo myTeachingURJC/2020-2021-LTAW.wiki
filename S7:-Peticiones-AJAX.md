@@ -592,7 +592,7 @@ Escuchando en puerto: 8080
 
 Ahora desde el **navegador** nos conectamos a la **página principal**
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-01.png)
 
 -------------------
 

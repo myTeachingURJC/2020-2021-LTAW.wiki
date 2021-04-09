@@ -634,23 +634,9 @@ En el lado del servidor los parámetros los leemos como ya conocemos:
 
 En este servidor NO hacemos nada con los parámetros, simplemente los **mostramos en la consola** para comprobar que se reciben correctamente
 
-
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-06.png)
 
 -------------------
-
-
-
-
-Al **probar** el nuevo servidor obtendremos esto:
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-07.png)
-
-En la **consola** nos aparecerá:
-
-```
-Petición: /myquery
-Parametros: hola y wei
-```
 
 ## Búsqueda de productos con autocompletado
 

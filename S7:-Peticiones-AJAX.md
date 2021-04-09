@@ -22,6 +22,7 @@
     * [Páginas estáticas principal y de error](#p%C3%A1ginas-est%C3%A1ticas-principal-y-de-error)  
     * [Cliente Javascript: cliente-2.js](#cliente-javascript-client-2js)  
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
+  * [Ejemplo 4: ](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX#ejemplo-4-petici%C3%B3n-ajax)
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -612,7 +613,7 @@ En esta animación se muestra el funcionamiento. Al final se cierra el servidor 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-05.gif)
 
-### Ejemplo 4: Petición AJAX
+### Ejemplo 4: Petición AJAX con paso de parámetros
 
 -------------------
 

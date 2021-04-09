@@ -292,13 +292,13 @@ Esta API está disponible en los navegadores a través del **método XMLHttpRequ
 
 ### Pasos para realizar la petición AJAX
 
-* 1. **Crear un objeto XMLHttpRequest**
+1. **Crear un objeto XMLHttpRequest** 
 
 ```
 const m = new XMLHttpRequest();
 ```
 
-* 2. **Establecer la función de retrollamada** asociada al evento de cambio de estado
+2. **Establecer la función de retrollamada** asociada al evento de cambio de estado
 
 
 -------------------

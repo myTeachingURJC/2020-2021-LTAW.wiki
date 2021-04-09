@@ -612,7 +612,7 @@ En esta animación se muestra el funcionamiento. Al final se cierra el servidor 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-05.gif)
 
-#### Ejemplo 4: Petición AJAX
+### Ejemplo 4: Petición AJAX
 
 -------------------
 

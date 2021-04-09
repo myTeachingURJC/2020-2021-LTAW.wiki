@@ -16,7 +16,7 @@
   * [Ejemplo 2: Servidor JSON con carga de ficheros JS](#ejemplo-2-servidor-json-con-carga-de-ficheros-js)  
 * [Cliente AJAX](#cliente-ajax)  
   * [XMLHttpRequest](#xmlhttprequest)  
-  * []()
+  * [Pasos para realizar la petición AJAX](#pasos-para-realizar-la-petici%C3%B3n-ajax)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

@@ -362,106 +362,91 @@ Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos 
 
 Si se le solicita un recurso que no es ninguno de los anteriores, devuelve una **página de error**, que se carga inicialmente desde el fichero **error_page.html**
 
--------------------
+* Fichero **Ej-03.js**:
 
-#### El servidor: servidor-json2
+```json
+//-- Servidor JSON
 
-
-
-Este es el **servidor**:
-
-* Fichero **server-json-2.js**
-
-```js
-///-- Modulos utilizados
 const http = require('http');
-const url = require('url');
 const fs = require('fs');
-
-//-- Puerto donde recibir las peticiones
 const PUERTO = 8080;
 
-//-- Array con los productos disponibles en la tienda
-//-- Usamos un array, pero podría ser un objeto genérico
-//-- Por simplicidad lo inicializamos con valores constantes, pero
-//-- en una aplicación real este array se obtendría de la base
-//-- de datos
-let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
+//-- Cargar la Página de error
+const ERROR = fs.readFileSync('error_page.html');
 
-//-- Funcion para atender a una Peticion
-//-- req: Mensaje de solicitud
-//-- res: Mensaje de respuesta
-function peticion(req, res) {
-  //-- Mostrar en la consola el recurso al que se accede
-  const q = url.parse(req.url, true);
-  console.log("Petición: " + q.pathname);
+//-- Cargar pagina web principal
+const MAIN = fs.readFileSync('Ej-03.html','utf-8');
 
-  //-- Segun el recurso al que se accede
-  switch (q.pathname) {
+//-- Leer fichero JSON con los productos
+const PRODUCTOS_JSON = fs.readFileSync('Ej-01.json');
 
-    //-- Pagina principal
-    case "/":
-      fs.readFile("./index.html", (err, data) => {
-        //-- Generar el mensaje de respuesta
-        res.writeHead(200, {'Content-Type': 'text/html'});
-        res.write(data);
-        res.end();
-        return
-      });
-      break;
+//-- SERVIDOR: Bucle principal de atención a clientes
+const server = http.createServer((req, res) => {
 
-    //-- Fichero js cliente
-    case "/client-2.js":
-      fs.readFile("./client-2.js", (err, data) => {
-        //-- Generar el mensaje de respuesta
-        res.writeHead(200, {'Content-Type': 'application/javascript'});
-        res.write(data);
-        res.end();
-        return
-      });
-      break;
+    //-- Construir el objeto url con la url de la solicitud
+    const myURL = new URL(req.url, 'http://' + req.headers['host']);  
+  
+    //-- Variables para el mensaje de respuesta
+    let content_type = "text/html";
+    let content = "";
+  
+    //-- Leer recurso y eliminar la / inicial
+    let recurso = myURL.pathname;
+    recurso = recurso.substr(1); 
 
+    switch (recurso) {
+        case '':
+            console.log("Main page");
+            content = MAIN;
+            break;
 
-      //-- Acceso al recurso JSON
-      case "/myquery":
+        case 'productos':
+            console.log("Peticion de Productos!")
+            content_type = "application/json";
+            content = PRODUCTOS_JSON;
+            break;
 
-        //-- El array de productos lo pasamos a una cadena de texto,
-        //-- en formato JSON:
-        content = JSON.stringify(productos) + '\n';
+        case 'cliente-2.js':
+            //-- Leer fichero javascript
+            console.log("recurso: " + recurso);
+            fs.readFile(recurso, 'utf-8', (err,data) => {
+                if (err) {
+                    console.log("Error: " + err)
+                    return;
+                } else {
+                  res.setHeader('Content-Type', 'application/javascript');
+                  res.write(data);
+                  res.end();
+                }
+            });
+            
+            return;
+            break;
 
-        //-- Generar el mensaje de respuesta
-        //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
-        //-- en la cabecera Content-Type
-        res.setHeader('Content-Type', 'application/json')
-        res.write(content);
-        res.end();
-        return
-        break
-
-    //-- Se intenta acceder a un recurso que no existe
-    default:
-      content = "Error";
-      res.statusCode = 404;
-      //-- Generar el mensaje de respuesta
-      res.setHeader('Content-Type', 'text/html')
-      res.write(content);
-      res.end();
-  }
-
-}
-
-//-- Inicializar el servidor
-//-- Cada vez que recibe una petición
-//-- invoca a la funcion peticion para atenderla
-const server = http.createServer(peticion)
-
-//-- Configurar el servidor para escuchar en el
-//-- puerto establecido
-server.listen(PUERTO);
-
-console.log("Servidor LISTO!")
-console.log("Escuchando en puerto: " + PUERTO)
+            //-- Si no es ninguna de las anteriores devolver mensaje de error
+        default:
+            res.setHeader('Content-Type','text/html');
+            res.statusCode = 404;
+            res.write(ERROR);
+            res.end();
+            return;
+    }
+  
+    //-- Generar respuesta
+    res.setHeader('Content-Type', content_type);
+    res.write(content);
+    res.end()
+  
+  });
+  
+  server.listen(PUERTO);
+  console.log("Escuchando en puerto: " + PUERTO);
 ```
+
+#### Páginas estáticas: Principal y de error
+
+-------------------
+
 
 #### Fichero HTML: index.html
 

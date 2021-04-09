@@ -615,36 +615,31 @@ En esta animación se muestra el funcionamiento. Al final se cierra el servidor 
 
 ### Ejemplo 4: Petición AJAX con paso de parámetros
 
+También podemos pasar parámetros al realizar la petición AJAS. La forma más sencilla es pasarla a través del recurso:
+
+```js
+  //-- Configurar la petición
+  m.open("GET","/productos?param1=hola&param2=wei", true);
+```
+
+En este ejemplo se pasan los parámetros `param1` y `param2`
+
+En el lado del servidor los parámetros los leemos como ya conocemos:
+
+```js
+  //-- Leer los parámetros
+  let param1 = myURL.searchParams.get('param1');
+  let param2 = myURL.searchParams.get('param2');
+```
+
+En este servidor NO hacemos nada con los parámetros, simplemente los **mostramos en la consola** para comprobar que se reciben correctamente
+
+
+
 -------------------
 
-### Ejemplo 3: Petición AJAX con parámetros
 
-Por último nos queda por aprender cómo hacer una **petición AJAX** pasando **parámetros**. Es muy fácil. En el **cliente** sólo hay que añadir los parámetros en la URL de la petición. Por ejemplo:
 
-```javascript
-//-- Configurar la petición
-    m.open("GET","http://localhost:8080/myquery?param1=hola&param2=wei", true);
-```
-
-**Los parámetros** se añaden como **parte del recurso**. Al final se añade el **símbolo ?**, que separa el nombre de los parámetros. Cada parámetros es una cadena de la forma **nombre=valor**. Los parámetros se separan mediante el **símbolo &**
-
-En este ejemplo estamos pasando los parámetros **param1** y **param2**, con los valores **hola** y **wei** respectivamente
-
-En el servidor, al atender al **recurso /myquery** podemos obtener los parámetros así:
-
-```javascript
-  //-- Acceso al recurso JSON
-    case "/myquery":
-
-      //-- Leer los parámetros recibidos en la peticion
-      const params = q.query;
-
-      //-- No hacemos nada con ellos, simplemente los mostramos en
-      //-- la consola
-      console.log("Parametros: " +params.param1 + ' y ' + params.param2);
-```
-
-En este servidor NO hacemos nada con los parámetros, simplemente los **mostramos en la consola**
 
 Al **probar** el nuevo servidor obtendremos esto:
 

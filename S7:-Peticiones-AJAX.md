@@ -21,6 +21,7 @@
     * [El servidor: Ej-03.js](#el-servidor-ej-03js)  
     * [Páginas estáticas principal y de error](#p%C3%A1ginas-est%C3%A1ticas-principal-y-de-error)  
     * [Cliente Javascript: cliente-2.js](#cliente-javascript-client-2js)  
+    * [Probándolo todo](#prob%C3%A1ndolo-todo)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

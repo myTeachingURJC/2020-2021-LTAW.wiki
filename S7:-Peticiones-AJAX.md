@@ -580,22 +580,21 @@ boton_ajax.onclick = () => {
     m.send();
 }
 ```
-
--------------------
-
 #### Probándolo todo
 
-Primer **arrancamos** el servidor:
+Primero **arrancamos** el servidor:
 
 ```
-$ nodejs server-json-2.js
-Servidor LISTO!
+$ node Ej-03.js
 Escuchando en puerto: 8080
-``` 
+```
 
 Ahora desde el **navegador** nos conectamos a la **página principal**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-04.png)
+
+-------------------
+
 
 Vemos cómo primero se solicitua la **página principal** (/) y luego el **navegador**, automáticamente, solicita el **fichero client-2.js**
 

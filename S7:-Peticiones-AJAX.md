@@ -365,7 +365,7 @@ Si se le solicita un recurso que no es ninguno de los anteriores, devuelve una *
 
 * Fichero **Ej-03.js**:
 
-```json
+```js
 //-- Servidor JSON
 
 const http = require('http');

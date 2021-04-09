@@ -15,6 +15,8 @@
   * [Ejemplo 1: Servidor JSON de productos](#ejemplo-1-servidor-json-de-productos)  
   * [Ejemplo 2: Servidor JSON con carga de ficheros JS](#ejemplo-2-servidor-json-con-carga-de-ficheros-js)  
 * [Cliente AJAX](#cliente-ajax)  
+  * [XMLHttpRequest](#xmlhttprequest)  
+  * []()
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

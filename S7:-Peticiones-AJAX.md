@@ -636,11 +636,11 @@ En este servidor NO hacemos nada con los parámetros, simplemente los **mostramo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-06.png)
 
--------------------
-
 ## Búsqueda de productos con autocompletado
 
-Ya tenemos todo listo para **implementar** la última parte de la práctica 3: **Búsquedas con autocompletado**. Igual que hemos hecho con las otras partes, la idea es **aprender los mecanismos** usando **ejemplos muy simplificados** (a.k.a cutres)
+Ya tenemos todo listo para **implementar** la última parte de la práctica 2: **Búsquedas con autocompletado**. Igual que hemos hecho con las otras partes, la idea es **aprender los mecanismos** usando **ejemplos muy simplificados** (a.k.a cutres)
+
+-------------------
 
 En esta **animación** se muestra la idea de lo que se quiere implementar. En la tienda debe haber una **página para hacer las búsquedas**. En ella habrá una **caja de texto** donde escribir la cadena de búsqueda. Según se vayan escribiendo caracteres, en la parte inferior nos saldrán **los productos** que empiezan por las letras que hemos **introducido**
 

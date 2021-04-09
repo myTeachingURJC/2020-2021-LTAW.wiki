@@ -18,6 +18,7 @@
   * [XMLHttpRequest](#xmlhttprequest)  
   * [Pasos para realizar la petición AJAX](#pasos-para-realizar-la-petici%C3%B3n-ajax)  
   * [Ejemplo 3: Mi primera petición AJAX](#ejemplo-3-mi-primera-petici%C3%B3n-ajax)  
+    * [El servidor: Ej-03.js](#el-servidor-ej-03js)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

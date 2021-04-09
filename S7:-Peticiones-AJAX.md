@@ -23,6 +23,7 @@
     * [Cliente Javascript: cliente-2.js](#cliente-javascript-client-2js)  
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
   * [Ejemplo 4: Petición AJAX con paso de parámetros](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX#ejemplo-4-petici%C3%B3n-ajax-con-paso-de-par%C3%A1metros)  
+* [Búsqueda de productos con autocompletado](#b%C3%BAsqueda-de-productos-con-autocompletado)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

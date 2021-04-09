@@ -20,6 +20,7 @@
   * [Ejemplo 3: Mi primera petición AJAX](#ejemplo-3-mi-primera-petici%C3%B3n-ajax)  
     * [El servidor: Ej-03.js](#el-servidor-ej-03js)  
     * [Páginas estáticas principal y de error](#p%C3%A1ginas-est%C3%A1ticas-principal-y-de-error)  
+    * [Cliente Javascript: cliente-2.js](#cliente-javascript-client-2js)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

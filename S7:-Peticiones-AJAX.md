@@ -594,20 +594,25 @@ Ahora desde el **navegador** nos conectamos a la **página principal**
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-01.png)
 
+En la consola vemos la petición de la página principal (main page) y luego la del **cliente-2.js**. Este javascript se ha ejecutado, y en la consola vemos el mensaje: `Ejecutando Javascript`. El mensaje de error rojo que se ve en la consola es debido a la solicitud del favicon.ico. Lo ignoramos
+
+Al apretar el botón **Test JS** vemos el mensaje `Hola Desde JS!`
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-02.png)
+
+Ahora pinchamos en el botón de **Ver productos**.  En la consola vemos que el servidor ha recibido la petición. Y en la consola del navegador vemos el cliente que ha recibido todo correctamente. En la página web aparece la lista de los productos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/S07/Images/test-ajax-03.png)
+
+Si volvemos a apretar en el botón de **Ver productos** se realiza otra petición
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/S07/Images/test-ajax-04.png)
+
+En esta animación se muestra el funcionamiento. Al final se cierra el servidor y la petición falla
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/test-ajax-05.gif)
+
 -------------------
-
-
-Vemos cómo primero se solicitua la **página principal** (/) y luego el **navegador**, automáticamente, solicita el **fichero client-2.js**
-
-Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y comprobar que **nuestro cliente javascript** se está ejecutando. Ahora apretamos el botón de **Ver productos** y nos aparece la información en la parte inferior
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-05.png)
-
-En esta **animación** se muestra el proceso
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-06.gif)
-
-¡Hemos hecho nuestra **primera petición AJAX**!
 
 ### Ejemplo 3: Petición AJAX con parámetros
 

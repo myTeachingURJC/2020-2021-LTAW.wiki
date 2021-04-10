@@ -5,7 +5,6 @@
 * **Fecha**: Lunes, 12-Abril-2021 
 * **Objetivos de la sesión**:
   * Aprender a hacer peticiones ligeras con AJAX usando JSON
-  * TODO
 
 ## Contenido
 

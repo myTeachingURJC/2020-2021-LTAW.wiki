@@ -36,15 +36,17 @@ Prácticas y sesiones de laboratorio
 ### Práctica 2: Interacción cliente-servidor  
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1)  
 * [L6: Login, carrito, pedidos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L6:-Practica-2_2)  
-* L7: Búsquedas (20-Abril)
+* L7: Búsquedas (13-Abril)
 
 ### Práctica 3: Websockets
-* L8: (27-Abril)
-* L9: (4-Mayo)
-* L10 (11-mayo)
+* L8: (20-Abril)
+* L9: (27-Abril)
+* L10 (4-Mayo)
 
 ### Practica 4: Electron
 
-* L11: (18-Mayo)
+* L11: (11-mayo)
 
 ### Practica 5: Django
+
+* L12: (18-Mayo)

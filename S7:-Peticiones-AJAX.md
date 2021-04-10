@@ -24,7 +24,6 @@
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
   * [Ejemplo 4: Petición AJAX con paso de parámetros](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX#ejemplo-4-petici%C3%B3n-ajax-con-paso-de-par%C3%A1metros)  
 * [Búsqueda de productos con autocompletado](#b%C3%BAsqueda-de-productos-con-autocompletado)  
-* TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -641,26 +640,27 @@ En este servidor NO hacemos nada con los parámetros, simplemente los **mostramo
 
 Ya tenemos todo listo para **implementar** la última parte de la práctica 2: **Búsquedas con autocompletado**. Igual que hemos hecho con las otras partes, la idea es **aprender los mecanismos** usando **ejemplos muy simplificados** (a.k.a cutres)
 
--------------------
+En esta **animación** se muestra la implementación de un buscador con autocompletado. En la casilla de búsqueda se introduce el producto a buscar. Cada vez que se **introduce** una letra se realiza **una petición AJAX** para solicitar los productos que comienzan por esa cadena
 
-En esta **animación** se muestra la idea de lo que se quiere implementar. En la tienda debe haber una **página para hacer las búsquedas**. En ella habrá una **caja de texto** donde escribir la cadena de búsqueda. Según se vayan escribiendo caracteres, en la parte inferior nos saldrán **los productos** que empiezan por las letras que hemos **introducido**
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Images/bucador-01.gif)
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-08.gif)
+En el **terminal** vemos lo que el servidor recibe y el array con los productos que cumplen esa búsqueda. Este es el array que se envía de vuelta al cliente para que lo muestre debajo de la caja de búsqueda
 
-Según se **pulsan teclas**, se realizan **peticiones AJAX** al sevidor y se van **obteniendo los nombres** de los productos que empiezan por la **cadena tecleadas**
+Los **ficheros** que se corresponden con este ejemplo son: (Están todos en el repositorio)
 
-Con la información que tienes ya puedes **implementarlo en tu tienda**, sin embargo, tienes que **pensar cómo hacerlo** y **buscar qué métodos** hay disponibles tanto para trabajar con **cadenas** como con los **arrays de javascript**
+* **Servidor**: [Ej-05.js](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Ejemplos/Ej-05.js)  
+* **Página principal html**: [Ej-05.html](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Ejemplos/Ej-05.html)
+* **Cliente js**: [cliente-4.js](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S07/Ejemplos/cliente-4.js)  
 
-Aquí tienes algunas indicaciones:
+Se deja como **ejercicio** que **estudies el código** para que veas cómo funciona y lo puedas implementar en tu tienda de la práctica 2. Aquí se dejan las ideas principales:
 
-* En el **servidor** deberás implementar una **petición AJAX** que acepte como argumento la **cadena de búsqueda**
-* El **servidor** leerá esta cadena de búsqueda y generará un **array nuevo** con los **resultados de esta búsqueda**. Para ello recorre el array de productos y añade los productos que cumplan esa condición, en el nuevo array. Deberás buscar qué métodos hay disponibles para **insertar** en los arrays y encontrar **subcadenas dentro de cadenas**
-* El **servidor** devolverá este nuevo array en **formato JSON** al cliente (claro, es una petición AJAX)
-* El **cliente** deberá incorporar una **caja de texto** (elemento de tipo input) y configurar el **evento** correspondiente para que se ejecute una **función de retrollamada** cada vez que se **introduce un carácter** en esta caja de texto (deberás leer documentación y buscarlo)
-* Desde esta **función de retrollamada** se obtiene **la subcadena de búsqueda** y se hace la **petición AJAX** al servidor
-* El **array recibido** del servidor se muestra en un **párrafo** debajo de la caja de texto
+* La **cadena de búsqueda** se introduce en el cliente en un elemento HTML de tipo **entrada de texto** (input text)
+* El servidor tiene el recurso `/productos` al que se le pasa como **parámetro** la cadena de búsqueda (param1). Ej. /productos?param1=ard
+* Cuando el servidor recibe una petición **construye un nuevo array** con los resultados de la búsqueda, y es el que se devuelve al cliente. Para construirlo se recorren todos los productos de la base de datos y los que cuadren con la búsqueda se añaden al array
+* Estudia los **métodos utilizados** para esto. Y realiza búsquedas de información sobre ellos para entender cómo funcionan (push, startWith, toUpperCase...
+* El cliente tiene una función de r**etrollamada** asociada al evento `oninput` que se genera cada vez que hay un cambio en la entrada de texto. De esta manera, cada vez que hay un cambio en el texto se realiza una petición AJAX al servidor
 
-
+Con esto ya tienes todos los elementos disponibles para terminar tu tienda de la práctica 2
 
 # Autor
 

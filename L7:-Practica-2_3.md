@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [¡A practicar!](#a-practicar)  
   * [Ejercicio 1: Practicar con peticiones AJAX](#ejercicio-1-practicas-con-peticiones-ajax)  
-  * [Ejercicio 2: Página de acceso en la tienda](#ejercicio-2-p%C3%A1gina-de-acceso-en-la-tienda)  
+  * [Ejercicio 2: Implementa la caja de búsqueda en tu tienda](#ejercicio-2-implementa-la-caja-de-b%C3%BAsqueda-en-tu-tienda)   
   * [Ejercicio 3: Formulario de compra](#ejercicio-3-formulario-de-compra)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  

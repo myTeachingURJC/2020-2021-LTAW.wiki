@@ -50,3 +50,7 @@ Prácticas y sesiones de laboratorio
 ### Practica 5: Django
 
 * L12: (18-Mayo)
+
+## Examenes
+
+* 2021-03-23-Parcial1

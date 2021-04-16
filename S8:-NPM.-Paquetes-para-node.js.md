@@ -1,0 +1,41 @@
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Portada/Portada.png)
+
+# Sesión 8: NPN. Paquetes para Node.js
+* **Tiempo**: 2h (50 + 50min)
+* **Fecha**: Lunes, 19-Abril-2021 
+* **Objetivos de la sesión**:
+  * TODO
+
+## Contenido
+
+* [Introducción](#introducci%C3%B3n)  
+* TODO
+* [Autor](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+
+## Introducción
+
+TODO
+
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Créditos
+
+* Imagen de la llave: By Fleshgrinder - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=36442019
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Using XMLHttpRequest](https://developer.mozilla.org/es/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest) (MDN Wed Boc))  
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

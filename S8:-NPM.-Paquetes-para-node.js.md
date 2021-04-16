@@ -21,6 +21,8 @@ TODO
 
 ## Jerarquía de módulos
 
+(Dibujo)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

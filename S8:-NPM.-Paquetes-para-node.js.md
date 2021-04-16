@@ -83,6 +83,12 @@ $ npm -v
 6.14.11
 ```
 
+### Instalando paquetes
+
+
+
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

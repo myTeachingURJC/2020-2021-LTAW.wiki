@@ -10,6 +10,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Jerarquías de módulos](#jerarqu%C3%ADa-de-m%C3%B3dulos)  
+  * [Módulos internos](#m%C3%B3dulos-internos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

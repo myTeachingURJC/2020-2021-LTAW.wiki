@@ -60,6 +60,17 @@ Pero a parte de esto, no hay que hacer nada más. Los módulos están listos par
 
 ### Módulos externos
 
+Son módulos creados por otras personas, y que no forman parte de Node. Para poder usar módulos externos debemos **instalarlos** primero. Los módulos externos se sitúan en la carpeta `node_modules`, dentro de nuestro directorio de trabajo
+
+Una vez que ya están instalados correctamente, utilizamos `require()` para importarlos, igual que los módulos de Node
+
+Por ejemplo, para utilizar el módulo de colores (colors) lo importamos así:
+
+```js
+const colors = require('colors');
+```
+En las próximas secciones veremos cómo instalarlo y como usarlo
+
 
 # Autor
 

@@ -46,6 +46,10 @@ Por ejemplo, usando `process` podemos conocer en qué **plataforma** se está ej
 '/home/obijuan'
 ```
 
+### Módulos de Node
+
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

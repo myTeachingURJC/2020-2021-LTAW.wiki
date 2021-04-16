@@ -13,6 +13,7 @@
   * [Módulos internos](#m%C3%B3dulos-internos)  
   * [Módulos de Node](#m%C3%B3dulos-de-node)  
   * [Módulos externos](#m%C3%B3dulos-externos)  
+* [NPM: Gestor de paquetes](#npm-gestor-de-paquetes)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

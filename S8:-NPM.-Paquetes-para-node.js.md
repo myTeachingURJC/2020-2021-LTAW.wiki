@@ -9,6 +9,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Jerarquías de módulos](#jerarqu%C3%ADa-de-m%C3%B3dulos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

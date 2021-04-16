@@ -87,8 +87,15 @@ NPM es un **gestor de paquetes** en **línea de comandos**. Puedes encontrar inf
 
 ### Instalando paquetes
 
+(TODO)
 
+```
+npm install colors
+```
 
+```
+npm remove colors
+```
 
 
 # Autor

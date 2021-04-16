@@ -12,7 +12,7 @@
 * [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX)  
 * S8: NPM. Paquetes node.js
 * S9: Websockets (26-Abril)
-* S10: Electron (3-Mayo)
+* S10: Electron (4-Mayo)
 * S11: A-frame (10-Mayo)
 * S12: DJANGO 
 

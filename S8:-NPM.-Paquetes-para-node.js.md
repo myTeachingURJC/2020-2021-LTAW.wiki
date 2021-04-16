@@ -12,6 +12,7 @@
 * [Jerarquías de módulos](#jerarqu%C3%ADa-de-m%C3%B3dulos)  
   * [Módulos internos](#m%C3%B3dulos-internos)  
   * [Módulos de Node](#m%C3%B3dulos-de-node)  
+  * [Módulos externos](#m%C3%B3dulos-externos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

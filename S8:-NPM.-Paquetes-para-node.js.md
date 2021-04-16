@@ -75,11 +75,11 @@ En las próximas secciones veremos cómo instalarlo y como usarlo
 
 Para instalar los módulos fácilmente existen unas herramientas conocidas como **gestores de paquetes**. Nosotros utilizaremos [npm](https://www.npmjs.com/) que suele venir instalada con Node
 
-Vamos a asegurarnos que la tienes instalada. Abre un terminal y ejecuta el comando `npm -v`. Si lo tienes instalado, te saldrá la versión que tienes. 
+Vamos a asegurarnos que la tienes instalada. Abre un terminal y ejecuta el comando `npm -v`. Si lo tienes instalado, te saldrá la versión que tienes. La versión que tengas instalada no es importante 
 
 ```
 $ npm -v
-6.11.3
+6.14.11
 ```
 
 # Autor

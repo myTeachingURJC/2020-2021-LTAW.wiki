@@ -21,7 +21,13 @@ TODO
 
 ## Jerarquía de módulos
 
-(Dibujo)
+Node utiliza el [motor de Javascript V8](https://v8.dev/) de Google, que es **software libre** y está implementado en C++. Se pueden acceder a funciones y objetos disponibles en tres tipos módulos: Módulos **internos**, **módulos de Node** y **módulos externos**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/modulos-01.svg)
+
+### Módulos internos
+
+
 
 # Autor
 

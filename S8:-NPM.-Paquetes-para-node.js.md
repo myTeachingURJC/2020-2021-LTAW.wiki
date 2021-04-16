@@ -29,7 +29,22 @@ Node utiliza el [motor de Javascript V8](https://v8.dev/) de Google, que es **so
 
 ### Módulos internos
 
+Están disponibles **globalmente**. No hay que hacer nada especial para usarlos: simplemente están ahí 😀️. Hay uno que conocemos, y que hemos utilizado mucho: `console`. Estos son ejemplos de módulos internos:
 
+* [Console](https://nodejs.org/docs/latest-v14.x/api/console.html): Objeto que contiene métodos para mostrar información en la consola. Típicamente se usa para la depuración de nuestros programas
+
+* [Process](https://nodejs.org/dist/latest-v14.x/docs/api/process.html): Contiene información sobre el proceso Node usado, así como métodos para controlarlo
+
+Por ejemplo, usando `process` podemos conocer en qué **plataforma** se está ejecutando nuestra aplicación, qué **procesador** se está usando o desde qué **directorio** se ha arrancado, por ejemplo:
+
+```
+> process.platform
+'linux'
+> process.arch
+'x64'
+> process.cwd()
+'/home/obijuan'
+```
 
 # Autor
 

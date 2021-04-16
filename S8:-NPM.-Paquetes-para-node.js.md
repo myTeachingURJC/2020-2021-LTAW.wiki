@@ -49,6 +49,15 @@ Por ejemplo, usando `process` podemos conocer en qué **plataforma** se está ej
 
 ### Módulos de Node
 
+Al instalar Node, ya se incorporan una serie de módulos. Algunos ya los conocemos: HTTP, fs, url...  Para usarlos es necesario importarlos en nuestra aplicación, utilizando la instrucción `require()`.  
+
+```js
+const http = require('http');
+```
+
+Pero a parte de esto, no hay que hacer nada más. Los módulos están listos para usarse
+
+### Módulos externos
 
 
 # Autor

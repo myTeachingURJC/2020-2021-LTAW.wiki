@@ -10,7 +10,7 @@
 * [S5: JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S5:-JSON)  
 * [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S6:-Formularios-y-Cookies)  
 * [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX)  
-* S8: NPM. Paquetes node.js (19-Abril)
+* S8: NPM. Paquetes node.js
 * S9: Websockets (26-Abril)
 * S10: Electron (3-Mayo)
 * S11: A-frame (10-Mayo)

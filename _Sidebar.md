@@ -37,18 +37,15 @@ Prácticas y sesiones de laboratorio
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1)  
 * [L6: Login, carrito, pedidos](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L6:-Practica-2_2)  
 * [L7: Búsquedas](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L7:-Practica-2_3)
+* L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
 
 ### Práctica 3: Websockets
-* L8: (20-Abril)
-* L9: (27-Abril)
-* L10 (4-Mayo)
+* L9: (20-Abril)
+* L10: (27-Abril)
 
 ### Practica 4: Electron
 
 * L11: (11-mayo)
-
-### Practica 5: Django
-
 * L12: (18-Mayo)
 
 ## Examenes

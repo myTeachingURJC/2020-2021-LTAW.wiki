@@ -92,6 +92,10 @@ En el repositorio de npm existen miles de **paquetes**. Lo primero es encontrar 
 
 Si estamos buscando algo podemos utilizar el [Buscador de paquetes npm](https://www.npmjs.com/) situado en la parte superior
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-01.png)
+
+TODO
+
 ### Instalando paquetes
 
 

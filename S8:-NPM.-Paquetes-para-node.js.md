@@ -122,7 +122,13 @@ En el **terminal** nos aparecerá algo como esto:
 
 Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialmente estaba vacío, habrán aparecido **dos elementos**: la carpeta `node_modules` y el fichero `package-lock.json`
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-06.png)
 
+* **node_modules**: Es la carpeta donde se instalan todos los módulos de los paquetes. Si entramos, vemos que se ha creado la carpeta **qrcode-terminal**, y dentro de ella hay más cosas
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-07.png)
+
+* **package-lock.json**: 
 
 (TODO)
 

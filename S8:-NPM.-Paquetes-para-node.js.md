@@ -27,6 +27,7 @@
 * [Express: Desarrollo rápido de aplicaciones web](#express-desarrollo-r%C3%A1pido-de-aplicaciones-web)  
   * [Ejemplo 3: Mensaje de bienvenida](#ejemplo-3-mensaje-de-bienvenida)  
   * [Ejemplo 4: Añadiendo otro punto de entrada](#ejemplo-4-a%C3%B1adiendo-otro-punto-de-entrada)  
+  * [Ejemplo 5: Páginas estáticas](#ejemplo-5-p%C3%A1ginas-est%C3%A1ticas)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

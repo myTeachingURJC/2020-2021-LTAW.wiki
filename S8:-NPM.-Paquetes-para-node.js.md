@@ -224,7 +224,18 @@ Cuando creas una **aplicación** con node, no sólo tienes tus **ficheros fuente
 * **Dependencias externas**
 * **Información sobre el proyecto** (autores, licencia, documentación, enlaces...)
 
-La **información sobre el proyecto** se pone en el fichero **package.json**, que está en formato **JSON**
+La **información sobre el proyecto** se pone en el fichero **package.json**, que está en formato **JSON**. La idea es que este proyecto se pueda subir a un **repositorio de paquetes** y que otros lo puedan instalar fácilmente con npm. Para ello es necesario aportar información adicional
+
+En la **documentación de NPM** puedes encontrar [más información sobre el fichero package.json](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
+
+## Ejemplo 2: Creando mi primer proyecto
+
+Cada **proyecto nuevo** hay que colocarlo en su **propio directorio**. Hasta ahora poníamos todos los ficheros .js en el mismo directorio. Sin embargo, en los proyectos, cada uno tiene sus **propias dependencias** y su **propio fichero package.json**, por lo que lo situamos en directorios separados
+
+El **ejemplo 2** lo ponemos en la **carpeta Ej-02**. Creamos este fichero **package.json**:
+
+```json
+```
 
 TODO
 

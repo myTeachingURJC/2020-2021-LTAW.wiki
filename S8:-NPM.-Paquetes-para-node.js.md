@@ -19,6 +19,7 @@
   * [Desinstalando los módulos](#desinstalando-los-m%C3%B3dulos)  
   * [Instalando paquetes globalmente](#instalando-paquetes-globalmente)  
 * [El paquete colors: Imprimiendo en colores en el terminal](#el-paquete-colors-imprimiendo-en-colores-en-el-terminal)  
+  * [Ejemplo 1: Imprimiendo en colores](#ejemplo-1-imprimiendo-en-colores)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

@@ -359,6 +359,8 @@ Esto es lo que nos **aparece en la consola** al hacerlo:
 
 [Express.js](https://www.npmjs.com/package/express) es un paquete de node.js para el **desarrollo rápido** de **aplicaciones web**. Actualmente lo están usando en producción empresas como **Paypal**, **Uber** o **IBM**
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-01.png)
+
 
 
 TODO

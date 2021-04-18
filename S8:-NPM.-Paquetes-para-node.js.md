@@ -236,7 +236,84 @@ Cada **proyecto nuevo** hay que colocarlo en su **propio directorio**. Hasta aho
 El **ejemplo 2** lo ponemos en la **carpeta Ej-02**. Creamos este fichero **package.json**:
 
 ```json
+{
+    "name": "ejemplo-2",
+    "description": "Mi primer proyecto",
+    "keywords": [
+      "ltaw",
+      "test"
+    ],
+    "version": "0.0.1",
+    "author": "Juan Gonzalez-Gómez (Obijuan)",
+    "main": "Ej-02.js",
+    "devDependencies": {},
+    "license": "GPL-3.0",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/myTeachingURJC/2020-2021-LTAW.git"
+    }
+}
 ```
+
+Normalmente tenemos un fichero **package.json** de referencia que copiamos y modificando los datos necesarios. Pero también se puede crear uno **desde cero** utilizando el comando `npm init`. En este caso nos pedirá ciertos datos por la línea de comandos y se creará el package.json inicial
+
+En este proyecto queremos usar el módulo colors. Por tanto, desde el directorio Ej-02 ejecutamos el comando:
+
+```
+npm i colors
+```
+
+El fichero **package.json** se ha modificado. Se ha añadido la nueva dependencia: colors
+
+```json
+{
+    "name": "ejemplo-2",
+    "description": "Mi primer proyecto",
+    "version": "0.0.1",
+    "author": "Juan Gonzalez-Gómez (Obijuan)",
+    "main": "Ej-02.js",
+    "license": "GPL-3.0",
+    "dependencies": {
+        "colors": "^1.4.0"
+    }
+}
+```
+
+Ahora, por último, creamos una primera versión del proyecto en el **archivo Ej-02.js**:
+
+```js
+const colors = require("colors");
+
+console.log("Mi primer proyecto!".yellow);
+```
+
+Lo ejecutamos normalmente. Esto es lo que obtenemos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-01.png)
+
+Nuestro primero proyecto ya está listo. Ahora lo subimos al repositorio
+
+## Subiendo el proyecto al repositorio
+
+En este proyecto hola mundo tenemos en total **3 ficheros** y la carpeta **node_modules**. 
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-02.png)
+
+Sin embargo, la carpeta con las dependencias, *node_modules*, NO HAY QUE SUBIRLA. Esta carpeta puede llegar a ser muy grande, guardando en ella todas las dependencias de nuestro proyecto, y las dependencias necesarias para que funcionen esas dependencias
+
+Para que esta carpeta NO forme parte del repositorio debemos crear un fichero llamado `.gitignore` que situamos en nuestro directorio raiz del repositorio, cuyo contenido sea:
+
+* Fichero **.gitignore**:
+
+```
+node_modules/
+```
+
+De esta forma, git sabrá que ese es un fichero que NO se debe incluir en el control de versiones y nos saldrá en otro color en el VSCODE
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-03.png)
+
+Cualquier cambio que ocurra dentro del directorio node_modules, no se nos indicará en el VSCode. Es como si ese directorio NO existiese para el repositorio
 
 TODO
 

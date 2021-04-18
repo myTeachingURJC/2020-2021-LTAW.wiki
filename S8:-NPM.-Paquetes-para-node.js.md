@@ -169,7 +169,7 @@ Por ejemplo, si instalamos el paquete **qrcode-terminal** de manera global, tend
 npm i -g qrcode-terminal
 ```
 
-(Ahora el paquete **NO* se ha instalado dentro de la carpeta node_modules en mi diretorio de trabajo) 
+(Ahora el paquete **NO** se ha instalado dentro de la carpeta node_modules en mi diretorio de trabajo) 
 
 Desde la **línea de comandos** podemos ahora ejecutar el comando: `qrcode-terminal "Hola"`
 

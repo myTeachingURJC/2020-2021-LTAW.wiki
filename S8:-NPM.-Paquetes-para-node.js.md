@@ -185,7 +185,7 @@ Con este comando desintalamos el qrcode-terminal:
 npm r -g qrcode-terminal
 ```
 
-### TODO
+### El paquete colors: Imprimiendo en colores en el terminal
 
 ```
 npm install colors

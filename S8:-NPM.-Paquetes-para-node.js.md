@@ -419,6 +419,38 @@ Express nos ha gestionado los **errores**
 
 ### Ejemplo 4: Añadiendo otro punto de entrada
 
+Añadir un nuevo **punto de entrada** es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
+
+```js
+//-- Importar express
+const express = require('express');
+
+//-- Crear una aplicación web vacia
+const app = express();
+ 
+//-- Puerto donde lanzar el servidor
+const PORT = 8080;
+
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', function (req, res) {
+  res.send('Bienvenido a mi aplicación Web!!!');
+})
+ 
+//-- Otra vista
+app.get('/woala', (req, res) => {
+    res.send('WOALA! Chuck Norris approved!! :-)');
+    console.log("Acceso a /woala");
+});
+
+//-- Lanzar el servidor
+app.listen(PORT);
+console.log("Servidor Express corriendo en puerto " + PORT);
+```
+
+Lo probamos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-05.png)
+
 TODO
 
 # Autor

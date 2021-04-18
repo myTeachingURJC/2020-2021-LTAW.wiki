@@ -357,6 +357,8 @@ Esto es lo que nos **aparece en la consola** al hacerlo:
 
 ## Express: Desarrollo rápido de aplicaciones web
 
+**Express.js** es un paquete de node.js para el **desarrollo rápido** de **aplicaciones web**. Actualmente lo están usando en producción empresas como **Paypal**, **Uber** o **IBM**
+
 
 
 TODO

@@ -20,6 +20,7 @@
   * [Instalando paquetes globalmente](#instalando-paquetes-globalmente)  
 * [El paquete colors: Imprimiendo en colores en el terminal](#el-paquete-colors-imprimiendo-en-colores-en-el-terminal)  
   * [Ejemplo 1: Imprimiendo en colores](#ejemplo-1-imprimiendo-en-colores)  
+* [Proyectos en nodejs](#proyectos-en-nodejs)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

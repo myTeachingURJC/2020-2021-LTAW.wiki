@@ -218,6 +218,14 @@ console.log('Negro sobre blanco...!'.black.bgWhite);
 
 # Proyectos en Node.js
 
+Cuando creas una **aplicación** con node, no sólo tienes tus **ficheros fuente .js**, sino que también tienes **dependencias** con módulos externos. Además, cada proyecto está creado por uno o varios autores, con una licencia determinada. Es decir, que en los proyectos de node tienes los siguientes elementos:
+
+* Tus **ficheros fuente** (.js)
+* **Dependencias externas**
+* **Información sobre el proyecto** (autores, licencia, documentación, enlaces...)
+
+La **información sobre el proyecto** se pone en el fichero **package.json**, que está en formato **JSON**
+
 TODO
 
 # Autor

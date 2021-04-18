@@ -362,10 +362,10 @@ Esto es lo que nos **aparece en la consola** al hacerlo:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-01.png)
 
-Para probar Express en esta sesión vamos a seguir haciendo **ejemplos .js sencillos** (y no proyectos). Por ello instalamos **express** de forma global (para que sea accesible desde todos los ficheros):
+Para probar Express en esta sesión vamos a seguir haciendo **ejemplos .js sencillos** (y no proyectos). Por ello instalamos **express** en el directorio de los ejemplos:
 
 ```
-npm i -g express
+npm i express
 ```
 En el **terminal** nos aparecerá esto:
 
@@ -373,7 +373,50 @@ En el **terminal** nos aparecerá esto:
 
 ### Ejemplo 3: Mensaje de bienvenida
 
+Creamos nuestra primera aplicación WEB "Hola mundo" desde cero con express. Simplemente definiremos el **punto de entrada principal** (`/`) y cada vez que se acceda a él se devolverá un **mensaje de bienvenida**. Este es el código:
 
+* Fichero **Ej-03.js**:
+
+```js
+//-- Importar express
+const express = require('express');
+
+//-- Crear una aplicación web vacia
+const app = express();
+ 
+//-- Puerto donde lanzar el servidor
+const PORT = 8080;
+
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', function (req, res) {
+  res.send('Bienvenido a mi aplicación Web!!!');
+})
+ 
+//-- Lanzar el servidor
+app.listen(PORT);
+console.log("Servidor Express corriendo en puerto " + PORT);
+```
+
+Fácil... ¿No? 😀️
+
+**Ejecutamos** el programa:
+
+```
+node Ej-03.js
+Servidor Express corriendo en puerto 8080
+```
+
+En el **navegador** veremos esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-03.png)
+
+Si accedemos a cualquier otro recurso, que no está implementado, obtendremos esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-04.png)
+
+Express nos ha gestionado los **errores**
+
+### Ejemplo 4: Añadiendo otro punto de entrada
 
 TODO
 

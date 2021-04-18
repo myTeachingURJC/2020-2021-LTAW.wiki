@@ -15,7 +15,7 @@
   * [Módulos externos](#m%C3%B3dulos-externos)  
 * [NPM: Gestor de paquetes](#npm-gestor-de-paquetes)  
   * [Buscando paquetes](#buscando-paquetes)  
-  * [Instalando paquetes](#instalando-paquetes)  
+  * [Instalando paquetes como módulos](#instalando-paquetes-como-m%C3%B3dulos)   
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

@@ -130,6 +130,35 @@ Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialme
 
 * **package-lock.json**: Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias)
 
+Ahora que ya está instalado, lo podemos importar en nuestros programas usando `require()`. Vamos a hacer una prueba rápida desde el intérprete de node. Los comandos que vamos a teclear son estos (te los pongo aquí para que puedas hacer copy & paste):
+
+```
+$ node
+const qrcode = require("qrcode-terminal");
+qrcode.generate("Holi!");
+```
+
+Esto es lo que obtenemos en el **terminal**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-08.png)
+
+Ha importado correctamente el módulo **qrcode-terminal**
+
+### Desinstalando los módulos
+
+Los módulos instalados se **eliminan** con el comando `npm r <nombre-paquete>`. Siguiendo con el ejemplo anterior, vamos a eliminar el módulo **qrcode-terminal**
+
+```
+npm r qrcode-terminal
+```
+Esto es lo que vemos al ejecutarlo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-09.png)
+
+Y si ahora echamos un vistazo observamos que dentro del directorio **node_modules** se ha eliminado la carpeta **qrcode-terminal**
+
+
+
 (TODO)
 
 ```

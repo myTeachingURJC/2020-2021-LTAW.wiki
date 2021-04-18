@@ -188,14 +188,31 @@ npm r -g qrcode-terminal
 
 ### El paquete colors: Imprimiendo en colores en el terminal
 
-```
-npm install colors
+Vamos a practicar con el [paquete colors](https://www.npmjs.com/package/colors), que nos permite imprimir mensajes en diferentes colores en la consola, y que nos vendrá bien para resaltar las trazas al depurar nuestro código
+
+Primero lo **instalamos** en un directorio de trabajo, donde vamos a poner los ejemplos de esta sesión (elige el nombre que quieras)
+
+```npm
+npm i colors
 ```
 
-```
-npm remove colors
+#### Ejemplo 1: Imprimiendo en colores
+
+El **módulo colors** añade nuevas **propiedades** a las **cadenas** para imprimirlas en color: `.yellow`, `.red`, `.blue`....  
+
+```js
+//-- Ejemplo de uso del módulo externo colores
+//-- Hay que instalarlo con npm primero
+const colors = require('colors');
+
+console.log("Holiiiii".yellow);
+console.log("Esto es rojo".red)
+console.log("Y esto rojo resaltado...".red.bold);
+console.log(('En arco iris...').rainbow);
+console.log('Negro sobre blanco...!'.black.bgWhite);
 ```
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/color-01.png)
 
 # Autor
 

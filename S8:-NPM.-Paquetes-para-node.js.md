@@ -547,7 +547,13 @@ app.listen(PORT);
 console.log("Servidor Express corriendo en puerto " + PORT);
 ```
 
-TODO
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-01.gif)
+
+Y por supuesto, también nos funcionará desde el móvil si nos conectamos a la **IP de la máquina** donde está corriendo el **servidor**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-06.png)
 
 # Autor
 

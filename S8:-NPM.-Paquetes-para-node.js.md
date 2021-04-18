@@ -451,6 +451,101 @@ Lo probamos:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-05.png)
 
+### Ejemplo 5: Páginas estáticas
+
+Añadir páginas estáticas es tan sencillo como crear un directorio y meter en él todos los ficheros a los que queramos que se tenga acceso. Para mostrar el funcionamiento usaremos una página con html, css y javascript. Estos son los ficheros que colocaremos en el **directorio public** (Pero le puedes dar el nombre que quieras)
+
+* Fichero test.html:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="test.css">
+    <script src="test.js" defer></script>
+    <title>Test</title>
+</head>
+<body>
+    <img src="logo-urjc.png" alt="Logo URJC">
+    <p>Ejemplo de página estática </p>
+    <input type="button" id="boton" value="Color del fondo">
+</body>
+</html>
+```
+
+* Fichero **test.css**:
+
+```css
+@import url("https://fonts.googleapis.com/css2?family=Roboto");
+
+body {
+    background-color: lightblue;
+    font-family: "Roboto";
+    font-size: 30px;
+}
+```
+
+* Fichero **test.js**:
+
+```js
+const boton = document.getElementById("boton");
+const body = document.getElementsByTagName('body')[0];
+
+boton.onclick = () => {
+    if (body.style.backgroundColor=="green") {
+        body.style.backgroundColor="lightblue";
+    } else {
+        body.style.backgroundColor="green";
+    }
+}
+```
+
+Y también metemos en el directorio la imagen: [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Ejemplos/public/logo-urjc.png)
+
+En el servidor lo único que tenemos que hacer es indicar que el directorio público contiene páginas estáticas. Esto lo hacemos añadiendo esta línea:
+
+```
+//-- El directorio publico contiene ficheros estáticos
+app.use(express.static('public'));
+```
+
+El nombre del directorio con lo ficheros estáticos NO forma parte del recurso URL. Así, para acceder al fichero test.html usaremos la url: `localhost:8080/test.html`
+
+
+Por lo demás, es igual que el ejemplo 4. El fichero **Ej-05.js** queda así:
+
+```js
+//-- Importar express
+const express = require('express');
+
+//-- Crear una aplicación web vacia
+const app = express();
+ 
+//-- Puerto donde lanzar el servidor
+const PORT = 8080;
+
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', function (req, res) {
+  res.send('Bienvenido a mi aplicación Web!!!');
+})
+ 
+//-- Otra vista
+app.get('/woala', (req, res) => {
+    res.send('WOALA! Chuck Norris approved!! :-)');
+    console.log("Acceso a /woala");
+});
+
+//-- El directorio publico contiene ficheros estáticos
+app.use(express.static('public'));
+
+//-- Lanzar el servidor
+app.listen(PORT);
+console.log("Servidor Express corriendo en puerto " + PORT);
+```
+
 TODO
 
 # Autor

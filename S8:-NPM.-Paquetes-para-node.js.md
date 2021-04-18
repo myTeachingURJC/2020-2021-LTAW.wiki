@@ -361,6 +361,17 @@ Esto es lo que nos **aparece en la consola** al hacerlo:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-01.png)
 
+Para probar Express en esta sesión vamos a seguir haciendo **ejemplos .js sencillos** (y no proyectos). Por ello instalamos **express** de forma global (para que sea accesible desde todos los ficheros):
+
+```
+npm i -g express
+```
+En el **terminal** nos aparecerá esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/express-02.png)
+
+### Ejemplo 3: Mensaje de bienvenida
+
 
 
 TODO

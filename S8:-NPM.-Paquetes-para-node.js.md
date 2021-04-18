@@ -319,6 +319,43 @@ Cualquier cambio que ocurra dentro del directorio node_modules, no se nos indica
 
 ## Arrancando un proyecto
 
+Nuestro proyecto está en el repositorio. Supongamos ahora que queremos **trabajar con el proyecto desde otro ordenador diferente** del que hemos usado para crearlo, o que **otro usuario** se clona nuestro repositorio y quiere **probar nuestro proyecto**. Para **ponerlo en macha** hay que **instalar** todas sus dependencias y luego arrancar el fichero principal desde node
+
+Aquí es donde viene en nuestra ayuda el fichero package.json: Esa información está ahí. Las dependencias ya se han añadido automáticamente cuando se invocó el comando `npm i colors`. Ahora vamos a indicar qué es necesario para **arrancar nuestro proyecto**. En el fichero **package.json** añadimos un nuevo campo: `scripts`, que contiene a su vez el campo `start`, donde se indica qué comando hay que ejecutar para hacer funcionar nuestro proyecto:
+
+```json
+{
+    "name": "ejemplo-2",
+    "description": "Mi primer proyecto",
+    "version": "0.0.1",
+    "author": "Juan Gonzalez-Gómez (Obijuan)",
+    "main": "Ej-02.js",
+    "license": "GPL-3.0",
+    "dependencies": {
+        "colors": "^1.4.0"
+    },
+    "scripts": {
+        "start": "node Ej-02.js"
+      }
+}
+```
+
+Así, los pasos que debe seguir alguien que arranque el proyecto por primera vez serán estos:
+
+* **Instalar las dependencias**: Ejecutar el comando `npm install`
+* **Arrancar el programa**: Ejecutar este comando `npm start`
+
+```
+$ npm install
+$ npm start
+```
+
+Esto es lo que nos **aparece en la consola** al hacerlo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-04.png)
+
+
+
 TODO
 
 # Autor

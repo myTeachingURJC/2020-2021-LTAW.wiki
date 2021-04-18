@@ -94,9 +94,33 @@ Si estamos buscando algo podemos utilizar el [Buscador de paquetes npm](https://
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-01.png)
 
-TODO
+Como ejemplo, vamos a buscar algo relacionado con los **códigos QR**. En el buscador escribirmos `qrcode`. Obtenemos 967 paquetes...
 
-### Instalando paquetes
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-02.png)
+
+La segunda opción parece interesante: **qrcode-terminal**. Nos permite sacar **código QR por el terminal**. Vamos a probarlo. Si pinchamos en el nombre del paquete nos aparece la información sobre el paquete. En el apartado **install** está el comando que hay que usar para instalar este paquete: `npm i qrcode-terminal` (Lo vemos en el próximo apartado)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-03.png)
+
+Si bajamos por la pantalla obtendremos **más información**. Esta documentación depende del desarrollador que ha hecho el paquete, por lo que habrá paquetes con buena informacion y otros con muy mala
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-04.png)
+
+### Instalando paquetes como módulos
+
+Los paquetes que hay disponible suelen ser **bibliotecas** (librerías) que nos permiten incorporar **funcionalidad** a nuestras aplicaciones. Contienen los módulos (uno o más) que importaremos en nuestros programas usando `require()`
+
+Vamos a instalar el paquete **qrcode-terminal** desde un **directorio de trabajo**. Ejecutamos este comando:
+
+```
+npm -i qrcode-terminal
+```
+
+En el **terminal** nos aparecerá algo como esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-05.png)
+
+Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialmente estaba vacío, habrán aparecido **dos elementos**: la carpeta `node_modules` y el fichero `package-lock.json`
 
 
 

@@ -85,7 +85,13 @@ $ npm -v
 ```
 NPM es un **gestor de paquetes** en **línea de comandos**. Puedes encontrar información sobre todos sus comandos en este enlace: [NPM CLI](https://docs.npmjs.com/cli/v6/commands)
 
+### Buscando paquetes
+
+
+
 ### Instalando paquetes
+
+
 
 (TODO)
 

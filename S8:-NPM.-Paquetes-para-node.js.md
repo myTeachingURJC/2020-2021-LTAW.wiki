@@ -300,7 +300,7 @@ En este proyecto hola mundo tenemos en total **3 ficheros** y la carpeta **node_
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-02.png)
 
-Sin embargo, la carpeta con las dependencias, *node_modules*, NO HAY QUE SUBIRLA. Esta carpeta puede llegar a ser muy grande, guardando en ella todas las dependencias de nuestro proyecto, y las dependencias necesarias para que funcionen esas dependencias
+Sin embargo, la carpeta con **las dependencias**, *node_modules*, **NO HAY QUE SUBIRLA**. Esta carpeta puede llegar a ser muy grande, guardando en ella todas las dependencias de nuestro proyecto, y las dependencias necesarias para que funcionen esas dependencias
 
 Para que esta carpeta NO forme parte del repositorio debemos crear un fichero llamado `.gitignore` que situamos en nuestro directorio raiz del repositorio, cuyo contenido sea:
 
@@ -315,6 +315,8 @@ De esta forma, git sabrá que ese es un fichero que NO se debe incluir en el con
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/proyect-03.png)
 
 Cualquier cambio que ocurra dentro del directorio node_modules, no se nos indicará en el VSCode. Es como si ese directorio NO existiese para el repositorio
+
+## Arrancando un proyecto
 
 TODO
 

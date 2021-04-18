@@ -4,7 +4,10 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 19-Abril-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Instalar paquetes a través de NPM
+  * Creación de proyectos Node
+  * Colores en la consola
+  * Introducción a Express.js
 
 ## Contenido
 

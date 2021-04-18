@@ -87,7 +87,9 @@ NPM es un **gestor de paquetes** en **línea de comandos**. Puedes encontrar inf
 
 ### Buscando paquetes
 
+En el repositorio de npm existen miles de **paquetes**. Lo primero es encontrar lo que queremos. Normalmente los paquetes a instalar serán dependencias de otros paquetes, o bien nos lo pedirán en las instrucciones de instalación de alguna app
 
+Si estamos buscando algo podemos utilizar el [Buscador de paquetes npm](https://www.npmjs.com/) situado en la parte superior
 
 ### Instalando paquetes
 

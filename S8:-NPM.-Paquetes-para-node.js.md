@@ -158,9 +158,33 @@ Esto es lo que vemos al ejecutarlo:
 
 Y si ahora echamos un vistazo observamos que dentro del directorio **node_modules** se ha eliminado la carpeta **qrcode-terminal**
 
+### Instalando paquetes globalmente
 
+Los paquetes también se pueden instalar globalmente en nuestro sistema. De esta forma se intalarán los ejecutables que traiga, y los podremos usar como cualquier otro programa instalado en nuestros sistema, y no sólo las bibliotecas para desarrollar
 
-(TODO)
+Por ejemplo, si instalamos el paquete **qrcode-terminal** de manera global, tendremos acceso en la línea de comandos al programa **qrcode-terminal** para generar códigos QR directamente
+
+```
+npm i -g qrcode-terminal
+```
+
+(Ahora el paquete **NO* se ha instalado dentro de la carpeta node_modules en mi diretorio de trabajo) 
+
+Desde la **línea de comandos** podemos ahora ejecutar el comando: `qrcode-terminal "Hola"`
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-10.png)
+
+### Desinstalando paquetes globales
+
+Para **desinstalar** los paquetes que previaemtne se han instalado **globalmente** hay que ejecutar el comando: `npm r -g <nombre-paquete>`
+
+Con este comando desintalamos el qrcode-terminal:
+
+```
+npm r -g qrcode-terminal
+```
+
+### TODO
 
 ```
 npm install colors

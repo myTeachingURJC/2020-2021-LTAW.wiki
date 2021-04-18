@@ -128,7 +128,7 @@ Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialme
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Images/npm-07.png)
 
-* **package-lock.json**: 
+* **package-lock.json**: Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias)
 
 (TODO)
 

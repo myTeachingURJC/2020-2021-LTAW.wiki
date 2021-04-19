@@ -128,7 +128,7 @@ Los paquetes que hay disponible suelen ser **bibliotecas** (librerías) que nos 
 Vamos a instalar el paquete **qrcode-terminal** desde un **directorio de trabajo**. Ejecutamos este comando:
 
 ```
-npm -i qrcode-terminal
+npm i qrcode-terminal
 ```
 
 En el **terminal** nos aparecerá algo como esto:

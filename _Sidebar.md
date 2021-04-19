@@ -40,12 +40,12 @@ Prácticas y sesiones de laboratorio
 * L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
 
 ### Práctica 3: Websockets
-* L9: (20-Abril)
-* L10: (27-Abril)
+* L9: (27-Abril)
+* L10: (4-Mayo)
 
 ### Practica 4: Electron
 
-* L11: (11-mayo)
+* L11: (11-Mayo)
 * L12: (18-Mayo)
 
 ## Examenes

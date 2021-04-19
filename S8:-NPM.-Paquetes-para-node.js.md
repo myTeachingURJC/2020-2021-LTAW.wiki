@@ -39,7 +39,7 @@
 
 ## Introducción
 
-TODO
+La **comunidad** ha creado muchos **módulos para node**, que no vienen en la instalación oficial, pero que podemos descargar, instalar y utilizar para realizar nuestras aplicaciones web. Node incorpora un gestor de paquetes, el **npm**,  que nos facilita la i**nstalación** y **gestión** de los módulos externos a usar
 
 ## Jerarquía de módulos
 

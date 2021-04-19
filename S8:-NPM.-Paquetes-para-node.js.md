@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S08/Portada/Portada.png)
 
-# Sesión 8: NPN. Paquetes para Node.js
+# Sesión 8: NPM. Paquetes para Node.js
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 19-Abril-2021 
 * **Objetivos de la sesión**:

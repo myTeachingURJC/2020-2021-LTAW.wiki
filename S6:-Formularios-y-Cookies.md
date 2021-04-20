@@ -679,7 +679,7 @@ En este ejemplo se muestra un sistema de login muy básico. Partimos del estado 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S06/Images/cookie-14.png)
 
-Como tenemos la cookie, no nos reconoce como usuario. En la página principal tenemos la opción de Conectarnos. Pinchamos en **Login**. Aquí nos debería sacar un formulario para realizar la autenticación (usuario y login), pero como es un ejemplo básico para entender cómo funciona, directamente accedemos al recurso **/login** donde suponemos que la autenticación ha sido correcta, y que nuestro usuario es **chuck**
+Como **NO** tenemos la cookie, no nos reconoce como usuario. En la página principal tenemos la opción de Conectarnos. Pinchamos en **Login**. Aquí nos debería sacar un formulario para realizar la autenticación (usuario y login), pero como es un ejemplo básico para entender cómo funciona, directamente accedemos al recurso **/login** donde suponemos que la autenticación ha sido correcta, y que nuestro usuario es **chuck**
 
 El servidor asigna la cookie `user=chuck` y la devuelve junto con la página que indica que el login se ha realizado correctamente:
 

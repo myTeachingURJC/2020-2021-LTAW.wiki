@@ -19,6 +19,14 @@
 
 TODO
 
+* Esquema general de comunicación con websockets
+* Websocket en cliente
+* Websockets en servidor
+* Ejemplos básicos
+* Conexion
+* Desconexión
+* Incremento de contador en servidor
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

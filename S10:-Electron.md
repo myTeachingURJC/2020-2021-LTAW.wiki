@@ -1,8 +1,8 @@
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Portada/Portada.png)
 
-# Sesión 9: Websockets
+# Sesión 10: Electron
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 26-Abril-2021 
+* **Fecha**: Lunes, 04-Mayo-2021 
 * **Objetivos de la sesión**:
   * TODO
 

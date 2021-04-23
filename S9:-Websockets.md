@@ -27,7 +27,6 @@ TODO
 
 # Créditos
 
-* Imagen de la llave: By Fleshgrinder - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=36442019
 
 # Licencia
 

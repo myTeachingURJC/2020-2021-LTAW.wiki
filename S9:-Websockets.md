@@ -27,6 +27,171 @@ TODO
 * Desconexión
 * Incremento de contador en servidor
 
+TODO
+
+    allows for a persistent, full-duplex communication between a client and remote host.
+HTML5
+    defines a JavaScript API for the WebSocket protocol within the browser, allowing bi-directional communication between the browser and server.
+
+* Comunicación de las webapps con el servidor en tiempo real
+* HTTP se basa en solicitud-respuesta. ¿Cómo recibir datos en tiempo real? Monitorización
+* Se puede hacer con polling (en AJAX)
+* Válido para leer datos ocasionalmente
+* No vale si:
+  * Cliente tiene que enviar datos con mucha frecuencia
+  * El servidor tiene que enviar datos sin esperar a una solicitud
+
+* Otra forma: Long-polling: Sondeo largo
+* Client sends AJAX request to server, server keeps request open until response available
+* Client immediately sends another long-poll request after receiving response
+* 
+Works when:
+
+    client needs to request one or a few pieces of data at a time
+    server needs to send one or a few pieces of data occastionally
+
+
+Falls short when:
+
+    client needs to send data often
+    client needs initiate and send data when available
+    server needs to send data often
+
+* Server Sents events:
+* Client opens connection with server
+
+Server sends data to client as it becomes available
+
+* 
+Works when:
+
+    server needs to send data often
+    browser support for WebSockets can't be relied upon
+
+* 
+Falls short when:
+
+    client needs to send any data
+
+* 
+
+Client opens connection with server
+
+Client and server send data to each other as data becomes available on either side
+
+* 
+Works when:
+
+    server and/or client need to send data often
+    browser support for WebSockets can be relied upon or fallbacks can be used
+
+* Componentes websockets:
+- 
+    Initial handshake via HTTP
+    → upgrade to WebSocket connection
+* Request:
+
+```
+GET /mychat HTTP/1.1
+Host: server.example.com
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Key: x3JJHMbDL1EzLkh9GBhXDw==
+Sec-WebSocket-Protocol: chat
+Sec-WebSocket-Version: 13
+Origin: http://example.com
+```
+* Response:
+
+```
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: HSmrc0sMlYUkAGmm5OPpG2HaGWk=
+Sec-WebSocket-Protocol: chat
+```
+
+
+* Full-duplex over TCP
+
+Allows bi-directional communication over standard HTTP ports
+
+(great for existing servers, proxies, and firewalls, which open 80 & 443)
+
+
+
+URI structure
+
+Defines new protocols, ws:// and wss:// for standard and secure WebSocket connections
+
+Rest of WebSockets URI follows standard URI scheme
+
+var connection = new WebSocket('ws://subdomain.examnple.com/some-endpoint')
+
+
+* 
+WebSocket events
+
+connection.onopen = function(e) {
+  console.log("Connected");
+};
+
+connection.onmessage = function(e) {
+  console.log( "Received: " + e.data);
+};
+
+connection.onclose = function(e) {
+  console.log("Connection closed");
+};
+
+
+* Socket.IO is awesome
+
+Server and client-side implementation (for Node on server side)
+
+Abstracts WebSocket communications to automatically fall back to flash streaming or long-polling when necessary (on either server or client)
+
+Adds features like heartbeats, timeouts, and disconnection support not provided in WebSocket API 
+
+
+Example real-world uses
+
+    real-time chat application
+    multi-player HTML5 game
+    event-based in-page analytics
+    more things
+
+https://html5boilerplate.com/
+
+Demo websockets:
+https://github.com/JangoSteve/websockets-demo
+
+https://en.wikipedia.org/wiki/WebSocket#WebSocket_protocol_handshake
+https://os.alfajango.com/websockets-slides/#/12
+https://socket.io/
+
+
+Resources
+
+    The WebSocket Protocol IETF draft
+    About WebSockets via websocket.org
+    WebSocket via Wikipedia
+    Hypertext Transfer Protocol (HTTP) via Wikipedia
+    Transmission Control Protocol (TCP) via Wikipedia
+    Introduction to WebSockets: Bringing Sockets to the Web via html5rocks.com
+    WebSocket Per-frame DEFLATE Extension via ietf.org
+    WebSocket Multiplexing Extension via ietf.org
+    Stream Updates with Server-Sent Events via html5rocks.com
+    Comet via Wikipedia
+    Differences between long-polling, WebSockets, Server-Sent events, and Comet via stackoverflow.com
+    WebSocket Protocol Registries
+    Socket.IO
+    More demos via websocket.org
+    SEM.js WebSockets event (this event)
+    WebSockets Demo (for this presentation)
+
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

@@ -90,7 +90,12 @@ Sí, aunque no es ni mucho menos lo óptimo
 
 #### Sondeo con AJAX (Ajax polling)
 
-(Dibujo)  
+Ya conocemos una manera en la que nuestros programas Javascript puede realizar **peticiones HTTP** de manera paralela a las que hace el navegador, utilizando **AJAX**. La técnica del **sondeo periódico** consiste en enviar peticiones HTTP regularmente del cliente al servidor
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/http-01.svg)
+
+Con esto se consigue "casi tiempo real"... pero a costa de **incrementar mucho** el **ancho de banda** usado
+
 
 TODO
 

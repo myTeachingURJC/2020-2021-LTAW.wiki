@@ -84,6 +84,11 @@ El protocolo HTTP estaba inicialmente pensado para solicitar páginas web. Si lo
 
 ### Implementando las aplicaciones web en tiempo real con HTTP
 
+OK. HTTP tiene muchas limitaciones. Aún así, ¿Qué opciones tenemos para implementar las aplicaciones web en tiempo real? ¿Lo podemos hacer?  
+Sí, aunque no es ni mucho menos lo óptimo  
+
+
+
 TODO
 
 

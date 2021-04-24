@@ -15,6 +15,7 @@
   * [Limitaciones de HTTP](#limitaciones-de-http)  
   * [Implementando las aplicaciones WEB en tiempo real con HTTP](#implementando-las-aplicaciones-web-en-tiempo-real-con-http)  
     * [Sondeo con Ajax (AJAX polling)](#sondeo-con-ajax-ajax-polling)  
+    * [Sondeo Asíncrono](#sondeo-as%C3%ADncrono)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

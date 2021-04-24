@@ -110,6 +110,9 @@ Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cua
 
 https://en.wikipedia.org/wiki/Server-sent_events
 
+Los datos son unidireccionales, del servidor al cliente  
+(no valdría para un chat o un juego por ejemplo)  
+
 TODO
 
 

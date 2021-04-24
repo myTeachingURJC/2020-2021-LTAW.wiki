@@ -28,20 +28,21 @@ TODO
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-01-monitorizacion.jpg)
 (Fuente: [collectdViewer](http://bergmans.com/WebSocket/collectdViewer.html))
 
-* **Chat Web**: 
+* **Chat Web**: Múltiples usuarios enviándose mensajes entre ellos, desde sus navegadores
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-02-chat.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-02-chat.png)  
+
 (Fuente: [Socket.io](https://socket.io/get-started/chat))  
+
+* **Juegos multijugador**: Todos los juegadores ven en tiempo real lo que hacen los demás
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-03-juego.png)
+
+(Fuente: [Dinahmoe-Plink](http://labs.dinahmoe.com/plink/))  
 
 TODO
 
 (Dibujo)
-
-* Chats
-
-* Juegos multijugador
-
-* 
 
 * Esquema general de comunicación con websockets
 * Websocket en cliente

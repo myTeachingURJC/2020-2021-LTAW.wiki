@@ -26,7 +26,7 @@ TODO
 * **Sistemas de monitorización**: Un servidor nos envía datos sobre el estado de lo que estamos monitorizando: alarmas, sensores, pacientes, máquinas, la bolsa...
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-01-monitorizacion.jpg)
-(Fuente: [collectdViewer:](http://bergmans.com/WebSocket/collectdViewer.html))
+(Fuente: [collectdViewer](http://bergmans.com/WebSocket/collectdViewer.html))
 
 TODO
 

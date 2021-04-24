@@ -96,6 +96,9 @@ Ya conocemos una manera en la que nuestros programas Javascript puede realizar *
 
 Con esto se consigue "casi tiempo real"... pero a costa de **incrementar mucho** el **ancho de banda** usado
 
+#### Sondeo Asíncrono
+
+
 
 TODO
 

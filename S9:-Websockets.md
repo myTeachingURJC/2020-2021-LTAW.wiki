@@ -87,7 +87,9 @@ El protocolo HTTP estaba inicialmente pensado para solicitar páginas web. Si lo
 OK. HTTP tiene muchas limitaciones. Aún así, ¿Qué opciones tenemos para implementar las aplicaciones web en tiempo real? ¿Lo podemos hacer?  
 Sí, aunque no es ni mucho menos lo óptimo  
 
+#### Sondeo con AJAX (Ajax polling)
 
+(Dibujo)  
 
 TODO
 

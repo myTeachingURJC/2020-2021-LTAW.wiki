@@ -75,7 +75,13 @@ El protocolo HTTP estaba inicialmente pensado para solicitar páginas web. Si lo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-07-client-server-3.svg)
 
+* **HTTP es Half-dúplex**. El tráfico sólo fluye en una dirección cada vez. Bien del cliente al servidor (petición) o del servidor al cliente (respuesta). Pero **NO hay comunicación bidireccional simultánea** (Full-Duplex)
 
+* **HTTP es un protocolo sin estado**: Cada petición es una **transacción independiente**, que no tiene relación con las anteriores. NO se **recuerda** nada de lo que ocurrió en el pasado. Por ello, se envía muchísima información redundante en cada respusta y solicitud (Por ejemplo: las cookies). Se envían todo el rato del cliente al servidor para indicar información de estado (quién soy, qué he comprado, cuándo me conecté por última vez...)
+
+* **Alta sobrecarga**: En las **cabeceras de HTTP** va mucha información. Mucha más que los **datos útiles**. Ejemplo: Recepción de un dato para lectura de la temperatura (4 bytes): Las cabeceras puedes ocupar unos 800 bytes. Y típicamente con las cookies pueden llegar a los 2Kbytes. ¡¡Para recibir la temperatura (4 bytes) en total se intercambian más de 800 bytes!!
+
+### Implementando las aplicaciones web en tiempo real con HTTP
 
 TODO
 

@@ -40,9 +40,10 @@ TODO
 
 (Fuente: [Dinahmoe-Plink](http://labs.dinahmoe.com/plink/))  
 
+* **Pizarra interactiva multiusuario**: Todos los usuarios pueden pintar en la pizarra, y ven lo que el resto está dibujando
+
 TODO
 
-(Dibujo)
 
 * Esquema general de comunicación con websockets
 * Websocket en cliente
@@ -53,10 +54,6 @@ TODO
 * Incremento de contador en servidor
 
 TODO
-
-
-Ejemplo: http://labs.dinahmoe.com/plink/  
-
 
     allows for a persistent, full-duplex communication between a client and remote host.
 HTML5

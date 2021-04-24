@@ -16,6 +16,7 @@
   * [Implementando las aplicaciones WEB en tiempo real con HTTP](#implementando-las-aplicaciones-web-en-tiempo-real-con-http)  
     * [Sondeo con Ajax (AJAX polling)](#sondeo-con-ajax-ajax-polling)  
     * [Sondeo Asíncrono](#sondeo-as%C3%ADncrono)  
+    * [Eventos enviados por el servidor (SSE: Server Sent Events)](#eventos-enviados-por-el-servidor-sse-server-sent-events)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

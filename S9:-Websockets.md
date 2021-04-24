@@ -10,6 +10,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Aplicaciones web en tiempo real](#aplicaciones-web-en-tiempo-real)  
+  * [Arquitectura](#arquitectura)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

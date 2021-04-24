@@ -42,6 +42,9 @@ TODO
 
 * **Pizarra interactiva multiusuario**: Todos los usuarios pueden pintar en la pizarra, y ven lo que el resto está dibujando
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-04-pizarra.png)  
+(Fuente: [Socket.io](https://socket.io/demos/whiteboard/))  
+
 TODO
 
 

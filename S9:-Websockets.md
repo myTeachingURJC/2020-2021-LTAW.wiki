@@ -52,7 +52,8 @@ TODO
 
 Es decir, este servidor contiene las **páginas** para los navegadores (humanos) y ofrece **datos** a las aplicaciones **javascript** que se ejecutan en los clientes. En cada cliente al menos habrá **dos agentes** intercambiando información con el servidor: El **navegador** y la **aplicación Javascript** (que se ejecuta dentro del navegador a su vez)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-06-client-server-2.svg)
+
 
 TODO
 

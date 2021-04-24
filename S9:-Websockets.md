@@ -46,7 +46,9 @@ TODO
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-04-pizarra.png)  
 (Fuente: [Socket.io](https://socket.io/demos/whiteboard/))  
 
-**Todas** estas aplicaciones tienen una **arquitectura Cliente-servidor**. Hay un **servidor web** al que se conectan todos los clientes. Este servidor envía la **interfaz web** (html, css, imágenes, javascript...) a todos los clientes. Además, recopila la información que le envían los clientes y se la re-envía al resto de clientes
+### Arquitectura
+
+**Todas** estas aplicaciones tienen una **arquitectura Cliente-servidor**. Hay un **servidor web** al que se conectan todos los clientes. Este servidor envía la **interfaz web** (html, css, imágenes, javascript...) a todos los clientes, mediante **HTTP**. Además, recopila la información que le envían los clientes y se la re-envía al resto de clientes
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-05-client-server-1.svg)
 

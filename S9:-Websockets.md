@@ -33,7 +33,7 @@ TODO
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-02-chat.png)  
 
-(Fuente: [Socket.io](https://socket.io/get-started/chat))  
+(Fuente: [Socket.io](https://socket.io/demos/chat/))  
 
 * **Juegos multijugador**: Todos los juegadores ven en tiempo real lo que hacen los demás
 

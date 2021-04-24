@@ -105,6 +105,9 @@ El **cliente** envía una **petición AJAX** al servidor, y se mantiene **abiert
 
 Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cuando hay nuevos **datos disponibles**. La velocidad está **limitada** por el ciclo respuesta-petición-respuesta
 
+### Eventos enviados por el servidor (SSE: Server Sent Events)
+
+https://en.wikipedia.org/wiki/Server-sent_events
 
 TODO
 

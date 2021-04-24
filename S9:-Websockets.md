@@ -62,6 +62,12 @@ La clave está en el **intercambio de datos** entre la **aplicación JS** y el *
 
 ## Intercambio de datos entre Cliente JS y servidor
 
+Con lo que conocemos hasta ahora, ¿Cómo podemos implementar este intercambio de datos entre la aplicación JS y el servidor?. Vamos a analizar las difernetes posibilidades. Como **ejemplo de aplicación** pensaremos en un **sistema web de Monitorización**. Queremos conocer periódicamente los datos de un sistema (temperatura, alarma, estado...)
+
+Las **aplicaciones WEB** funcionan con el **protocolo HTTP**, que ya conocemos. Por debajo se usan **conexiones TCP**, y se usan los **puertos** estándares **80** y **442** (TLS)
+
+### Limitaciones de HTTP
+
 TODO
 
 

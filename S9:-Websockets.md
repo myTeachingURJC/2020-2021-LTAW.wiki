@@ -69,6 +69,14 @@ Las **aplicaciones WEB** funcionan con el **protocolo HTTP**, que ya conocemos. 
 
 ### Limitaciones de HTTP
 
+El protocolo HTTP estaba inicialmente pensado para solicitar páginas web. Si lo queremos utilizar para aplicaciones en tiempo real, como las indicadas anteriormente (monitorización, juegos multijugador...), presenta una serie de limitaciones:
+
+* **Ciclos de Respuesta/Solicitud**.  Es un protocolo basado en Respuesta/Solicitud. **El servidor no hace nada activamente**. Espera a recibir peticiones y devolver respuestas. Si el servidor dispone de nueva información, **No se la puede entregar al cliente** hasta que éste no le haga **una petición**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-07-client-server-3.svg)
+
+
+
 TODO
 
 

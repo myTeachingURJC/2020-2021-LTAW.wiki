@@ -19,6 +19,25 @@
 
 TODO
 
+## Aplicaciones Web en tiempo real
+
+¿Cómo podemos hacer **aplicaciones Web interactivas** en **tiempo real**? Un ejemplo de estas aplicaciones serían:
+
+* **Sistemas de monitorización**: Un servidor nos envía datos sobre el estado de lo que estamos monitorizando: alarmas, sensores, pacientes, máquinas, la bolsa...
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-01-monitorizacion.jpg)
+(Fuente: [collectdViewer:](http://bergmans.com/WebSocket/collectdViewer.html))
+
+TODO
+
+(Dibujo)
+
+* Chats
+
+* Juegos multijugador
+
+* 
+
 * Esquema general de comunicación con websockets
 * Websocket en cliente
 * Websockets en servidor
@@ -30,7 +49,9 @@ TODO
 TODO
 
 
-Ejemplo: http://labs.dinahmoe.com/plink/
+Ejemplo: http://labs.dinahmoe.com/plink/  
+Monitorización: http://bergmans.com/WebSocket/collectdViewer.html
+
 
     allows for a persistent, full-duplex communication between a client and remote host.
 HTML5

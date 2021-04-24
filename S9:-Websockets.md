@@ -57,6 +57,9 @@ Es decir, este servidor contiene las **páginas** para los navegadores (humanos)
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/intro-06-client-server-2.svg)
 
+La clave está en el **intercambio de datos** entre la **aplicación JS** y el **servidor**
+
+## Intercambio de datos entre Cliente JS y servidor
 
 TODO
 

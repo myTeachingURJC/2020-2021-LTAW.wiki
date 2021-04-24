@@ -99,6 +99,11 @@ Con esto se consigue "casi tiempo real"... pero a costa de **incrementar mucho**
 
 #### Sondeo Asíncrono
 
+El **cliente** envía una **petición AJAX** al servidor, y se mantiene **abierta** hasta que **haya datos disponibles**. El **servidor** envía la **respuesta** al cliente. El cliente envía otra petición **inmeditamente**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/http-02.svg)
+
+Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cuando hay nuevos **datos disponibles**. La velocidad está **limitada** por el ciclo respuesta-petición-respuesta
 
 
 TODO

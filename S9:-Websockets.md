@@ -12,6 +12,7 @@
 * [Aplicaciones web en tiempo real](#aplicaciones-web-en-tiempo-real)  
   * [Arquitectura](#arquitectura)  
 * [Intercambio de datos entre cliente JS y servidor](#intercambio-de-datos-entre-cliente-js-y-servidor)  
+  * [Limitaciones de HTTP](#limitaciones-de-http)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

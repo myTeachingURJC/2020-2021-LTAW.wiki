@@ -113,6 +113,14 @@ https://en.wikipedia.org/wiki/Server-sent_events
 Los datos son unidireccionales, del servidor al cliente  
 (no valdría para un chat o un juego por ejemplo)  
 
+(Dibujo)  
+
+### Conexión directa por TCP
+
+TODO
+
+## Websockets  
+
 TODO
 
 

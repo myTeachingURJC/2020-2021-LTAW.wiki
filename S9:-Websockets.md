@@ -25,6 +25,7 @@
   * [API Javascript](#api-javascript)   
   * [Pruebas desde la línea de comandos](#pruebas-desde-la-linea-de-comandos)  
     * [Utilidad wscat](#utilidad-wscat)  
+    * [Ejemplo 1: Conexión al Websokect ws://echo.websocket.org](#ejemplo-1-conexi%C3%B3n-al-websocket-wsechowebsocketorg)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

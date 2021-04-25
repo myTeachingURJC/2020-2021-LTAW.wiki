@@ -130,11 +130,36 @@ Todos los problemas anteriores se solucionan utilizando [WebSockets](https://es.
 
 PERO sobre un **único Socket TCP**, que se **comparte** con el usado para el **contenido HTTP**. Por ello, **atraviesa** sin problemas los **Firewalls** y **proxies** 
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-01.svg)
+
+WebSockets ES UN **PROTOCOLO INDEPENDIENTE**, que utiliza el **mismo puerto HTTP** ya existente. El **servidor web** es el que diferencia entre **HTTP** o **websockets**, atendiendo los mensajes acorde al tipo. Pero para el resto de elementos (proxies, firewalls) son accesos Web normales
 
 ### Protocolo
 
+**WebSockets** es un **protocolo independiente** que está **encima de TCP**. La **negociación inicial** (HandShake) se hace a través de **HTTP**. El **cliente** envía un **mensaje de Solicitud** en el que incorpora las cabeceras definidas en la negociación de WebSockets:
 
+```
+GET /mychat HTTP/1.1
+Host: server.example.com
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Key: x3JJHMbDL1EzLkh9GBhXDw==
+Sec-WebSocket-Protocol: chat
+Sec-WebSocket-Version: 13
+Origin: http://example.com
+```
+
+Si el **servidor** soporta WebSockets, devolverá un **mensaje de respuesta** como el siguiente:
+
+```
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: HSmrc0sMlYUkAGmm5OPpG2HaGWk=
+Sec-WebSocket-Protocol: chat
+```
+
+(Dibujo)  
 
 [RFC6455](https://tools.ietf.org/html/rfc6455)  
 TODO

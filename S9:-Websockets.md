@@ -24,6 +24,7 @@
   * [URI para WebSockets](#uri-para-websockets)  
   * [API Javascript](#api-javascript)   
   * [Pruebas desde la línea de comandos](#pruebas-desde-la-linea-de-comandos)  
+    * [Utilidad wscat](#utilidad-wscat)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

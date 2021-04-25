@@ -205,6 +205,9 @@ La API de WebSocket está siendo normalizada por el W3C.
 https://developer.mozilla.org/es/docs/Web/API/WebSockets_API
 https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
 
+## Pruebas desde la linea de comandos
+
+Antes de empezar a hacer **programas** con los **websockets** vamos a realizar pruebas desde la **línea de comandos**. Esto nos servirá más adelante para **probar** nuestros **servidores de WebSockets** fácilmente
 
 ## Ejemplos
 
@@ -218,7 +221,25 @@ npm install -g wscat
 
 Hay que instalarlo con el flag `-g` para que se instale **globalmente** y poder usarlo como cualquier otro comando
 
+### Ejemplo 1: Conexión al websocket ws://echo.websocket.org desde línea de comandos
 
+Para probar que funciona correctamente el comando `wscat` vamos a conectarnos a este Websocket: `ws://echo.websocket.org`. Es un **servidor de Eco** alojado en la página [WebSocket.org](websocket.org). Todos los datos que reciba los enviará de vuelta. Este tipo de servidores son muy útiles para hacer pruebas
+
+Nos **conectamos** con el siguiente **comando**:
+
+```
+wscat --slash -P -c ws://echo.websocket.org
+```
+
+Hemos usado los siguientes parámetros:
+
+* `-P` : Imprimir una notificación cuando se recibe un mensaje **Ping** o **Pong**
+* `--slash`: Permite enviar tramas de control de Websocket con `/ping`, `/pong` y `/close`
+* `-c`: Configurar como cliente
+
+Al ejecutarlo se **conecta al Websocket** y nos permite **enviar** los **mensajes de texto** que escribamos. Las notificaciones y mensajes recibidos se muestran en azul. En este **pantallazo** vemos un ejemplo de uso:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-01.png)
 
 TODO
 

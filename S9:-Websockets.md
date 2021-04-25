@@ -23,6 +23,7 @@
   * [Ejemplos de tramas WebSockets](#ejemplos-de-tramas-websockets)  
   * [URI para WebSockets](#uri-para-websockets)  
   * [API Javascript](#api-javascript)   
+  * [Pruebas desde la línea de comandos](#pruebas-desde-la-linea-de-comandos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

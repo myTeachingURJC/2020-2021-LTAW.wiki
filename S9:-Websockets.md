@@ -17,6 +17,7 @@
     * [Sondeo con Ajax (AJAX polling)](#sondeo-con-ajax-ajax-polling)  
     * [Sondeo Asíncrono](#sondeo-as%C3%ADncrono)  
     * [Eventos enviados por el servidor (SSE: Server Sent Events)](#eventos-enviados-por-el-servidor-sse-server-sent-events)  
+    * [Conexión directa por TCP](#conexi%C3%B3n-directa-por-tcp)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

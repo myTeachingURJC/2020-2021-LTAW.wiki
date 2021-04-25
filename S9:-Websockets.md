@@ -20,6 +20,7 @@
     * [Conexión directa por TCP](#conexi%C3%B3n-directa-por-tcp)  
 * [Websockets](#websockets)  
   * [Protocolo](#protocolo)  
+  * [Ejemplos de tramas WebSockets](#ejemplos-de-tramas-websockets)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

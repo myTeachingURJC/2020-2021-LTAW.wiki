@@ -21,6 +21,7 @@
 * [Websockets](#websockets)  
   * [Protocolo](#protocolo)  
   * [Ejemplos de tramas WebSockets](#ejemplos-de-tramas-websockets)  
+  * [API Javascript](#api-javascript)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

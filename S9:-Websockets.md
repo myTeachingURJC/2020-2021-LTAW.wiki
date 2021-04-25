@@ -243,6 +243,10 @@ Al ejecutarlo se **conecta al Websocket** y nos permite **enviar** los **mensaje
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-01.png)
 
+#### Ejemplo 2: Cliente y servidor Websocket con wscat
+
+ 
+
 TODO
 
 ### Ejemplo 1: W3C API

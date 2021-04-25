@@ -124,11 +124,19 @@ Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es *
 
 ## Websockets  
 
-Todos los problemas anteriores se solucionan utilizando [WebSockets](https://es.wikipedia.org/wiki/WebSocket). Nos proporcionan un **canal de comunicación bidireccional** y **full-duplex** entre cliente y servidor sobre un **único Socket TCP**, que se **comparte** con el usado para el **contenido HTTP**. Por ello, **atraviesa** sin problemas los **Firewalls** y **proxies** 
+Todos los problemas anteriores se solucionan utilizando [WebSockets](https://es.wikipedia.org/wiki/WebSocket). Nos proporcionan un **canal de comunicación bidireccional** y **full-duplex** entre cliente y servidor 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/http-04.svg)
 
+PERO sobre un **único Socket TCP**, que se **comparte** con el usado para el **contenido HTTP**. Por ello, **atraviesa** sin problemas los **Firewalls** y **proxies** 
 
+(Dibujo)
+
+### Protocolo
+
+
+
+[RFC6455](https://tools.ietf.org/html/rfc6455)  
 TODO
  La API de WebSocket está siendo normalizada por el W3C, mientras que el protocolo WebSocket ya fue normalizado por la IETF como el RFC 6455. Debido a que las conexiones TCP comunes sobre puertos diferentes al 80 son habitualmente bloqueadas por los administradores de redes, el uso de esta tecnología proporcionaría una solución a este tipo de limitaciones proveyendo una funcionalidad similar a la apertura de varias conexiones en distintos puertos, pero multiplexando diferentes servicios WebSocket sobre un único puerto TCP (a costa de una pequeña sobrecarga del protocolo). 
 

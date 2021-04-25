@@ -205,21 +205,20 @@ La API de WebSocket está siendo normalizada por el W3C.
 https://developer.mozilla.org/es/docs/Web/API/WebSockets_API
 https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
 
-## Pruebas desde la linea de comandos
+### Pruebas desde la linea de comandos
 
 Antes de empezar a hacer **programas** con los **websockets** vamos a realizar pruebas desde la **línea de comandos**. Esto nos servirá más adelante para **probar** nuestros **servidores de WebSockets** fácilmente
 
-## Ejemplos
+### Utilidad wscat
 
-### wscat: Interaccionando con Websockets desde la línea de comandos
-
-Para las pruebas iniciales con WebSockets es interesante utilizar una herramienta en línea de comandos que nos permite enviar datos usando Websockets, así como recibirlos. Vamos a usar [wscat](https://www.npmjs.com/package/wscat). Es un **paquete de node** que se puede instalar a través de **npm**:
+El comando que utilizaremos para las pruebas es [wscat](https://www.npmjs.com/package/wscat), que nos permite enviar datos usando Websockets, así como recibirlos. Es un **paquete de node** que se puede instalar a través de **npm**:
 
 ```
 npm install -g wscat
 ```
 
 Hay que instalarlo con el flag `-g` para que se instale **globalmente** y poder usarlo como cualquier otro comando
+
 
 ### Ejemplo 1: Conexión al websocket ws://echo.websocket.org desde línea de comandos
 

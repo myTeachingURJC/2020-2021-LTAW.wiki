@@ -168,7 +168,11 @@ Las **tramas del protocolo** WebSockets tienen esta estructura. ¡Sólo tienen u
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-03.svg)
 
-La longitud máxima de datos a enviar es de **64GBytes**
+La **longitud máxima** de datos a enviar es de **64GBytes**
+
+En esta figura vemos algunos **ejemplos de tramas**:
+
+
 
 
 [RFC6455](https://tools.ietf.org/html/rfc6455)  

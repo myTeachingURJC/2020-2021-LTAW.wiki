@@ -189,6 +189,8 @@ Las tramas **6** y **7** son mensajes Binarios de envío de datos desde el servi
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-05.svg)
 
+### API Javascript
+
 TODO
  La API de WebSocket está siendo normalizada por el W3C, mientras que el protocolo WebSocket ya fue normalizado por la IETF como el RFC 6455. Debido a que las conexiones TCP comunes sobre puertos diferentes al 80 son habitualmente bloqueadas por los administradores de redes, el uso de esta tecnología proporcionaría una solución a este tipo de limitaciones proveyendo una funcionalidad similar a la apertura de varias conexiones en distintos puertos, pero multiplexando diferentes servicios WebSocket sobre un único puerto TCP (a costa de una pequeña sobrecarga del protocolo). 
 

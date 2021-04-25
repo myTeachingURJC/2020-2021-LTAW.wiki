@@ -116,6 +116,10 @@ Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es *
 
 ### Conexión directa por TCP
 
+**TCP** crea **canales de datos** entre dos **aplicaciones** situadas en **máquinas diferente**s en internet. Estos canales son **Full-duplex**. Una posibilidad es que los clientes se conecten al servidor por estos canales para el intercambio de datos. Habría que programarlo todo desde cero, pero es viable
+
+¿Cuál es el inconveniente? Si bien esta solución funcionaría bien si estamos en nuestra propia red privada, no funcionaría en internet, ya que estas conexiones TCP se harían por **puertos NO estandarizados**. La web funciona con los **puertos 80** y **442** y por ello están siempre abiertos, sin embargo el resto de puertos, por razones de seguridad, están cerrados en los **proxies** y **firewalls**
+
 TODO
 
 ## Websockets  

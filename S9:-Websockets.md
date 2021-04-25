@@ -202,6 +202,14 @@ ws://subdomain.examnple.com/some-endpoint
 ### API Javascript
 
 La API de WebSocket está siendo normalizada por el W3C. 
+https://developer.mozilla.org/es/docs/Web/API/WebSockets_API
+https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
+
+
+## Ejemplos
+
+### Ejemplo 1: W3C API
+
 
 
 TODO

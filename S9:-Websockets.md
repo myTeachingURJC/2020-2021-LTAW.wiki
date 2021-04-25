@@ -71,7 +71,7 @@ La clave está en el **intercambio de datos** entre la **aplicación JS** y el *
 
 Con lo que conocemos hasta ahora, ¿Cómo podemos implementar este intercambio de datos entre la aplicación JS y el servidor?. Vamos a analizar las difernetes posibilidades. Como **ejemplo de aplicación** pensaremos en un **sistema web de Monitorización**. Queremos conocer periódicamente los datos de un sistema (temperatura, alarma, estado...)
 
-Las **aplicaciones WEB** funcionan con el **protocolo HTTP**, que ya conocemos. Por debajo se usan **conexiones TCP**, y se usan los **puertos** estándares **80** y **442** (TLS)
+Las **aplicaciones WEB** funcionan con el **protocolo HTTP**, que ya conocemos. Por debajo se usan **conexiones TCP**, y se usan los **puertos** estándares **80** y **443** (TLS)
 
 ### Limitaciones de HTTP
 
@@ -120,7 +120,7 @@ Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es *
 
 **TCP** crea **canales de datos** entre dos **aplicaciones** situadas en **máquinas diferente**s en internet. Estos canales son **Full-duplex**. Una posibilidad es que los clientes se conecten al servidor por estos canales para el intercambio de datos. Habría que programarlo todo desde cero, pero es viable
 
-¿Cuál es el inconveniente? Si bien esta solución funcionaría bien si estamos en nuestra propia red privada, no funcionaría en internet, ya que estas conexiones TCP se harían por **puertos NO estandarizados**. La web funciona con los **puertos 80** y **442** y por ello están siempre abiertos, sin embargo el resto de puertos, por razones de seguridad, están cerrados en los **proxies** y **firewalls**
+¿Cuál es el inconveniente? Si bien esta solución funcionaría bien si estamos en nuestra propia red privada, no funcionaría en internet, ya que estas conexiones TCP se harían por **puertos NO estandarizados**. La web funciona con los **puertos 80** y **443** y por ello están siempre abiertos, sin embargo el resto de puertos, por razones de seguridad, están cerrados en los **proxies** y **firewalls**
 
 ## Websockets  
 

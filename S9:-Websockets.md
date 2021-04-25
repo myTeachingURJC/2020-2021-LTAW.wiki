@@ -170,12 +170,17 @@ Las **tramas del protocolo** WebSockets tienen esta estructura. ¡Sólo tienen u
 
 La **longitud máxima** de datos a enviar es de **64GBytes**
 
-En esta figura vemos algunos **ejemplos de tramas**:
+En esta figura vemos algunos **ejemplos de tramas** en las que se envían mensajes de texto con los datos "Hello" (Ejemplos sacados del [RFC6455](https://tools.ietf.org/html/rfc6455)). La **primera trama** representa un **mensaje de texto** enviado del **Servidor** al **cliente**. El tamaño es de 5 bytes y como no está fragmentando el bit FIN está a '1' (es el último trozo)
+
+La **segunda trama** es el mismo mensaje pero enviado desde el cliente al servidor. En esa dirección hay que aplicar una máscara de 32 bits (operador XOR) a los datos. Por eso los 5 bytes de los datos son diferentes a los de la trama anterior. Pero si se aplica la máscara se obtieene el mensaje "Hello"
+
+La **última trama** es el mismo mensaje del ejemplo 1 pero fragmentado en dos tramas. En el primer fragmento se envía "Hel" y en el segundo "lo". Como va del servidor al cliente no hay máscara
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-04.svg)
+
+Con estos ejemplos nos damos cuenta de lo **cortas** que pueden ser las tramas. Esto mismo con el protocolo HTTP implicaría enviar muchísimos más bytes. Websockets es un protocolo **muy eficiente**
 
 
-
-
-[RFC6455](https://tools.ietf.org/html/rfc6455)  
 TODO
  La API de WebSocket está siendo normalizada por el W3C, mientras que el protocolo WebSocket ya fue normalizado por la IETF como el RFC 6455. Debido a que las conexiones TCP comunes sobre puertos diferentes al 80 son habitualmente bloqueadas por los administradores de redes, el uso de esta tecnología proporcionaría una solución a este tipo de limitaciones proveyendo una funcionalidad similar a la apertura de varias conexiones en distintos puertos, pero multiplexando diferentes servicios WebSocket sobre un único puerto TCP (a costa de una pequeña sobrecarga del protocolo). 
 

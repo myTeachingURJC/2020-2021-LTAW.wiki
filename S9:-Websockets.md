@@ -108,12 +108,11 @@ Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cua
 
 ### Eventos enviados por el servidor (SSE: Server Sent Events)
 
-https://en.wikipedia.org/wiki/Server-sent_events
+El estándar [Server-Sent Events](https://en.wikipedia.org/wiki/Server-sent_events) describe cómo los **servidores** pueden **enviar datos directamente al cliente**, una vez que se ha establecido la **conexión inicial**. El cliente envía un mensaje para establecer la conexión y a partir de ahí el servidor envía respuestas cada vez que tiene datos disponibles. Esta conexión permancece abierta. 
 
-Los datos son unidireccionales, del servidor al cliente  
-(no valdría para un chat o un juego por ejemplo)  
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/http-03.svg)
 
-(Dibujo)  
+Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es **unidireccional**: del Servidor al Cliente. Nos servidría para **aplicaciones de monitorización**, donde el servidor envía constantemente el estado del objeto a monitorizar, pero **NO** para **aplicaciones interactivas** como *chats* o *juegos multijugador*, donde los clientes deben enviar información al servidor
 
 ### Conexión directa por TCP
 

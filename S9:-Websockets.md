@@ -246,7 +246,26 @@ Al ejecutarlo se **conecta al Websocket** y nos permite **enviar** los **mensaje
 
 #### Ejemplo 2: Cliente y servidor Websocket con wscat
 
- 
+Desde un terminal lazamos un servidor de Websocket, llamando a `wscat` con el parámetro -l y el número de puerto:
+
+```
+wscat -l 8000
+```
+
+Desde otro terminal lanzamos el cliente:
+
+```
+wscat --slash -P -c localhost:8000
+```
+
+Al lanzaro se conecta al servidor y nos lo notifica. Ahora todo lo que escribamos en el cliente aparecerá en el servidor, y vice-versa. En esta animación lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-02.gif)
+
+En este pantallazo se muestra toda la sesión:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-03.png)
+
 
 TODO
 

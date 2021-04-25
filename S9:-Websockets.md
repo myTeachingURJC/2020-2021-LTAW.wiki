@@ -193,12 +193,16 @@ Las tramas **6** y **7** son mensajes Binarios de envío de datos desde el servi
 
 ### URI para Websockets
 
-TODO
+Para **denominar** los Websockets se utilizan dos protocolos nuevos: **ws://** y **wss://** (TSL). Esto nos permite nombrar los recursos para establecer las conexiones con Websockets. Por ejemplo:
+
+```
+ws://subdomain.examnple.com/some-endpoint
+```
 
 ### API Javascript
 
-TODO
- La API de WebSocket está siendo normalizada por el W3C, mientras que el protocolo WebSocket ya fue normalizado por la IETF como el RFC 6455. Debido a que las conexiones TCP comunes sobre puertos diferentes al 80 son habitualmente bloqueadas por los administradores de redes, el uso de esta tecnología proporcionaría una solución a este tipo de limitaciones proveyendo una funcionalidad similar a la apertura de varias conexiones en distintos puertos, pero multiplexando diferentes servicios WebSocket sobre un único puerto TCP (a costa de una pequeña sobrecarga del protocolo). 
+La API de WebSocket está siendo normalizada por el W3C. 
+
 
 TODO
 

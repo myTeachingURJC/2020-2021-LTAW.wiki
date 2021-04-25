@@ -190,6 +190,10 @@ Las tramas **6** y **7** son mensajes Binarios de envío de datos desde el servi
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-05.svg)
 
+### URI para Websockets
+
+TODO
+
 ### API Javascript
 
 TODO

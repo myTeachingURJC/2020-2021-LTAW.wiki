@@ -164,9 +164,12 @@ El código de respuesta es **101**, que indica que se ha **actualizado** el prot
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-02.svg)
 
-Las **tramas del protocolo** WebSockets tienen esta estructura. ¡Sólo tienen una cabecera de 2 bytes!
+Las **tramas del protocolo** WebSockets tienen esta estructura. ¡Sólo tienen una cabecera obligatoria de 2 bytes!
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/web-sockets-03.svg)
+
+La longitud máxima de datos a enviar es de **64GBytes**
+
 
 [RFC6455](https://tools.ietf.org/html/rfc6455)  
 TODO

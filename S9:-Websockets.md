@@ -210,6 +210,16 @@ https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
 
 ### wscat: Interaccionando con Websockets desde la línea de comandos
 
+Para las pruebas iniciales con WebSockets es interesante utilizar una herramienta en línea de comandos que nos permite enviar datos usando Websockets, así como recibirlos. Vamos a usar [wscat](https://www.npmjs.com/package/wscat). Es un **paquete de node** que se puede instalar a través de **npm**:
+
+```
+npm install -g wscat
+```
+
+Hay que instalarlo con el flag `-g` para que se instale **globalmente** y poder usarlo como cualquier otro comando
+
+
+
 TODO
 
 ### Ejemplo 1: W3C API
@@ -407,5 +417,6 @@ Resources
 
 # Enlaces
 
+* [Websocket.org](http://websocket.org/)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

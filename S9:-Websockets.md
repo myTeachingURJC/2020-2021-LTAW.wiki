@@ -208,6 +208,10 @@ https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
 
 ## Ejemplos
 
+### wscat: Interaccionando con Websockets desde la línea de comandos
+
+TODO
+
 ### Ejemplo 1: W3C API
 
 

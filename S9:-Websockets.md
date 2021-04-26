@@ -269,9 +269,9 @@ En este **pantallazo** se muestra toda la sesión de pruebas:
 
 ### Probando la API para Websockets del W3C
 
-TODO
+Ahora implementaremos nuestros **propios clientes** y **servidores de websockets** para familiarzarnos con la **API**
 
-#### Ejemplo 3: Servidor Websockets de Eco
+#### Ejemplo 4: Servidor Websockets de Eco
 
 
 

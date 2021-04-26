@@ -730,12 +730,156 @@ Los **eventos disponibles** son:
 
 Los **Métodos** disponibles son:
 
-* **socket.send(data)**: Enviar un mensaje genérico
-* **socket.emit(Nombre_evento, data)**: Enviar datos asociados al evento "Nombre_evento" (es una cadena)  
+* `socket.send(data)`:  Enviar un mensaje genérico
+* `socket.emit(Nombre_evento, data)`: Enviar datos asociados al evento "Nombre_evento" (es una cadena)  
 
-### Ejemplo 7: Mensaje de bienvenida
+### Ejemplo 7: Servidor de Eco y cliente en navegador
 
+Este ejemplo funciona igual que el **Ejemplo 6** pero utilizando la biblioteca **Socket.io**. Sin embargo, como **Socket.io** no está incluida en el navegador, tendremos que indicar explícitamente en el HTML que se cargue
 
+* Fichero **Ej-07.html** (en el directorio public)
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo 7</title>
+
+  <!-- Cargar la biblioteca Socket.IO. Nos la debe entregar el servidor -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Cliente que usa los Sockets.io-->
+  <script src="Ej-07-client.js" defer></script>
+</head>
+
+<body>
+  <h2>Ejemplo 7: Prueba de Socket.io</h2>
+    <input id="button" type="button" value="Enviar mensaje por Websocket">
+    <h3>Mensajes recibidos</h3>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+* Fichero: **Ej-07-client.js** (en el directorio public)
+
+Es el cliente javascript que se carga en el navegador, y que se lo entrega al navegador el propio servidor  
+
+```js
+//-- Elementos del interfaz
+const button = document.getElementById("button");
+const display = document.getElementById("display");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+let contador = 1;
+
+socket.on("connect", () => {
+  //-- Enviar mensaje inicial
+  socket.send("Mensaje inicial del Cliente!!!");
+});  
+
+socket.on("disconnect", ()=> {
+  display.innerHTML="¡¡DESCONECTADO!!"
+})
+
+socket.on("message", (msg)=>{
+  display.innerHTML += '<p style="color:blue">' + msg + '</p>';
+});
+
+//-- Al apretar el botón se envía un mensaje al servidor
+button.onclick = () => {
+  socket.send("Holiii-" + contador);
+  contador += 1;
+}
+```
+
+* Fichero: **Ej-07-server.js**. Es el servidor de eco
+
+```js
+//-- Cargar las dependencias
+const socket = require('socket.io');
+const http = require('http');
+const express = require('express');
+const colors = require('colors');
+
+const PUERTO = 8080;
+
+//-- Crear una nueva aplciacion web
+const app = express();
+
+//-- Crear un servidor, asosiaco a la App de express
+const server = http.Server(app);
+
+//-- Crear el servidor de websockets, asociado al servidor http
+const io = socket(server);
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación Web!!!' + '<p><a href="/Ej-07.html">Test</a></p>');
+});
+
+//-- Esto es necesario para que el servidor le envíe al cliente la
+//-- biblioteca socket.io para el cliente
+app.use('/', express.static(__dirname +'/'));
+
+//-- El directorio publico contiene ficheros estáticos
+app.use(express.static('public'));
+
+//------------------- GESTION SOCKETS IO
+//-- Evento: Nueva conexion recibida
+io.on('connect', (socket) => {
+  
+  console.log('** NUEVA CONEXIÓN **'.yellow);
+
+  //-- Evento de desconexión
+  socket.on('disconnect', function(){
+    console.log('** CONEXIÓN TERMINADA **'.yellow);
+  });  
+
+  //-- Mensaje recibido: Hacer eco
+  socket.on("message", (msg)=> {
+    console.log("Mensaje Recibido!: " + msg.blue);
+
+    //-- Hacer eco
+    socket.send(msg);
+  });
+
+});
+
+//-- Lanzar el servidor HTTP
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+Además del directorio **public** donde están las **páginas estáticas** (.html y .js), hay que hacer que el directorio desde el que se lance node también se incluya entre las páginas estáticas. Esto es necesario para que pueda servir la **biblioteca socket.io** al cliente. Por ello hemos puesto esta línea:
+
+```js
+app.use('/', express.static(__dirname +'/'));
+```
+
+Para probarlo primero lanzamos el servidor:
+
+```
+$ node Ej-07-server.js 
+Escuchando en puerto: 8080
+```
+
+Desde el navegador nos conectamos al recurso `localhost:8080/Ej-07.html`. Se envía el mensaje de bienvenida al servidor y éste hace eco, por lo que lo veremos en azul en el navegador. Cada vez que apretemos el botón enviamos un nuevo mensaje, que nos devolverá el servidor
+
+En este **pantallazo** vemos el resultado:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-02.png)
+
+Y en esta **animación** lo vemos en acción. Aquí sólo estamos utilizando un cliente, pero te puedes conectar desde varios clientes a la vez (otras pestañas, el móvil...)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-01.gif)
 
 TODO
 

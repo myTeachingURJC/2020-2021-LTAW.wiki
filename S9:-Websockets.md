@@ -28,8 +28,8 @@
     * [Ejemplo 1: Conexión al Websokect ws://echo.websocket.org](#ejemplo-1-conexi%C3%B3n-al-websocket-wsechowebsocketorg)  
     * [Ejemplo 2: Cliente y servidor websocket con wscat](#ejemplo-2-cliente-y-servidor-websocket-con-wscat)  
   * [Probando la API para websockets del W3C](#probando-la-api-para-websockets-del-w3c)  
-    * [Ejemplo 4: Servidor Websockets de Eco](#ejemplo-4-servidor-websockets-de-eco)  
-    * [Ejemplo 5: Cliente en Node.js (línea de comandos)](#ejemplo-5-cliente-en-nodejs-l%C3%ADnea-de-comandos)  
+    * [Ejemplo 3: Servidor Websockets de Eco](#ejemplo-3-servidor-websockets-de-eco)  
+    * [Ejemplo 4: Cliente en Node.js (línea de comandos)](#ejemplo-4-cliente-en-nodejs-l%C3%ADnea-de-comandos)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -283,7 +283,7 @@ También utilizaremos el paquete [colors](https://www.npmjs.com/package/colors) 
 npm i colors
 ```
 
-#### Ejemplo 4: Servidor Websockets de Eco
+#### Ejemplo 3: Servidor Websockets de Eco
 
 Implementaremos nuestra propia versión del servidor Websokets de Eco. Necesitamos crear primero un **servidor HTTP**, utilizando el **módulo http**, pero no hace falta implementar ningún recurso: no lo usaremos como servidor web. Cualquier petición devolverá el **error 404** y una **página en blanco**
 
@@ -414,7 +414,7 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-04.gif)
 
-#### Ejemplo 5: Cliente en Node.js (línea de comandos)
+#### Ejemplo 4: Cliente en Node.js (línea de comandos)
 
 
 

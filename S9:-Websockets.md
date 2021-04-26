@@ -596,6 +596,8 @@ En esta **animación** vemos su evolución
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-09.gif)
 
+#### Ejemplo 6: Cliente de Websockets en el Navegador
+
 TODO
 
 

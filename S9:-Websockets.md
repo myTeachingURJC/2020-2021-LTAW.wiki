@@ -696,6 +696,45 @@ npm i socket.io
 
 ### Socket.io API
 
+Para trabajar con **Socket.io** tenemos que crear primero el objeto **io**:
+
+* En el lado del **servidor** (node.js):
+
+```js
+//-- Importar el módulo socket.io
+const socket = require('socket.io');
+
+//-- Crear el servidor de websockets asociado a un servidor http (previamente creado)
+const io = socket(server);
+```
+
+* En el lado del **cliente** (Navegador):
+
+```js
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+```
+
+Desde el HTML, previamente, debemos de haber cargado la librería socket.io (Esta biblioteca se ha instalado cuando hemos hecho el `npm i socket.io`)
+
+```html
+<script src="/socket.io/socket.io.js"></script>
+```
+
+Los **eventos disponibles** son:
+
+* `connect`: Nueva conexión establecida
+* `disconnect`: Conexión terminada
+* `message`: Mensaje recibido (enviado con socket.send())
+* `xxxx`: Cualquier otra cadena se usa para recibir mensajes emitidos con socket.emit()
+
+Los **Métodos** disponibles son:
+
+* **socket.send(data)**: Enviar un mensaje genérico
+* **socket.emit(Nombre_evento, data)**: Enviar datos asociados al evento "Nombre_evento" (es una cadena)  
+
+### Ejemplo 7: Mensaje de bienvenida
+
 
 
 TODO

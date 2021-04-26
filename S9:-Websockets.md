@@ -673,10 +673,13 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-11.gif)
 
+Si abrimos la pestaña **Network** de las herramienas del desarrollador para ver todas las peticiones realizadas, observamos que efectivamente ha habido una petición realizada desde Ej-06.js para conectarse a los websockets. El código devuelto es **101**, que indica que la conexión es correcta
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-12.png)
 
+Sin embargo, ya **NO** veremos las peticiones que se realizan al pulsar el botón, ya que van por la **nueva conexión TCP** creada y que ya no está relacioanda con el protocolo HTTP (el navegador NO la ve)
 
-
+## Biblioteca Socket.io
 
 
 

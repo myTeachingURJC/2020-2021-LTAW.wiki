@@ -683,6 +683,14 @@ Sin embargo, ya **NO** veremos las peticiones que se realizan al pulsar el botó
 
 Para trabajar con los websockets podemos utilizar el API estandarizada. Pero existen muchas **bibliotecas** que nos facilitan más la labor, tanto en la **implementación** de los **servidores** como de los **clientes**. Una de ellas es la [Socket.IO](https://socket.io/), que es la que usaremos en las prácticas para **implementar un Chat**
 
+### Instalación
+
+La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
+
+```
+npm i socket.io
+```
+
 
 TODO
 

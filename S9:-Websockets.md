@@ -222,7 +222,42 @@ else
   console.log("Error: Websockets NO soportados en este navegador");
 ```
 
+Se definen los siguiente **eventos** para establecer las **funciones de retrollamada**
 
+* `open`: Apertura de conexión. El cliente se ha conectado a un servidor de Websockets correctamente
+* `close`: Cierre de conexión. La conexión ha finalizado
+* `error`: Se ha producido algún error
+* `message`: Se he recibido un mensaje nuevo
+
+Para **trabajar** con los websockets primero es necesario crear un objeto de tipo `WebSocket` y especificar la **URL de conexión** como argumento. Por ejemplo:
+
+```js
+cont mySocket = new WebSocket('ws://www.WebSocket.org');
+```
+
+Las funciones de retrollamada reciben como argumento un evento `e` que tiene los atributos `data` y `code` para indicar los datos recibidos y el código de cierre en caso de cerrarse la conexión. Este es un ejemplo de plantilla del código:
+
+```js
+//-- Crear el Websocket
+const mySocket = new WebSocket("ws://www.WebSocket.org");
+
+// Establecer las funciones de retrollamada para TODOS los eventos
+mySocket.onopen = (e) => {
+  console.log("Conexión establecida");
+};
+
+mySocket.onclose = (e) => {
+  console.log("Conexion cerrada. Código: " + evt.code};
+};
+
+mySocket.onmessage = (e) => {
+  console.log("Mensaje recibido: " + evt.data);
+};
+
+mySocket.onerror = (e) => {
+  console.log("Error);
+};
+```
 
 
 ### Pruebas desde la linea de comandos

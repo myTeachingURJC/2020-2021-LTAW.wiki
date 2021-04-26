@@ -692,6 +692,9 @@ La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
 npm i socket.io
 ```
 
+### Socket.io API
+
+
 
 TODO
 

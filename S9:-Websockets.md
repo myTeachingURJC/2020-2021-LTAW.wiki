@@ -1028,8 +1028,127 @@ En esta **Animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-03.gif)
 
+### Ejemplo 9: Mini-chat
 
-TODO
+En este ejemplo implementaremos un pequeño **Chat**. Los mensajes que cada cliente envíe al servidor se re-enviarán a todos los clientes que están actualmente conectados. Esto lo hacemos llamando al método `io.send(data)`. ¡OJO! No confundir con el método `socket.send(data)` que sólo envía al mensaje al cliente que está al otro lado del Socket. Cada cliente crea su propia conexión, y el servidor tiene un socket diferente para cada uno de ellos
+
+* Fichero: **Ej-09.html**:  Simplemente tiene una caja de texto donde se inserta el mensaje que se quiere enviar al pulsar la tecla ENTER
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo 9</title>
+
+  <!-- Cargar la biblioteca Socket.IO. Nos la debe entregar el servidor -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Cliente que usa los Sockets.io-->
+  <script src="Ej-09-client.js" defer></script>
+</head>
+
+<body>
+  <h2>Ejemplo 9: Mini-chat</h2>
+  <input type="text" placeholder="Escribe aquí los mensajes..." autocomplete="off" id="msg_entry">
+  <h3>Mensajes recibidos</h3>
+  <p id="display"></p>
+</body>
+</html>
+```
+
+* Fichero: "Ej-09.js": Cliente en el navegador
+
+```js
+//-- Elementos del interfaz
+const display = document.getElementById("display");
+const msg_entry = document.getElementById("msg_entry");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+
+socket.on("message", (msg)=>{
+  display.innerHTML += '<p style="color:blue">' + msg + '</p>';
+});
+
+//-- Al apretar el botón se envía un mensaje al servidor
+msg_entry.onchange = () => {
+  if (msg_entry.value)
+    socket.send(msg_entry.value);
+  
+  //-- Borrar el mensaje actual
+  msg_entry.value = "";
+}
+```
+
+* Fichero **Ej-09-server.js** (Servidor)
+
+```js
+//-- Cargar las dependencias
+const socket = require('socket.io');
+const http = require('http');
+const express = require('express');
+const colors = require('colors');
+
+const PUERTO = 8080;
+
+//-- Crear una nueva aplciacion web
+const app = express();
+
+//-- Crear un servidor, asosiaco a la App de express
+const server = http.Server(app);
+
+//-- Crear el servidor de websockets, asociado al servidor http
+const io = socket(server);
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación Web!!!' + '<p><a href="/Ej-09.html">Test</a></p>');
+});
+
+//-- Esto es necesario para que el servidor le envíe al cliente la
+//-- biblioteca socket.io para el cliente
+app.use('/', express.static(__dirname +'/'));
+
+//-- El directorio publico contiene ficheros estáticos
+app.use(express.static('public'));
+
+//------------------- GESTION SOCKETS IO
+//-- Evento: Nueva conexion recibida
+io.on('connect', (socket) => {
+  
+  console.log('** NUEVA CONEXIÓN **'.yellow);
+
+  //-- Evento de desconexión
+  socket.on('disconnect', function(){
+    console.log('** CONEXIÓN TERMINADA **'.yellow);
+  });  
+
+  //-- Mensaje recibido: Reenviarlo a todos los clientes conectados
+  socket.on("message", (msg)=> {
+    console.log("Mensaje Recibido!: " + msg.blue);
+
+    //-- Reenviarlo a todos los clientes conectados
+    io.send(msg);
+  });
+
+});
+
+//-- Lanzar el servidor HTTP
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+En esta **Animación** vemos la **consola del servidor** y **tres clientes** en los navegadores. Lo que escribe uno lo reciben todos los demás
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-04.gif)
+
+¡¡Tenemos un mini-chat!!
 
 # Autor
 

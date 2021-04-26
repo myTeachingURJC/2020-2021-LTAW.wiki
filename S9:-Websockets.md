@@ -559,34 +559,9 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-06.gif)
 
-TODO
-
-* Websocket en cliente
-* Websockets en servidor
-* Ejemplos básicos
-* Conexion
-* Desconexión
-* Incremento de contador en servidor
+#### Ejemplo 5: Cliente en Navegador
 
 TODO
-
-
-var connection = new WebSocket('ws://subdomain.examnple.com/some-endpoint')
-
-
-* WebSocket events
-
-connection.onopen = function(e) {
-  console.log("Connected");
-};
-
-connection.onmessage = function(e) {
-  console.log( "Received: " + e.data);
-};
-
-connection.onclose = function(e) {
-  console.log("Connection closed");
-};
 
 
 * Socket.IO is awesome

@@ -31,6 +31,7 @@
     * [Ejemplo 3: Servidor Websockets de Eco](#ejemplo-3-servidor-websockets-de-eco)  
     * [Ejemplo 4: Cliente en Node.js (línea de comandos)](#ejemplo-4-cliente-en-nodejs-l%C3%ADnea-de-comandos)  
     * [Ejemplo 5: Servidor Web + WebSockets con express](#ejemplo-5-servidor-web--websockets-con-express)  
+    * [Ejemplo 6: Cliente de Websockets en el navegador](#ejemplo-6-cliente-de-websockets-en-el-navegador)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

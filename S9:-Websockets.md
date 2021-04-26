@@ -6,6 +6,7 @@
 * **Objetivos de la sesión**:
   * Entender los Websockets
   * Ejemplos de uso de websockets
+  * Manejar la biblioteca socket.io
 
 ## Contenido
 

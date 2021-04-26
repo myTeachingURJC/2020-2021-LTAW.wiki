@@ -36,6 +36,7 @@
 * [Biblioteca Socket.io](#biblioteca-socketio)  
   * [Instalación](#instalaci%C3%B3n)  
   * [Socke.io API](#socketio-api)  
+  * [Ejemplo 7: Servidor de Eco y cliente en navegador](#ejemplo-7-servidor-de-eco-y-cliente-en-navegador)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

@@ -262,7 +262,7 @@ Al lanzaro se conecta al servidor y nos lo notifica. Ahora todo lo que escribamo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-02.gif)
 
-En este pantallazo se muestra toda la sesión:
+En este **pantallazo** se muestra toda la sesión de pruebas:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-03.png)
 

@@ -35,6 +35,7 @@
     * [Ejemplo 6: Cliente de Websockets en el navegador](#ejemplo-6-cliente-de-websockets-en-el-navegador)  
 * [Biblioteca Socket.io](#biblioteca-socketio)  
   * [Instalación](#instalaci%C3%B3n)  
+  * [Socke.io API](#socketio-api)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

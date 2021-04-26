@@ -559,7 +559,37 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-06.gif)
 
-#### Ejemplo 5: Cliente en Navegador
+#### Ejemplo 5: Servidor Web + Websockets con express
+
+Vamos a hacer una primera **aplicación WEB** que una ambos mundo: que sirva **páginas web** utilizando `express` y que tenga también un **Websocket** al que se puedan **conectar clientes**
+
+El **servidor HTTP** tiene un comportamiento dual: por un lado **recibir peticiones HTTP**, que deben ser procesadas por **express**. Por otro lado debe recibir **peticiones de conexiónes al Websocket**, que se gestionan por el **servidor de Websockets**
+
+Primero se crea una **aplicación Web vacía** con express. Después se crea el **objeto http server** al que se le pasa como parámetro la aplicación de express. Por último se crea el objeto servidor **wsServer** pasándole como argumento el servidor http:
+
+```js
+//-- Crear una aplicación web vacia
+const app = express();
+
+//-- Asociar el servidor http con la app de express
+const server = http.Server(app);
+
+//-- Crear el servidor de websockets, asociado al servidor http
+const wsServer = new WebSocketServer({httpServer: server});
+```
+
+Y ahora ya sólo hay que establecer las **funciones de retrollamada** asociadas a **express** y al **servidor de WebSockets**. El servidor se debe lanzar como siempre (y NO con app.listen()):
+
+```js
+//-- Lanzar el servidor HTTP
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+En este **pantallazo** lo vemos en funcionamieto. En el navegador se está accediendo a la página **/test.html**, que incluye código javascript, css y una imagen. Desde dos terminales independientes se tienen **dos clientes** conectados al websocket, enviando mensajes cada 2 segundos
+
+
 
 TODO
 

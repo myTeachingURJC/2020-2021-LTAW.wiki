@@ -208,9 +208,22 @@ ws://subdomain.examnple.com/some-endpoint
 
 ### API Javascript
 
-La API de WebSocket está siendo normalizada por el W3C. 
-https://developer.mozilla.org/es/docs/Web/API/WebSockets_API
-https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
+La [API de WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket) de los clientes está siendo normalizada por el **W3C**. 
+
+Los **navegadores** que implementan *WebSockets** tiene definido el objeto `window.WebSocket` que nos da **acceso a la API**
+
+Para comprobar si el navegador lo tiene implementado usamos este código:
+
+```js
+//-- Comprobar si existe el objeto WebSocket
+if (window.WebSocket)
+  console.log("Websockets DISPONIBLES");
+else
+  console.log("Error: Websockets NO soportados en este navegador");
+```
+
+
+
 
 ### Pruebas desde la linea de comandos
 

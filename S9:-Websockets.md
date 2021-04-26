@@ -599,6 +599,88 @@ En esta **animación** vemos su evolución
 
 #### Ejemplo 6: Cliente de Websockets en el Navegador
 
+Ahora haremos un **cliente Javascript** que se ejecute en el **navegador** y que **envíe mensajes** por un **websocket** al servidor. Al arrancar se envía un **mensaje inicial**. Cada vez que pulsamos un botón se envía un mensaje que lleva asociado un contador, que se va incrementando. Todos los mensajes recibidos del servidor se muestran en el navegador
+
+En el **fichero Ej-06.html** está definido el HTML del ejemplo, que situaremos dentro del directori **public**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-06.js" defer></script>
+    <title>Ejemplo 6</title>
+</head>
+<body>
+    <h2>Ejemplo 6: Prueba de Websockets</h2>
+    <input id="button" type="button" value="Enviar mensaje por Websocket">
+    <h3>Mensajes recibidos</h3>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+El javascript que se ejecuta en el navegador está en el fichero Ej-06.js, también en el directorio **public**:
+
+```js
+//-- Elementos del interfaz
+const button = document.getElementById("button");
+const display = document.getElementById("display");
+
+//-- Crear el Websocket
+const websocket = new WebSocket("ws://localhost:8080");
+
+let contador = 1;
+
+//-- Enviar mensaje inicial al establecerse la conexión
+websocket.onopen = () => {
+    console.log("Conexión establecida!")
+
+    //-- Enviar mensaje inicial
+    websocket.send("Mensaje inicial del Cliente!!!");
+}
+
+websocket.onclose = () => {
+    console.log("Conexión cerrada!");
+}
+
+//-- Mensaje recibido!
+websocket.onmessage = (e) => {
+  display.innerHTML += '<p style="color: blue">' + e.data + '</p>';
+}
+
+//-- Al apretar el botón se envía un mensaje al servidor
+button.onclick = () => {
+  websocket.send("Holiii-" + contador);
+  contador += 1;
+}
+```
+
+Primero lanzamos el servidor, que es el mismo del ejemplo 5. Se queda a la escucha
+
+```
+$ node 05-Websocket-API-server.js 
+Escuchando en puerto: 8080
+```
+
+Ahora desde el navegador nos conectamos a la URL: `localhost:8080/Ej-06.html`. Se envía el mensaje inicial, y el servidor hace eco. Apretamos el botón 3 veces, para enviar tres mensajes adicionales. Esto es lo que vemos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-10.png)
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-11.gif)
+
+
+
+
+
+
+
+
+
 TODO
 
 

@@ -284,7 +284,134 @@ npm i colors
 
 #### Ejemplo 4: Servidor Websockets de Eco
 
+Implementaremos nuestra propia versión del servidor Websokets de Eco. Necesitamos crear primero un **servidor HTTP**, utilizando el **módulo http**, pero no hace falta implementar ningún recurso: no lo usaremos como servidor web. Cualquier petición devolverá el **error 404** y una **página en blanco**
 
+Primero importamos el objeto `server` del paquete `websocket`:
+
+```js
+const WebSocketServer = require('websocket').server;
+```
+
+Creamos el servidor http como ya sabemos (y lo asignamos al objeto server). Ahora creamos el servidor de Websockets, pasándole como argumento el servidor http:
+
+```js
+const wsServer = new WebSocketServer({httpServer: server});
+```
+Establecemos la función de retrollamada para la recepción de conexiones. Cada vez que se establezca una conexión válida se ejecutará nuestra función:
+
+```js
+//-- Conexión al websocket
+wsServer.on('request', (req) => {
+    console.log("Conexión establecida");
+    //....
+});
+```
+
+Dentro de esta **función de retrollamada** configuramos a su vez **dos retrollamadas** más: una asociada al evento `message` que se produce cada vez que se recibe un **mensaje nuevo** y otra al evento `close` cuando se reciba la **trama de cierre** de la conexión del websocket
+
+```js
+    //-- Retrollamada de mensaje recibido
+    connection.on('message', (message) => {
+        console.log("MENSAGE RECIBIDO");
+        //...
+    };
+
+    //-- Retrollamada de cierre de conexión
+    connection.on('close', (reasonCode, description) => {
+        console.log("Conexión cerrada");
+        //....
+    });
+```
+
+El mensaje recibido se encuentra en el objeto `message`. Para saber de qué tipo es utilizamos la propiedad `type` tiene estos valores:
+* `message.utf8`: Se trata de un mensaje de texto
+* `message.binary`: Es un mensaje en binario
+
+Según que el mensaje sea de **texto** o **binario** utilizamos los siguientes atributos para obtener los datos:
+* `message.utf8Data`: Datos como cadena de texto
+* `message.binaryData`: Datos binarios
+
+Por último, para **enviar un mensaje** al cliente usamos los siguientes **métodos**:
+
+* `connection.sendUTF(data)`: Envío de un mensaje de texto
+* `sendBytes(message.binaryData)`: Envío de un mensaje en binario;
+
+El **código completo** se muestra a continuación. Está en el **fichero**: 03-Websocket-API-server.js
+
+```js
+const WebSocketServer = require('websocket').server;
+const http = require('http');
+
+//-- Vamos a dar un poquito de color...
+const colors = require('colors');
+
+const PUERTO = 8080;
+
+//-- Crear servidor. No tiene recursos implementados
+//-- (siempre devuelve error)
+const server = http.createServer( (req, res) => {
+    console.log('Solicitud http: ' + req.url);
+    res.writeHead(404);
+    res.end();
+});
+
+//-- Crear el servidor de websockets, asociado al servidor http
+const wsServer = new WebSocketServer({httpServer: server});
+
+//-- Conexión al websocket
+wsServer.on('request', (req) => {
+    console.log("Conexión establecida".yellow);
+
+    //-- Esperar a recibir mensajes
+    const connection = req.accept();
+
+    //-- Retrollamada de mensaje recibido
+    connection.on('message', (message) => {
+        console.log("MENSAGE RECIBIDO");
+        console.log("  Tipo de mensaje: " + message.type);
+        if (message.type === 'utf8') {
+            console.log("  Mensaje: " + message.utf8Data.green);
+
+            //-- Enviar el eco
+            connection.sendUTF(message.utf8Data);
+        }
+    });
+
+    //-- Retrollamada de cierre de conexión
+    connection.on('close', (reasonCode, description) => {
+        console.log("Conexión cerrada".yellow + ". Código: " + reasonCode + ". Razón: " + description);
+    });
+
+});
+
+//-- Lanzar el servidor
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+Lanzamos primero el **servidor**, que se queda a la espera de recibir conexiones
+
+```
+$ node 03-Websocket-API-server.js 
+Escuchando en puerto: 8080
+```
+
+Y luego el **cliente** con wscat:
+
+```
+$ wscat --slash -P -c localhost:8080
+Connected (press CTRL+C to quit)
+>
+```
+
+Al lanzarlo vemos en el servidor el mensaje de **Conexión establecida**. Escribimos unos **mensajes de prueba** y terminamos escribiendo `/close` 
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-05.png)
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-04.gif)
 
 TODO
 

@@ -266,10 +266,11 @@ En este **pantallazo** se muestra toda la sesión de pruebas:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-03.png)
 
+### Probando la API para Websockets del W3C
 
 TODO
 
-### Ejemplo 1: W3C API
+#### Ejemplo 3: Servidor Websockets de Eco
 
 
 

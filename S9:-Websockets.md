@@ -270,7 +270,17 @@ En este **pantallazo** se muestra toda la sesión de pruebas:
 
 ### Probando la API para Websockets del W3C
 
-Ahora implementaremos nuestros **propios clientes** y **servidores de websockets** para familiarzarnos con la **API**
+Ahora implementaremos nuestros **propios clientes** y **servidores de websockets** para familiarzarnos con la **API**. Utilizaremos el paquete [websocket](https://www.npmjs.com/package/websocket). Lo primero que hacemos es **instalarlo**:
+
+```
+npm i websockets
+```
+
+También utilizaremos el paquete [colors](https://www.npmjs.com/package/colors) para darle un poquito de color a la vida. Recuerda que se instala así:
+
+```
+npm i colors
+```
 
 #### Ejemplo 4: Servidor Websockets de Eco
 

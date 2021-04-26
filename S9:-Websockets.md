@@ -38,6 +38,7 @@
   * [Socke.io API](#socketio-api)  
   * [Ejemplo 7: Servidor de Eco y cliente en navegador](#ejemplo-7-servidor-de-eco-y-cliente-en-navegador)  
   * [Ejemplo 8: Mensajes y eventos](#ejemplo-8-mensajes-y-eventos)  
+  * [Ejemplo 9: Mini-Chat](#ejemplo-9-mini-chat)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

@@ -681,30 +681,10 @@ Sin embargo, ya **NO** veremos las peticiones que se realizan al pulsar el botó
 
 ## Biblioteca Socket.io
 
-
+Para trabajar con los websockets podemos utilizar el API estandarizada. Pero existen muchas **bibliotecas** que nos facilitan más la labor, tanto en la **implementación** de los **servidores** como de los **clientes**. Una de ellas es la [Socket.IO](https://socket.io/), que es la que usaremos en las prácticas para **implementar un Chat**
 
 
 TODO
-
-
-* Socket.IO is awesome
-
-Server and client-side implementation (for Node on server side)
-
-Abstracts WebSocket communications to automatically fall back to flash streaming or long-polling when necessary (on either server or client)
-
-Adds features like heartbeats, timeouts, and disconnection support not provided in WebSocket API 
-
-
-Example real-world uses
-https://html5boilerplate.com/
-
-Demo websockets:
-https://github.com/JangoSteve/websockets-demo
-
-https://en.wikipedia.org/wiki/WebSocket#WebSocket_protocol_handshake
-https://os.alfajango.com/websockets-slides/#/12
-https://socket.io/
 
 # Autor
 

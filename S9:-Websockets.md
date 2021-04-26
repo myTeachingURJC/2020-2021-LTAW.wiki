@@ -336,7 +336,7 @@ Por último, para **enviar un mensaje** al cliente usamos los siguientes **méto
 * `connection.sendUTF(data)`: Envío de un mensaje de texto
 * `sendBytes(message.binaryData)`: Envío de un mensaje en binario;
 
-El **código completo** se muestra a continuación. Está en el **fichero**: 03-Websocket-API-server.js
+El **código completo** se muestra a continuación. Está en el **fichero**: 03-Websocket-API-server.js. Sólo se procesan los **mensajes de texto** (por simplicidad)
 
 ```js
 const WebSocketServer = require('websocket').server;

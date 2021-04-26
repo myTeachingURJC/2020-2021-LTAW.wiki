@@ -589,7 +589,11 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 En este **pantallazo** lo vemos en funcionamieto. En el navegador se está accediendo a la página **/test.html**, que incluye código javascript, css y una imagen. Desde dos terminales independientes se tienen **dos clientes** conectados al websocket, enviando mensajes cada 2 segundos
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-08.png)
 
+En esta **animación** vemos su evolución
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-09.gif)
 
 TODO
 

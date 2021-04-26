@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L05/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L09/Portada/Portada.png)
 
 # Sesión Laboratorio 9: Práctica 3-1
 
@@ -12,15 +12,6 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Práctica 2 (ESPECIFICACIONES)](#pr%C3%A1ctica-2-especifiaciones)  
-  * [Base de datos en fichero JSON](#base-de-datos-en-fichero-json)  
-  * [Front-end](#front-end)  
-  * [Mejoras](#mejoras)  
-  * [Usuarios](#usuarios)  
-  * [Login](#login)  
-  * [Carrito de la compra](#carrito-de-la-compra)  
-  * [Procesamiento de la compra](#procesamiento-de-la-compra)  
-  * [Búsqueda con autocompletado](#b%C3%BAsqueda-con-autocompletado)  
-  * [Mejoras](#mejoras)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)

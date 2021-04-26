@@ -259,6 +259,22 @@ mySocket.onerror = (e) => {
 };
 ```
 
+Se definen los métodos `send` y `close` para enviar datos y cerrar la conexión:
+
+```js
+//-- Envío de datos
+mySocket.send("Chuck Norris approved!!");
+
+//-- Cerrar el Websocket
+mySocket.close();
+```
+
+Además estas son algunas de la **propiedades** que se definen (son de sólo lectura):
+
+* **WebSocket.bufferedAmount**: Cantidad de bytes recibidos y que están encolados
+* **WebSocket.protocol**: El protocolo elegido por el servidor
+* **WebSocket.readyState**: Estado de la conexión
+* **WebSocket.url**: La URL del websocket
 
 ### Pruebas desde la linea de comandos
 

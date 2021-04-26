@@ -4,7 +4,8 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 26-Abril-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender los Websockets
+  * Ejemplos de uso de websockets
 
 ## Contenido
 
@@ -40,7 +41,7 @@
 
 ## Introducción
 
-TODO
+Los **websockets** nos permiten tener comunicación **bidireccional** y **full-duplex** entre clientes y servidores. En esta sesión los estudiaremos y veremos ejemplos de uso
 
 ## Aplicaciones Web en tiempo real
 

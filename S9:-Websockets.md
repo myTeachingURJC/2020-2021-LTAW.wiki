@@ -37,6 +37,7 @@
   * [Instalación](#instalaci%C3%B3n)  
   * [Socke.io API](#socketio-api)  
   * [Ejemplo 7: Servidor de Eco y cliente en navegador](#ejemplo-7-servidor-de-eco-y-cliente-en-navegador)  
+  * [Ejemplo 8: Mensajes y eventos](#ejemplo-8-mensajes-y-eventos)  
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

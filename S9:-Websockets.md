@@ -416,7 +416,84 @@ En esta **animación** lo vemos en funcionamiento
 
 #### Ejemplo 4: Cliente en Node.js (línea de comandos)
 
+Vamos a crear nuestro propio **cliente** en la **línea de comandos** que se conectará al **Servidor de Eco**, utilizando la **API Websocket** estandarizada por el **W3C+*. El módulo websocket de Node tiene varias APIs implementadas. Para usar la del W3C hay que importar el objeto `w3cwebsocket`:
 
+```js
+const W3CWebSocket = require('websocket').w3cwebsocket;
+```
+
+En este ejemplo se envía un mensaje inicial al establecerse la conexión y luego se envían mensajes periódicamente cada 2 segundos. Cada mensaje se numera utilizando un contador que empieza a contar desde 1
+
+Este es el código completo, que está en el fichero: **04-Websocket-API-client.js**:
+
+```js
+//-- Módulo para crear clientes con la API websockets del W3C
+const W3CWebSocket = require('websocket').w3cwebsocket;
+
+const colors = require('colors');
+
+//-- Crear el objeto cliente con la URL a la que conectarse
+const client = new W3CWebSocket('ws://localhost:8080/');
+
+//-- Función de retrollamada al establecerse la conexión
+client.onopen = () => {
+    console.log('CLIENTE. Conectado al Servidor'.yellow);
+
+    const MSG = "Holiiii-";
+    let cont = 1;
+
+    //-- Enviar mensaje inicial
+    client.send("Mensaje inicial");
+
+    //-- Enviar mensajes cada 2 segundos...
+    setInterval(()=>{
+      //-- Solo enviamos el mensaje si la conexión está abierta
+      if (client.readyState == client.OPEN) {
+        console.log("Enviado: " + (MSG + cont).blue)
+        client.send(MSG + cont);
+        cont = cont + 1;
+      }
+    }, 2000);
+
+};
+
+//-- Retrollamada de mensaje recibido
+client.onmessage = (e) => {
+
+    //-- Solo imprimir los mensajes de texto
+    if (typeof e.data === 'string') {
+        console.log("Mensaje recibido: " + e.data.green);
+    }
+};
+
+//-- Retrollamada de conexión terminada
+client.onclose = () => {
+    console.log('CLIENTE: Conexión terminada'.yellow);
+};
+```
+
+Lanzamos primero el **servidor de Eco**, que queda a la escucha en el **puerto 8080**
+
+```
+$ node 03-Websocket-API-server.js 
+Escuchando en puerto: 8080
+```
+
+Y ahora ejecutamos el cliente, que nada más conectar envía un mensaje inicial del que el servidor hace ECO:
+
+```
+$ node 04-Websocket-API-client.js 
+CLIENTE. Conectado al Servidor
+Mensaje recibido: Mensaje inicial
+```
+
+En este **pantallazo** lo que ocurre. Tras algunos segundos se **cierra el servidor** con **Control-C**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-07.png)
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/Ejemplos-06.gif)
 
 TODO
 

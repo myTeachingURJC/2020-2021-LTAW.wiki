@@ -882,6 +882,152 @@ Y en esta **animación** lo vemos en acción. Aquí sólo estamos utilizando un 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-01.gif)
 
+### Ejemplo 8: Mensajes y eventos
+
+La biblioteca Socket.io permite enviar **mensajes asociados** a un **evento**. Esto nos permite tener muchos **canales** independientes de comunicación. Este ejemplo es similar al anterior, pero se emite periódicamente el mensaje "TIC-" + otro contador por el evento denominado 'tic' (podemos poner el nombre que queramos)
+
+El **servidor hace eco** de los **mensajes recibidos**, pero **NO** de los mensajes que le llegan por el evento `tic`. Estos simplemente los sacará por la consola. Los mensajes asociados a un evento se envía utilizando el método `socket.emit(Nombre-evento, mensaje)`
+
+* Fichero **Ej-08.html** (en la carpeta public)
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo 8</title>
+
+  <!-- Cargar la biblioteca Socket.IO. Nos la debe entregar el servidor -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Cliente que usa los Sockets.io-->
+  <script src="Ej-08-client.js" defer></script>
+</head>
+
+<body>
+  <h2>Ejemplo 8: Prueba de Socket.io</h2>
+    <input id="button" type="button" value="Enviar mensaje por Websocket">
+    <h3>Mensajes recibidos</h3>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+* Fichero: "Ej-08.js" (En la carpeta public)
+
+```js
+//-- Elementos del interfaz
+const button = document.getElementById("button");
+const display = document.getElementById("display");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+let contador = 1;
+
+socket.on("connect", () => {
+  //-- Enviar mensaje inicial
+  socket.send("Mensaje inicial del Cliente!!!");
+});  
+
+socket.on("disconnect", ()=> {
+  display.innerHTML="¡¡DESCONECTADO!!"
+})
+
+socket.on("message", (msg)=>{
+  display.innerHTML += '<p style="color:blue">' + msg + '</p>';
+});
+
+//-- Al apretar el botón se envía un mensaje al servidor
+button.onclick = () => {
+  socket.send("Holiii-" + contador);
+  contador += 1;
+}
+
+let tic = 1;
+
+//-- Enviar un mensaje periódico ("TIC")
+setInterval(() => {
+    socket.emit('tic', "TIC-" + tic);
+    tic += 1;
+}, 1000);
+```
+
+* Fichero **Ej-08-server.js**: Servidor
+
+```js
+//-- Cargar las dependencias
+const socket = require('socket.io');
+const http = require('http');
+const express = require('express');
+const colors = require('colors');
+
+const PUERTO = 8080;
+
+//-- Crear una nueva aplciacion web
+const app = express();
+
+//-- Crear un servidor, asosiaco a la App de express
+const server = http.Server(app);
+
+//-- Crear el servidor de websockets, asociado al servidor http
+const io = socket(server);
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Definir el punto de entrada principal de mi aplicación web
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación Web!!!' + '<p><a href="/Ej-08.html">Test</a></p>');
+});
+
+//-- Esto es necesario para que el servidor le envíe al cliente la
+//-- biblioteca socket.io para el cliente
+app.use('/', express.static(__dirname +'/'));
+
+//-- El directorio publico contiene ficheros estáticos
+app.use(express.static('public'));
+
+//------------------- GESTION SOCKETS IO
+//-- Evento: Nueva conexion recibida
+io.on('connect', (socket) => {
+  
+  console.log('** NUEVA CONEXIÓN **'.yellow);
+
+  //-- Evento de desconexión
+  socket.on('disconnect', function(){
+    console.log('** CONEXIÓN TERMINADA **'.yellow);
+  });  
+
+  //-- Mensaje recibido: Hacer eco
+  socket.on("message", (msg)=> {
+    console.log("Mensaje Recibido!: " + msg.blue);
+
+    //-- Hacer eco
+    socket.send(msg);
+  });
+
+  //-- Atender mensajes de TIC
+  socket.on('tic', (msg)=> {
+
+    //-- Los mensajes de tic se sacan por la consola,
+    //-- pero no se hace eco de ellos
+    console.log(msg.green);
+  });
+
+});
+
+//-- Lanzar el servidor HTTP
+//-- ¡Que empiecen los juegos de los WebSockets!
+server.listen(PUERTO);
+console.log("Escuchando en puerto: " + PUERTO);
+```
+
+En esta **Animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S09/Images/socket-io-03.gif)
+
+
 TODO
 
 # Autor

@@ -255,11 +255,11 @@ mySocket.onopen = (e) => {
 };
 
 mySocket.onclose = (e) => {
-  console.log("Conexion cerrada. Código: " + evt.code};
+  console.log("Conexion cerrada. Código: " + e.code};
 };
 
 mySocket.onmessage = (e) => {
-  console.log("Mensaje recibido: " + evt.data);
+  console.log("Mensaje recibido: " + e.data);
 };
 
 mySocket.onerror = (e) => {

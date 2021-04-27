@@ -27,7 +27,7 @@
 
 En esta práctica vamos a programar una **aplicación Web de Chat**, utilizando **websockets** a través de la biblioteca **Socket.io**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L09/Images/Chat-01.png)
 
 Este es el chat que realizó [Maria Guadaño](https://github.com/mariagn95/2019-2020-LTAW-Practicas/tree/master/P4) en el curso 2019-2020
 

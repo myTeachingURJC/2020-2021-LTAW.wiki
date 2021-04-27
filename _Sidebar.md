@@ -40,12 +40,12 @@ Prácticas y sesiones de laboratorio
 * L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
 
 ### Práctica 3: Websockets
-* L9: (27-Abril)
-* L10: (4-Mayo)
+* [L9: Chat](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1) 
+* L10: (11-Mayo)
 
 ### Practica 4: Electron
 
-* L11: (11-Mayo)
+* L11: (17-Mayo)
 * L12: (18-Mayo)
 
 ## Examenes

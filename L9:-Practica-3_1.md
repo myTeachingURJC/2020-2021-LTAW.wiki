@@ -60,10 +60,25 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 
 ## Actividades NO guiadas
 
+Para desarrollar esta práctica se proponen los siguientes ejercicios:
+
+### Ejercicio 1
+ 
+  Haz los ejemplos del 1 al 6 de Websockets, que se mostrarón en la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S9:-Websockets). Súbelos al repo de la práctica P3, en la carpeta S9. con estos ejemplos te familiarizadas con los Websockets en general
+
+### Ejercicio 2
+
+  Haz los ejemplos del 7 al 9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S9:-Websockets). Con ellos aprenderás a poner en marcha y utilizar la biblioteca Socket.io. Y además tendrás listo un pequeño Mini-chat. Súbelos a la carpeta P3/S9
+
+### Ejercicio 3
+
+  Piensa sobre cómo implementar el resto de funcionalidad pedida
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz 
+- [ ] Ejercicios 1-6 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
+- [ ] Ejercicios 7-9 de la [Sesión 9 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S9:-Websockets). Súbdelos a la carpeta P3/S9
+- [ ] Piensa sobre tu práctica. Implementa lo que falta
 
 ## Conclusiones
 
@@ -71,6 +86,7 @@ Tras finalizar la práctica P3-1, deberías saber lo siguiente:
 
 * Comunicar un cliente y un servidor a través de Websockets
 * Tener claro el funcionamiento del chat
+* Saber poner en marcha y manejar la bilioteca Socket.io tanto en el cliente como en el servidor
 
 # Autores
 

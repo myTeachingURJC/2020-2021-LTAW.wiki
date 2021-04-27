@@ -39,10 +39,10 @@ Para el **intercambio de datos** entre los clientes y el servidor se utilizará 
 
 Cada mensaje enviado por uno de los participantes será visible para el resto. El servidor se encargará de esta tarea. Además, el servidor responderá a estos comandos especiales. La respuesta sólo la verá el cliente que haya enviado el comando (El resto NO lo verán)
 
-* /help: Mostrará una lista con todos los comandos soportados
-* /list: Devolverá el número de usuarios conectados
-* /hello: El servidor nos devolverá el saludo
-* /date: Nos devolverá la fecha
+* **/help**: Mostrará una lista con todos los comandos soportados
+* **/list**: Devolverá el número de usuarios conectados
+* **/hello**: El servidor nos devolverá el saludo
+* **/date**: Nos devolverá la fecha
 
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
 

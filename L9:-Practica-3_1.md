@@ -46,10 +46,17 @@ Cada mensaje enviado por uno de los participantes será visible para el resto. E
 
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
 
-Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2. Si haces mejoras, índicalas explícitamente en la documentación
+Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P3. Si haces mejoras, índicalas explícitamente en la documentación
 
 ### Mejoras
 
+Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides indicarlas en la documentación. Algunas propuestas de mejoras:
+
+* Incluir sonidos cuando se reciben mensajes
+* Permitir que los usuarios tengan nicknames
+* Añadir la funcionalidad de "El usuario x está escribiendo..."
+* Mostrar los usuarios que están conectados
+* Mensajes directos entre usuarios
 
 ## Actividades NO guiadas
 

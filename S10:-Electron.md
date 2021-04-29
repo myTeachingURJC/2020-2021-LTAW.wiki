@@ -17,6 +17,24 @@
 
 ## Introducción
 
+
+Electron is a framework that enables you to create desktop applications with JavaScript, HTML, and CSS. These applications can then be packaged to run directly on macOS, Windows, or Linux, or distributed via the Mac App Store or the Microsoft Store.
+
+Typically, you create a desktop application for an operating system (OS) using each operating system's specific native application frameworks. Electron makes it possible to write your application once using technologies that you already know.
+
+https://www.electronjs.org/docs/tutorial/quick-start#application-architecture
+
+Electron consists of three main pillars:
+
+    Chromium for displaying web content.
+    Node.js for working with the local filesystem and the operating system.
+    Custom APIs for working with often-needed OS native functions.
+
+Developing an application with Electron is like building a Node.js app with a web interface or building web pages with seamless Node.js integration
+
+
+
+
 TODO
 
 # Autor

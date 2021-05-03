@@ -65,6 +65,8 @@ ue es el que lanza las GUIs como páginas webs en los "navegadores", y los proce
 
 Electron incluye los **módulos ipcMain** e **ipcRenderer** para la **comunicación** entre ambos **procesos**. Cuando desde el **proceso principal** se quiere pintar algo en la **interfaz gráfica** se envía la información al **proceso de renderizado**
 
+##  Creando una aplicación Electron desde cero
+
 TODO
 
 https://www.electronjs.org/docs/tutorial/quick-start#application-architecture

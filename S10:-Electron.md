@@ -47,6 +47,14 @@ Aunque nunca hayas usado Electron, en realidad sí que has utilizado **aplicacio
 
 ## Arquitectura
 
+Electrón se basa en tres elementos fundamentales:
+
+* El **motor de navegación Chromium** para mostrar las interfacs gráficas (como elementos web)
+* Node.js para el acceso al sistema de ficheros local y el sistema operaivo
+* API para acceder al funciones nativas del sistema operativo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-01.svg)
+
 TODO
 
 https://www.electronjs.org/docs/tutorial/quick-start#application-architecture

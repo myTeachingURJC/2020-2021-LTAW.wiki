@@ -21,7 +21,19 @@
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-01.png)
 
-Típicamente para crear aplicaciones de escritorio debes utilizar los entornos nativos de cada sistema operativo. En el caso de Linux existen bibliotecas libres y multiplataformas, como por ejemplo GTK o QT
+Típicamente para crear **aplicaciones gráficas de escritorio** debes utilizar los **entornos nativos** de cada sistema operativo.  En el caso de Linux existen bibliotecas libres y multiplataformas, como por ejemplo **GTK** o **QT**. Sin embargo, dado que ya existen **tecnologías abiertas** que sirven para presentar la información (html, css y javascript), ¿Por qué no usarlas para hacer los interfaces gráficos de las aplicaciones? Así no es necesario aprender ninguna biblioteca particular para un sistema operativo
+
+## Algunas aplicaciones hechas con Electron
+
+Aunque nunca hayas usado Electron, en realidad sí que has utilizado aplicación que están hechas con Electron
+
+* **Visual code**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-02.png)
+
+
+
+
 
 TODO
 

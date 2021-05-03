@@ -347,7 +347,7 @@ En este **pantallazo** se muestra toda la sesión de pruebas:
 Ahora implementaremos nuestros **propios clientes** y **servidores de websockets** para familiarzarnos con la **API**. Utilizaremos el paquete [websocket](https://www.npmjs.com/package/websocket). Lo primero que hacemos es **instalarlo**:
 
 ```
-npm i websockets
+npm i websocket
 ```
 
 También utilizaremos el paquete [colors](https://www.npmjs.com/package/colors) para darle un poquito de color a la vida. Recuerda que se instala así:

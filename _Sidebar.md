@@ -41,12 +41,13 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 3: Websockets
 * [L9: Chat](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1) 
-* L10: (11-Mayo)
+* L10: Chat. (4-Mayo)
 
 ### Practica 4: Electron
 
-* L11: (17-Mayo)
-* L12: (18-Mayo)
+* L11: (11-Mayo)
+* L12: (17-Mayo)
+* L13: Laboratorio/Tutorias (18-Mayo)
 
 ## Examenes
 

@@ -2,7 +2,7 @@
 
 # Sesión 10: Electron
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 04-Mayo-2021 
+* **Fecha**: Lunes, 10-Mayo-2021 
 * **Objetivos de la sesión**:
   * TODO
 
@@ -17,6 +17,12 @@
 
 ## Introducción
 
+[Eletron](https://www.electronjs.org/) es un paquete para **node.js** que te permite cerar **aplicaciones de escritorio** con **interfaces gráficas** usando las **tecnologías web**: HTML, Javascript y CSS. Las aplicaciones creadas son **multiplataforma**: Linux, macOS y Windows
+
+
+
+
+TODO
 
 Electron is a framework that enables you to create desktop applications with JavaScript, HTML, and CSS. These applications can then be packaged to run directly on macOS, Windows, or Linux, or distributed via the Mac App Store or the Microsoft Store.
 

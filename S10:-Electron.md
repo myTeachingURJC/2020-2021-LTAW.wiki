@@ -55,17 +55,19 @@ Electrón se basa en tres elementos fundamentales:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-01.svg)
 
+En las aplicaciones de Electron tenemos dos tipos de procesos: 
+
+* El **proceso principal**: *main.js*. Es el que toma el control al arrancar la aplicación y lanza los navegadores. Gestiona los procesos renderizadores
+* El **proceso de renderizado** gestiona sólo su página web (y no tiene visibilidad del resto de elementos)
+ue es el que lanza las GUIs como páginas webs en los "navegadores", y los procesos de renderizado (render.js), uno por cada ventana
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-02.svg)
+
+Electron incluye los **módulos ipcMain** e **ipcRenderer** para la **comunicación** entre ambos **procesos**. Cuando desde el **proceso principal** se quiere pintar algo en la **interfaz gráfica** se envía la información al **proceso de renderizado**
+
 TODO
 
 https://www.electronjs.org/docs/tutorial/quick-start#application-architecture
-
-Electron consists of three main pillars:
-
-    Chromium for displaying web content.
-    Node.js for working with the local filesystem and the operating system.
-    Custom APIs for working with often-needed OS native functions.
-
-Developing an application with Electron is like building a Node.js app with a web interface or building web pages with seamless Node.js integration
 
 
 

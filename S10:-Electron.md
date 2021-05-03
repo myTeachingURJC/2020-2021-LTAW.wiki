@@ -26,7 +26,7 @@ Típicamente para crear **aplicaciones gráficas de escritorio** debes utilizar 
 
 ## Algunas aplicaciones hechas con Electron
 
-Aunque nunca hayas usado Electron, en realidad sí que has utilizado aplicación que están hechas con Electron
+Aunque nunca hayas usado Electron, en realidad sí que has utilizado **aplicaciones** que están hechas con **Electron**
 
 * **Visual code**
 

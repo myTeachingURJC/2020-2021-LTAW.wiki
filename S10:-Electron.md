@@ -41,7 +41,7 @@ Aunque nunca hayas usado Electron, en realidad sí que has utilizado **aplicacio
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-04.png)
 
-* En la [esta página de Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-05.png) hay muchas más...
+* En [esta página de Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-05.png) hay muchas más...
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-05.png)
 

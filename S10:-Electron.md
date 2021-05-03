@@ -44,11 +44,9 @@ Aunque nunca hayas usado Electron, en realidad sí que has utilizado **aplicacio
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-05.png)
 
+## Arquitectura
+
 TODO
-
-Electron is a framework that enables you to create desktop applications with JavaScript, HTML, and CSS. These applications can then be packaged to run directly on macOS, Windows, or Linux, or distributed via the Mac App Store or the Microsoft Store.
-
-Typically, you create a desktop application for an operating system (OS) using each operating system's specific native application frameworks. Electron makes it possible to write your application once using technologies that you already know.
 
 https://www.electronjs.org/docs/tutorial/quick-start#application-architecture
 

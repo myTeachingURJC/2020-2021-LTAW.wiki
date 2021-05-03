@@ -18,7 +18,7 @@
 
 ## Introducción
 
-[Eletron](https://www.electronjs.org/) es un paquete para **node.js** que te permite crear **aplicaciones de escritorio** con **interfaces gráficas** usando las **tecnologías web**: HTML, Javascript y CSS. Las aplicaciones creadas son **multiplataforma**: Linux, macOS y Windows
+[Electron](https://www.electronjs.org/) es un paquete para **node.js** que te permite crear **aplicaciones de escritorio** con **interfaces gráficas** usando las **tecnologías web**: HTML, Javascript y CSS. Las aplicaciones creadas son **multiplataforma**: Linux, macOS y Windows
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-01.png)
 

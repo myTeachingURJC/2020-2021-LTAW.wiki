@@ -21,6 +21,7 @@
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/Intro-01.png)
 
+Típicamente para crear aplicaciones de escritorio debes utilizar los entornos nativos de cada sistema operativo. En el caso de Linux existen bibliotecas libres y multiplataformas, como por ejemplo GTK o QT
 
 TODO
 

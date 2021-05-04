@@ -207,6 +207,14 @@ Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra prime
 
 ### Desactivando el menú por defecto
 
+El **menú por defecto** que sale lo podemos **eliminar** llamando al método [setMenuBarVisibility()](https://www.electronjs.org/docs/api/browser-window#winsetmenubarvisibilityvisible-windows-linux) del objeto `win`
+
+(Código)  
+
+(Pantallazo-1)  
+
+(Pantallazo-2)  
+
 TODO
 
 

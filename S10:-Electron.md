@@ -68,6 +68,28 @@ Electron incluye los **módulos ipcMain** e **ipcRenderer** para la **comunicaci
 
 ##  Creando una aplicación Electron desde cero
 
+Vamos a ir **paso a paso** construyendo nuestra **primera aplicación electron**, que simplemente tendrá un **botón** que al apretarlo imprimirá un texto en la pantalla
+
+### Fichero package.json inicial
+
+Creamos un **directorio de trabajo** y él comenzamos escribiendo el fichero `package.json` inicial, donde ponemos el **nombre** de nuestra APP, la **descripción**, la **versión**, el nombre del **fichero principal** y el comando que se debe ejecutar para arrancarla al ejecutar `npm start`
+
+* **Fichero**: `package.json`
+
+```json
+{
+    "name": "mi-electron-app",
+    "description": "Estas es mi primera aplicación de escritorio en Electron",
+    "version": "0.1.0",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron ."
+    }
+}
+```
+
+
+
 TODO
 
 https://www.electronjs.org/docs/tutorial/quick-start#application-architecture

@@ -124,6 +124,22 @@ Npm ha añadido el objeto `"dependencies"` a nuestro package.json de configuraci
 
 ### Fichero principal. Versión 1
 
+Ahora creamos el fichero principal: main.js, que es el que contiene el código javascript que se ejecutará. Empezamos con el programa mínimo: cargamos el módulo `electron` e imprimimos un mensaje en la consola
+
+* **Fichero**: main.js (versión 1)
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+```
+
+Lo ejecutamos desde el terminal con el comando `npm start`:
+
+(pantallazo)
+
+
 
 
 TODO

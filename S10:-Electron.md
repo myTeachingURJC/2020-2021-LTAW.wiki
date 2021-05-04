@@ -122,6 +122,8 @@ Al realizar la instalación, npm **automáticamente** incluirá la versión de E
 ```
 Npm ha añadido el objeto `"dependencies"` a nuestro package.json de configuración. También se habrá creado el fichero `package-lock.json` que contiene información sobre los paquetes instalados. Esta información NO es para los humanos
 
+La cadena usada para indicar la vesión es: "^12.0.6". Significa que serían válidas cualquier versión de electron iguales o superiores a la `12.0.6`, pero INFERIORES a la `13.0.0`. Puedes encontrar **más información** sobre la **semántica de los números de versión** en [este enlace](https://docs.npmjs.com/cli/v6/using-npm/semver)
+
 ### Fichero principal. Versión 1
 
 Ahora creamos el fichero principal: main.js, que es el que contiene el código javascript que se ejecutará. Empezamos con el programa mínimo: cargamos el módulo `electron` e imprimimos un mensaje en la consola
@@ -137,7 +139,9 @@ console.log("Arrancando electron...");
 
 Lo ejecutamos desde el terminal con el comando `npm start`:
 
-(pantallazo)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-04.png)
+
+En la consola nos aparece el mensaje `Arrancando electron...` y el programa no termina. El **control lo tiene electron**, y para que termine hay que llamar a las funciones de su API. En esta primer versión lo interrumpimos pulsando `ctrl-c` desde la consola
 
 
 

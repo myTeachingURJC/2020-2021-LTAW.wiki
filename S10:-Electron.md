@@ -98,6 +98,28 @@ Electron es un **paquete de Node**, que se instala como cualquier otro paquete u
 npn i electron
 ```
 
+Se nos instalará la **última versión de electron**, que en el momento de hacer esta documentación es la **12.0.6**. Como este mundo avanza muy rápido, en poco tiempo ya habrá otra versión más actualizada
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-03.png)
+
+Al realizar la instalación, npm automáticamente incluirá la versión de Electron usada en el fichero **package.json**. Si lo observamos ahora tiene esta pinta:
+
+```json
+{
+    "name": "mi-electron-app",
+    "description": "Estas es mi primera aplicación de escritorio en Electron",
+    "version": "0.1.0",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron ."
+    },
+    "dependencies": {
+        "electron": "^12.0.6"
+    }
+}
+```
+Npm ha añadido el objeto `"dependencies"` a nuestro package.json de configuración. También se habrá creado el fichero `package-lock.json` que contiene información sobre los paquetes instalados. Esta información NO es para los humanos
+
 
 
 TODO

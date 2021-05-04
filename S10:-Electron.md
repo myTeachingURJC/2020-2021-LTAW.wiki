@@ -88,6 +88,15 @@ Creamos un **directorio de trabajo** y él comenzamos escribiendo el fichero `pa
     }
 }
 ```
+Hasta ahora no lo habíamos hecho, pero en **todas las aplicaciones** hechas con **Node** (con o sin electron) debemos crear primero el `package.json` con la información de nuestra aplicación
+
+### Instalando Electron
+
+Electron es un **paquete de Node**, que se instala como cualquier otro paquete usando `npm`
+
+```
+npn i electron
+```
 
 
 

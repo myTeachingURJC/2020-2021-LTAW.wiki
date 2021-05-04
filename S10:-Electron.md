@@ -204,6 +204,7 @@ Esto crea una **ventana** en blanco, ya que todavía **no hemos añadido nada**.
 
 Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!**
 
+### Desactivando el menú por defecto
 
 TODO
 

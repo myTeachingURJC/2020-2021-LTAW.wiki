@@ -15,6 +15,7 @@
   * [Fichero package.json inicial](#fichero-packagejson-inicial)  
   * [Instalando electron](#instalando-electron)  
   * [Fichero principal. Versión 1](#fichero-principal-versi%C3%B3n-1)  
+  * [Módulo App: Añadiendo el evento ready](#m%C3%B3dulo-app-a%C3%B1adiendo-el-evento-ready)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

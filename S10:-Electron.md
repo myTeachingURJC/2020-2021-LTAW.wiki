@@ -17,6 +17,7 @@
   * [Fichero principal. Versión 1](#fichero-principal-versi%C3%B3n-1)  
   * [Módulo App: Añadiendo el evento ready](#m%C3%B3dulo-app-a%C3%B1adiendo-el-evento-ready)  
   * [Creando la ventana principal](#creando-la-ventana-principal)  
+  * [Desactivando el menú por defecto](#desactivando-el-men%C3%BA-por-defecto)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

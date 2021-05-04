@@ -143,12 +143,14 @@ Lo ejecutamos desde el terminal con el comando `npm start`:
 
 En la consola nos aparece el mensaje `Arrancando electron...` y el programa no termina. El **control lo tiene electron**, y para que termine hay que llamar a las funciones de su API. En esta primer versión lo interrumpimos pulsando `ctrl-c` desde la consola
 
+### Módulo App. Añadiendo el evento ready
 
-
+Api de Electron: 
+https://www.electronjs.org/docs/api
 
 TODO
 
-https://www.electronjs.org/docs/tutorial/quick-start#application-architecture
+
 
 
 
@@ -170,5 +172,6 @@ TODO
 
 # Enlaces
 
+* [Arquitectura de electron](https://www.electronjs.org/docs/tutorial/quick-start#application-architecture (Inglés)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

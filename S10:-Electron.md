@@ -167,6 +167,10 @@ Lo **ejecutamos**. Esto es lo que vemos en la **consola**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-05.png)
 
+Efectivamente vemos la **traza de Ready**. ¡Nuestro código ya tiene el control! 😀️
+
+### Creando la ventana principal
+
 
 TODO
 

@@ -14,6 +14,7 @@
 * [Creando una aplicación electron desde cero](#creando-una-aplicaci%C3%B3n-electron-desde-cero)  
   * [Fichero package.json inicial](#fichero-packagejson-inicial)  
   * [Instalando electron](#instalando-electron)  
+  * [Fichero principal. Versión 1](#fichero-principal-versi%C3%B3n-1)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

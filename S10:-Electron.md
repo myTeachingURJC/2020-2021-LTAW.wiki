@@ -13,6 +13,7 @@
 * [Arquitectura](#arquitectura)  
 * [Creando una aplicación electron desde cero](#creando-una-aplicaci%C3%B3n-electron-desde-cero)  
   * [Fichero package.json inicial](#fichero-packagejson-inicial)  
+  * [Instalando electron](#instalando-electron)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

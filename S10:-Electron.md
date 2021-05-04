@@ -172,13 +172,35 @@ Efectivamente vemos la **traza de Ready**. ¡Nuestro código ya tiene el control
 
 ### Creando la ventana principal
 
-La **ventana principal** de nuestra aplicación se crea llamando al método **electron.BrowserWindow()**, al que se le pasa como **parámetro** un **objeto** donde se definen las **propiedades de la ventana**. Nosotros le pasaremos los atributos **width** y **height** para establecer el **tamaño a 600x200**
+La **ventana principal** de nuestra aplicación se crea llamando al método [electron.BrowserWindow()](https://www.electronjs.org/docs/api/browser-window#class-browserwindow), al que se le pasa como **parámetro** un **objeto** donde se definen las **propiedades de la ventana**. Nosotros le pasaremos los atributos **width** y **height** para establecer el **tamaño a 600x200**
 
-(Código)  
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
 
-La **ventana** que se nos crea está en **blanco**, porque todavía **no hemos añadido nada**. Nos aparecerá en su parte superior el **menú por defecto**, que tiene las opciones de **File**, **Edit**, **View**, **Window** y **Help**
+console.log("Arrancando electron...");
 
-(Pantallazo)
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,  //-- Anchura 
+        height: 400  //-- Altura
+    });
+
+});
+```
+
+Esto crea una **ventana** en blanco, ya que todavía **no hemos añadido nada**. Nos aparecerá en su parte superior el **menú por defecto**, que tiene las opciones de **File**, **Edit**, **View**, **Window** y **Help**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-06.png)
 
 Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!**
 

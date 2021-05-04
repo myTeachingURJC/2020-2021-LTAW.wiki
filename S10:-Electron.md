@@ -146,8 +146,27 @@ En la consola nos aparece el mensaje `Arrancando electron...` y el programa no t
 
 ### Módulo App. Añadiendo el evento ready
 
-Api de Electron: 
-https://www.electronjs.org/docs/api
+En el módulo [electron.app](https://www.electronjs.org/docs/api/app) se encuentran todos los **eventos** para el control de la aplicación. Se usan desde el **proceso principal**. El evento `ready` nos indica que los módulos de electron se han cargado, y que está listo para ejecutar el proceso principal
+
+Ampliamos nuestro código (versión 2) con los siguiente. Todavía no hacemos nada. Simplemente se pone una traza para comprobar que ha llegado el evento `ready`
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', ()=>{
+    console.log("Evento Ready!")
+});
+```
+
+Lo **ejecutamos**. Esto es lo que vemos en la **consola**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-05.png)
+
 
 TODO
 
@@ -173,6 +192,7 @@ TODO
 
 # Enlaces
 
+* [API de electron](https://www.electronjs.org/docs/api)
 * [Arquitectura de electron](https://www.electronjs.org/docs/tutorial/quick-start#application-architecture (Inglés)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

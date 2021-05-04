@@ -121,6 +121,8 @@ Al realizar la instalación, npm **automáticamente** incluirá la versión de E
 ```
 Npm ha añadido el objeto `"dependencies"` a nuestro package.json de configuración. También se habrá creado el fichero `package-lock.json` que contiene información sobre los paquetes instalados. Esta información NO es para los humanos
 
+### Fichero principal. Versión 1
+
 
 
 TODO

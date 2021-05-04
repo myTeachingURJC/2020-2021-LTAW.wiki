@@ -12,6 +12,7 @@
 * [Algunas aplicaciones hechas con Electron](#algunas-aplicaciones-hechas-con-electron)  
 * [Arquitectura](#arquitectura)  
 * [Creando una aplicación electron desde cero](#creando-una-aplicaci%C3%B3n-electron-desde-cero)  
+  * [Fichero package.json inicial](#fichero-packagejson-inicial)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

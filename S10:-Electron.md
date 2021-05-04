@@ -102,7 +102,7 @@ Se nos instalará la **última versión de electron**, que en el momento de hace
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-03.png)
 
-Al realizar la instalación, npm automáticamente incluirá la versión de Electron usada en el fichero **package.json**. Si lo observamos ahora tiene esta pinta:
+Al realizar la instalación, npm **automáticamente** incluirá la versión de Electron usada en el fichero **package.json**. Si lo observamos ahora tiene esta pinta:
 
 ```json
 {

@@ -356,7 +356,9 @@ electron.app.on('ready', () => {
 
 ```
 
+Al lanzar la aplicación con `npm start` nos aparece una ventana con este contenido
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-10.png)
 
 TODO
 

@@ -1045,7 +1045,85 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Empaquetando la aplicación Electron
 
+Una de las ventajas de Electron es que nos permite crear ficheros ejecutables para las diferentes plataformas (Linux, Mac, Windows) de manera sencilla. Para ello vamos a utilizar el paquete [electron-builder](https://www.electron.build/)
+
+Lo primero que hacemos es completar el fichero `package.json` añadiendo más información. En la primera parte están los datos de la aplicación: nombre, autor, descripción,... En el apartado `"scripts"` hay que añadir tres nuevos, que son los necesarios para ejecutar electron-builder y generar el paquete.  
+
+En este ejemplo empaquetaremos la aplicción para Linux, generando un fichero en formato [appimage](https://appimage.org/). En la página de electron-builder hay información para hacer el empaquetado en el resto de plataformas.
+
+Este es el nuevo fichero **package.json**:
+
+```json
+{
+    "name": "mi-electron-app",
+    "description": "Estas es mi primera aplicación de escritorio en Electron",
+    "version": "0.1.0",
+    "main": "main.js",
+    "author": {
+        "name": "Obijuan"
+    },
+    "homepage": "",
+    "license": "LGPL",
+    "scripts": {
+        "start": "electron .",
+        "pack": "electron-builder --dir",
+        "dist": "electron-builder",
+        "postinstall": "electron-builder install-app-deps"
+    },
+    "build": {
+        "appId": "mi-electron-app-1-id",
+        "linux": {
+            "target": [
+                "AppImage"
+            ],
+            "category": "Utility"
+        }
+    },
+    "devDependencies": {
+        "electron": "^12.0.6"
+    }
+}
+```
+
+El siguiente paso es instalar `electron-builder` utilizando este comando:
+
+```
+npm i electron-builder --save-dev  
+```
+Al hacerlo, veremos que nos ha metido una entrada nueva en `devDependencies` en el package.json:
+
+```
+"devDependencies": {
+        "electron": "^12.0.6",
+        "electron-builder": "^22.11.1"
+}
+```
+
+Para hacer el empaquetado sólo hay que ejecutar el siguiente **comando**:
+
+```
+npm run dist
+```
+
+En la consola aparerán estos mensajes:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-21.png)
+
+El **empaquetador** ha creado un nuevo directorio: `dist`. En él encontraremos el fichero `mi-electron-app-0.1.0.AppImage` que contiene nuestra aplicación lista para ser ejecuta en cualquier Linux!
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-22.png)
+
+Para probarlo sólo es necesario darle **permisos de ejecución** y listo! Lo podemos ejecutar directamente desde el navegador de ficheros, o desde la consola
+
+
+
+
+
+
 TODO
+
+
+
 
 
 # Autor

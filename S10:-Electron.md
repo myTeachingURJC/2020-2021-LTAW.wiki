@@ -543,7 +543,7 @@ En esta **animación** lo vemos en funcionamiento
 
 **¡Nuestra primera aplicación en Electron funciona!!**
 
-
+## Acceso al sistema desde las aplicaciones Electron
 
 TODO
 

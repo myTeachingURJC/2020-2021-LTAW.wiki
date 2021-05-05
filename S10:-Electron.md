@@ -537,10 +537,11 @@ En la **consola del navegador** veremos los mensajes mostrados por el proceso **
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-15.png)
 
-TODO
+En esta **animación** lo vemos en funcionamiento
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-16.gif)
 
-
+**¡Nuestra primera aplicación en Electron funciona!!**
 
 
 

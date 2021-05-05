@@ -296,6 +296,8 @@ Al arrancar la app vemos la página de la escuela. El **título** de la ventana 
 
 En vez de cargar una URL externa podemos abrir un **fichero html local**, con nuestra **interfaz gráfica** de la aplicación
 
+https://www.electronjs.org/docs/api/browser-window#winloadfilefilepath-options
+
 TODO
 
 

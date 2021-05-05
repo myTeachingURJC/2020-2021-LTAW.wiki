@@ -924,6 +924,12 @@ Al **ejecutarlo** vemos en **rojo** el mensaje que ha enviado el proceso main al
 
 #### Paso de mensajes del proceso de renderizado al principal
 
+El **proceso de renderizado** envía mensajes al proceso principal a través del método `electron.ipcRenderer.invoke()`. Y en el **proceso principal** se utiliza el método `electron.ipcMain.handle()` para estar a la **escucha** del evento y **ejecutar** la función de retrollamada asociada
+
+Como ejemplo haremos que cada vez que se apriete el **botón de Test** de la interfaz gráfica, se le envíe la notificación `test` al proceso principal y este simplemente escriba una cadena en la **consola**
+
+* **
+
 TODO
 
 * Ejemplo de comunicación entre procesos... main y renderer.....

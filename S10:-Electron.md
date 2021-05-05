@@ -482,7 +482,51 @@ Por último añadimos **código javascript** asociado la **página web de interf
 * Fichero **index.js**
 
 ```js
+console.log("Hola desde el proceso de la web...");
 
+//-- Obtener elementos de la interfaz
+const btn_test = document.getElementById("btn_test");
+const display = document.getElementById("display");
+
+btn_test.onclick = () => {
+    display.innerHTML += "TEST! ";
+    console.log("Botón apretado!");
+}
+```
+
+En el fichero HTML añadimos la línea para cargar el script **index.js**:
+
+* **Fichero:** index.html (versión 8)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Permitir sólo scripts y ficheros de la máquina local -->
+    <!-- Con esto se elimina el aviso de seguridad: Insecure Content-Security-Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+
+    <!-- Hoja de estilo de la interfaz -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Cargar el proceso asociado a esta página -->
+    <script src="index.js" defer></script>
+
+    <title>Mi APP (version 8)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+    <img src="logo-urjc.png" alt="Logo-URJC" width=150px>
+    <p>   <input type="button" value="Test" id="btn_test"> </p>
+
+   <p>Display:</p>
+    <p id="display"></p>
+</body>
+</html>
 ```
 
 TODO

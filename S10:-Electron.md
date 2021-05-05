@@ -1036,14 +1036,16 @@ electron.ipcMain.handle('test', (event, msg) => {
 
 Al **ejecutarlo** y darle al **botón de Test** vemos que en la **consola** aparecen los **mensajes** recibiso del proceso de renderizado
 
-
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-20.png)
 
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-21.gif)
+
+## Empaquetando la aplicación Electron
 
 TODO
 
-* Ejemplo de comunicación entre procesos... main y renderer.....
-* Empaquetado para linux... Appimage...
 
 # Autor
 

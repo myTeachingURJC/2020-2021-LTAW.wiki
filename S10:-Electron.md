@@ -733,11 +733,66 @@ Y ahora al **ejecutar la aplicación** YA SI que vemos la **información del sis
 
 ### Comunicación entre el proceso principal y el de renderizado de la interfaz gráfica
 
+Los **procesos principal** y de **renderizado** se pueden comunicar utilizando los módulos `electron.ipcMain` y `electron.ipcRenderer`. Esta comunicación se basa en el **intercambio de mensajes asíncronos**, igual que en la biblioteca **sokets.io** que ya conocemos. El **emisor** envía un **mensaje** al **receptor** utilizando el método `send(nombre-evento, mensaje)` al que se le pasa como argumentos primero el **nombre** del evento (definido por nosotros) y luego la cadena con el **mensaje a mandar**
 
+El **receptor** se pone a la escucha del evento indicado, usando una función de retrollamada. Al llegar el mensaje se ejecuta esa función
+
+La forma de realizarlo **varía** según que esta comunicación sea desde el proceso princial al de renderizado o vice-versa. Esto es debido a que sólo hay un proceso principal, pero puede haber muchos de renderizado (cada uno asociado a su ventana gráfica)
+
+Mediante este **mecanismo** se puede lograr que el **proceso de renderizado** NO tenga que acceder al Sistema, sino que le **pida la información sensible al proceso main**. Esto hará que **la aplicación** sea **más segura**. No obstante, por facilidad de los ejemplos, se seguirá dando permisos al proceso de renderizado
+
+#### Paso de mensajes del proceso principal al de renderizado
+
+Como ejemplo modificaremos nuestra aplicación para que el **proceso principal** le envíe al de renderizado un **mensaje** asociado al evento `print` (el nombre del evento lo definimos nosotros. Podemos poner cualquiera). Al recibirlo, simplemente lo mostrará en la interfaz gráfica, en un párrafo nuevo creado para ello
+
+* **Fichero:** index.html (versión 10)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Permitir sólo scripts y ficheros de la máquina local -->
+    <!-- Con esto se elimina el aviso de seguridad: Insecure Content-Security-Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+
+    <!-- Hoja de estilo de la interfaz -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Cargar el proceso asociado a esta página -->
+    <script src="index.js" defer></script>
+
+    <title>Mi APP (version 10)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+    <img src="logo-urjc.png" alt="Logo-URJC" width=150px>
+
+    <hr>
+    <h2>Información:</h2>
+    <ul>
+        <li>Arquitectura: <span id="info1" class="blue"></span> </li>
+        <li>Plataforma: <span id="info2" class="blue"></span></li>
+        <li>Diretorio: <span id="info3" class="blue"></span></li>
+    </ul>
+
+    <hr>
+    <p>Mensajes enviados desde el proceso main:</p>
+    <p>Print:  <span id='print' class="red"></span> </p>
+    <p>   <input type="button" value="Test" id="btn_test"> </p>
+   <p>Display:</p>
+    <p id="display"></p>
+</body>
+</html>
+```
 
 TODO
 
 * Ejemplo de comunicación entre procesos... main y renderer.....
+* Empaquetado para linux... Appimage...
 
 # Autor
 

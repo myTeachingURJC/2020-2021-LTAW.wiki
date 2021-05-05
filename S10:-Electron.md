@@ -1113,17 +1113,9 @@ El **empaquetador** ha creado un nuevo directorio: `dist`. En él encontraremos 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-22.png)
 
-Para probarlo sólo es necesario darle **permisos de ejecución** y listo! Lo podemos ejecutar directamente desde el navegador de ficheros, o desde la consola
+Para probarlo sólo es necesario asegurarnos que tiene **permisos de ejecución** y listo! Lo podemos ejecutar directamente desde el navegador de ficheros, o desde la consola
 
-
-
-
-
-
-TODO
-
-
-
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-22.gif)
 
 
 # Autor

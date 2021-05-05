@@ -294,9 +294,69 @@ Al arrancar la app vemos la página de la escuela. El **título** de la ventana 
 
 ### Nuestra primera interfaz gráfica en HTML
 
-En vez de cargar una URL externa podemos abrir un **fichero html local**, con nuestra **interfaz gráfica** de la aplicación
+En vez de cargar una URL externa podemos abrir un **fichero html local**, con nuestra **interfaz gráfica** de la aplicación. Esto lo hacemos con el método [win.loadFile()](https://www.electronjs.org/docs/api/browser-window#winloadfilefilepath-options), que carga el fichero html que le pasemos como parámetro
 
-https://www.electronjs.org/docs/api/browser-window#winloadfilefilepath-options
+Creamos el fichero **index.html** con este contenido:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi APP (version 5)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+   <input type="button" value="Test" id="btn_test">
+    <p>Display</p>
+</body>
+</html>
+```
+
+y desde nuestro **proceso** main lo cargamos en la ventana principal
+
+* **Fichero main.js** (versión 5)
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,  //-- Anchura 
+        height: 400  //-- Altura
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar contenido web en la ventana
+  //-- La ventana es en realidad.... ¡un navegador!
+  //win.loadURL('https://www.urjc.es/etsit');
+
+  //-- Cargar interfaz gráfica en HTML
+  win.loadFile("index.html");
+
+});
+
+```
+
+
 
 TODO
 

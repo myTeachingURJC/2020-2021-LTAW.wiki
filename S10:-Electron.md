@@ -617,7 +617,7 @@ Primero lo probamos **SIN tener permisos de acceso**, para ver lo que ocurre. En
 </html>
 ```
 
-Este es el nuevo fichero de estilo:
+Este es el nuevo **fichero de estilo**:
 
 * **Fichero: style.css** (versión 9)
 

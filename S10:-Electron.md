@@ -28,6 +28,7 @@
   * [Comunicción entre el proceso princpal y el de renderizado de la interfaz gráfica](#comunicaci%C3%B3n-entre-el-proceso-principal-y-el-de-renderizado-de-la-interfaz-gr%C3%A1fica)  
     * [Pao de mensajes del proceso principal al de renderizado](#paso-de-mensajes-del-proceso-principal-al-de-renderizado)  
     * [Paso de mensajes del proceso de renderizado al principal](#paso-de-mensajes-del-proceso-de-renderizado-al-principal)  
+* [Empaquetando la aplicación Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron#empaquetando-la-aplicaci%C3%B3n-electron)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

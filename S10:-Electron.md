@@ -20,6 +20,7 @@
   * [Desactivando el menú por defecto](#desactivando-el-men%C3%BA-por-defecto)  
   * [Cargando contenido web en la ventana](#cargando-contenido-web-en-la-ventana)  
   * [Nuestra primera interfaz gráfica en HTML](#nuestra-primera-interfaz-gr%C3%A1fica-en-html)  
+  * [Activando la política de seguridad de contenido CSP](#activando-la-pol%C3%ADtica-de-seguridad-de-contenido-csp)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

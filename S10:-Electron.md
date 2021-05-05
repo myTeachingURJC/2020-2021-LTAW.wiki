@@ -363,6 +363,8 @@ Al lanzar la aplicación con `npm start` nos aparece una ventana con este conten
 
 El botón de **Test** no hace nada todavía, ya que no hemos añadido código javascript asociado a ese fichero HTML
 
+### Activando la política de seguridad de contenido (CSP)
+
 TODO
 
 

@@ -31,7 +31,6 @@
     * [Pao de mensajes del proceso principal al de renderizado](#paso-de-mensajes-del-proceso-principal-al-de-renderizado)  
     * [Paso de mensajes del proceso de renderizado al principal](#paso-de-mensajes-del-proceso-de-renderizado-al-principal)  
 * [Empaquetando la aplicación Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron#empaquetando-la-aplicaci%C3%B3n-electron)  
-* TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

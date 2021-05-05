@@ -639,6 +639,97 @@ h1 {
       padding: 10px;
   }
 ```
+Y este es el **proceso de renderización**
+
+* Fichero **index.js** (versión 9)
+
+```js
+console.log("Hola desde el proceso de la web...");
+
+//-- Obtener elementos de la interfaz
+const btn_test = document.getElementById("btn_test");
+const display = document.getElementById("display");
+const info1 = document.getElementById("info1");
+const info2 = document.getElementById("info2");
+const info3 = document.getElementById("info3");
+
+//-- Acceder a la API de node para obtener la info
+//-- Sólo es posible si nos han dado permisos desde
+//-- el proceso princpal
+info1.textContent = process.arch;
+info2.textContent = process.platform;
+info3.textContent = process.cwd();
+
+
+btn_test.onclick = () => {
+    display.innerHTML += "TEST! ";
+    console.log("Botón apretado!");
+}
+```
+
+Este proceso accede a la **información del sistema** y la inserta en los bloques `span`. PERO como no tiene permisos, se produce un error y la información NO se muestra:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-16.png)
+
+Si **abrimos la consola del navegador** veremos el **error** en rojo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-17.png)
+
+El error nos informa de que NO conoce ningún objeto llamado `process`
+
+```
+Uncaught ReferenceError: process is not defined
+```
+
+Para tener acceso **activamos los permisos** desde el **proceso principal**:
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,   //-- Anchura 
+        height: 600,  //-- Altura
+
+        //-- Permitir que la ventana tenga ACCESO AL SISTEMA
+        webPreferences: {
+          nodeIntegration: true,
+          contextIsolation: false
+        }
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar contenido web en la ventana
+  //-- La ventana es en realidad.... ¡un navegador!
+  //win.loadURL('https://www.urjc.es/etsit');
+
+  //-- Cargar interfaz gráfica en HTML
+  win.loadFile("index.html");
+
+});
+
+```
+
+Y ahora al **ejecutar la aplicación** YA SI que vemos la **información del sistema**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-18.png)
+
 
 
 

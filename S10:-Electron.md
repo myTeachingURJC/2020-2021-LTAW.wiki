@@ -353,12 +353,15 @@ electron.app.on('ready', () => {
   win.loadFile("index.html");
 
 });
-
 ```
 
 Al lanzar la aplicación con `npm start` nos aparece una ventana con este contenido
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-10.png)
+
+¡Nuestra primera interfaz gráfica en HTML funciona! 😀️
+
+El botón de **Test** no hace nada todavía, ya que no hemos añadido código javascript asociado a ese fichero HTML
 
 TODO
 

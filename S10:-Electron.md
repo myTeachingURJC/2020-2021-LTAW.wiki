@@ -252,6 +252,47 @@ Las **ventanas** que abrimos en Electron en realidad son... **¡Navegadores!** P
 
 En este ejemplo cargamos la página de la Escuela: `https://www.urjc.es/etsit`, utilizando el método [win.loadURL()](https://www.electronjs.org/docs/api/browser-window#winloadurlurl-options)
 
+* **Fichero**: main.js (versión 4)
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,  //-- Anchura 
+        height: 400  //-- Altura
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar contenido web en la ventana
+  //-- La ventana es en realidad.... ¡un navegador!
+  win.loadURL('https://www.urjc.es/etsit');
+
+});
+```
+
+Al arrancar la app vemos la página de la escuela. El **título** de la ventana se ha sustituido por el proporcionado por la página web
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-09.png)
+
+### Nuestra primera interfaz gráfica en HTML
+
 TODO
 
 

@@ -546,7 +546,12 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Acceso al sistema desde las aplicaciones de Electron
 
-El **proceso principal** de Electron (main.js) es una aplicación nativa de node.js, por lo que se tiene acceso a **TODOS** los recursos de la máquina, a través de las **bibliotecas** de Node**
+El **proceso principal** de Electron (main.js) es una aplicación nativa de node.js, por lo que se tiene acceso a **TODOS** los recursos de la máquina, a través de las **bibliotecas** de Node
+
+Sin embargo, desde los procesos asociados a las interfaces gráficas (los procesos de renderización) **NO HAY ACCESO** por defecto. Es es así **por razones de seguridad**. Hay dos enfoques para lograrlo (que se pueden combinar si se quiere):
+
+* **Dar permisos de acceso** al proceso que se ejecuta en la ventana
+* **Establecer canales de comunicación** entre el **proceso main** (que tiene privilegios) y el **proceso de renderizado** (que no los tiene) para que intercambien información
 
 
 

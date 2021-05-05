@@ -529,6 +529,14 @@ En el fichero HTML añadimos la línea para cargar el script **index.js**:
 </html>
 ```
 
+Al **arrancar** la aplicación y **apretar el botón** nos aparecerá el mensaje "TEST!" en el display
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-14.png)
+
+En la **consola del navegador** veremos los mensajes mostrados por el proceso **index.js**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-15.png)
+
 TODO
 
 

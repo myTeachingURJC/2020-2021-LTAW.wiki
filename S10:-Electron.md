@@ -730,6 +730,7 @@ Y ahora al **ejecutar la aplicación** YA SI que vemos la **información del sis
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-18.png)
 
+### Comunicación entre el proceso principal y el de renderizado de la interfaz gráfica
 
 
 

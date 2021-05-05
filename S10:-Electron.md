@@ -553,7 +553,7 @@ Sin embargo, desde los procesos asociados a las interfaces gráficas (los proces
 * **Dar permisos de acceso** al proceso que se ejecuta en la ventana
 * **Establecer canales de comunicación** entre el **proceso main** (que tiene privilegios) y el **proceso de renderizado** (que no los tiene) para que intercambien información
 
-
+### Proceso de renderización con permisos
 
 TODO
 

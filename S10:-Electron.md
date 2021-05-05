@@ -414,6 +414,12 @@ El fichero html nuevo nos queda como el siguiente:
 </html>
 ```
 
+Ahora al **abrir la consola** ya **NO** vemos el aviso anterior
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-12.png)
+
+### Añadiendo imágenes y estilo
+
 TODO
 
 

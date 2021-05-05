@@ -916,6 +916,10 @@ electron.ipcRenderer.on('print', (event, message) => {
   });
 ```
 
+Al **ejecutarlo** vemos en **rojo** el mensaje que ha enviado el proceso main al de renderizado
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-19.png)
+
 
 TODO
 

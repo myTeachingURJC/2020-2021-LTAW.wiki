@@ -474,6 +474,16 @@ Esto es lo que aparece ahora al **ejecutar** la aplicación:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-13.png)
 
+### Proceso de renderizado asociado a la interfaz
+
+Por último añadimos **código javascript** asociado la **página web de interfaz**. Es el **proceso de renderizado**. Comenzaremos con uno muy sencillo que simplemente muestra un mensaje de texto en el display al apretar el botón de Test. Además sacará un mensaje por la consola del navegador, para comprobar que todo está funcionando bien
+
+* Fichero **index.js**
+
+```js
+
+```
+
 TODO
 
 

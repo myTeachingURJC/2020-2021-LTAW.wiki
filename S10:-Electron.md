@@ -4,7 +4,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Lunes, 10-Mayo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender Electron
+  * Aprender a crear una aplicación Electron desde cero
+  * Aprender a empaquetar la app para Linux
 
 ## Contenido
 

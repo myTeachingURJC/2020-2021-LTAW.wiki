@@ -21,6 +21,7 @@
   * [Cargando contenido web en la ventana](#cargando-contenido-web-en-la-ventana)  
   * [Nuestra primera interfaz gráfica en HTML](#nuestra-primera-interfaz-gr%C3%A1fica-en-html)  
   * [Activando la política de seguridad de contenido CSP](#activando-la-pol%C3%ADtica-de-seguridad-de-contenido-csp)  
+  * [Añadiendo imágenes y estilo a la interfaz](#a%C3%B1adiendo-im%C3%A1genes-y-estilo-a-la-interfaz)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

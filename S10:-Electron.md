@@ -421,6 +421,59 @@ Ahora al **abrir la consola** ya **NO** vemos el aviso anterior
 
 ### Añadiendo imágenes y estilo a la interfaz
 
+La interfaz la definimos exactamente igual que cualquier página web. Como ejemplo vamos a añadir [esta imagen](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Ejemplos/Version-7/logo-urjc.png) y un archivo de **estilo**
+
+* **Fichero:** index.html (version 7)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Only scripts and files from the local machine are allowed -->
+    <!-- It removes the security Warning: Insecure Content-Security-Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Mi APP (version 7)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+    <img src="logo-urjc.png" alt="Logo-URJC" width=150px>
+    <p>   <input type="button" value="Test" id="btn_test"> </p>
+
+   <p>Display:</p>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+* **Fichero:** style.ccs
+
+```css
+h1 {
+    width: 93%;
+    padding: 20px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  #display {
+      border: 2px solid lightblue;
+      padding: 10px;
+  }
+
+```
+
+Esto es lo que aparece ahora al **ejecutar** la aplicación:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-13.png)
+
 TODO
 
 

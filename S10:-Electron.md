@@ -920,6 +920,7 @@ Al **ejecutarlo** vemos en **rojo** el mensaje que ha enviado el proceso main al
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-19.png)
 
+#### Paso de mensajes del proceso de renderizado al principal
 
 TODO
 

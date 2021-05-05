@@ -547,6 +547,9 @@ En esta **animación** lo vemos en funcionamiento
 
 TODO
 
+* Ejemplo de acceso al sistema. Por ejemplo para leer el directorio actual o información sobre la máquina... Hay que hablar sobre la exposición de la api de node en el proceso renderes
+* Ejemplo de comunicación entre procesos... main y renderer.....
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)

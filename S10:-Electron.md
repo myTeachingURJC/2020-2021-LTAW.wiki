@@ -365,6 +365,10 @@ El botón de **Test** no hace nada todavía, ya que no hemos añadido código ja
 
 ### Activando la política de seguridad de contenido (CSP)
 
+En esta asignatura no nos estamos preocupando demasiado por la securidad. Nos estamos centrando en aprender los mecanismos básicos que hay en los servidores. PERO la **seguridad es un tema muy importante**. Y sobre todo si hacemos aplicaciones con Electron, ya que al usar tecnología web se podría sufrir un ataque que haga que se ejecute código javascript malicioso, y acceder totalmente a nuestra máquina (no sólo al navegador)
+
+Si ejecutamos el ejemplo anterior (versión 5) y abrimos la **consola del navegador** dentro de las **herramientas del desarrollador**, veremos un **aviso de seguridad** (warning)
+
 TODO
 
 https://developer.mozilla.org/es/docs/Web/HTTP/CSP

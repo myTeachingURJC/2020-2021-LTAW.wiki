@@ -934,7 +934,111 @@ El **proceso de renderizado** envía mensajes al proceso principal a través del
 
 Como ejemplo haremos que cada vez que se apriete el **botón de Test** de la interfaz gráfica, se le envíe la notificación `test` al proceso principal y este simplemente escriba una cadena en la **consola**
 
-* **
+* **Fichero:** index.js (version 11)
+
+```js
+const electron = require('electron');
+
+console.log("Hola desde el proceso de la web...");
+
+//-- Obtener elementos de la interfaz
+const btn_test = document.getElementById("btn_test");
+const display = document.getElementById("display");
+const info1 = document.getElementById("info1");
+const info2 = document.getElementById("info2");
+const info3 = document.getElementById("info3");
+const print = document.getElementById("print");
+
+//-- Acceder a la API de node para obtener la info
+//-- Sólo es posible si nos han dado permisos desde
+//-- el proceso princpal
+info1.textContent = process.arch;
+info2.textContent = process.platform;
+info3.textContent = process.cwd();
+
+
+btn_test.onclick = () => {
+    display.innerHTML += "TEST! ";
+    console.log("Botón apretado!");
+
+    //-- Enviar mensaje al proceso principal
+    electron.ipcRenderer.invoke('test', "MENSAJE DE PRUEBA: Boton apretado");
+}
+
+//-- Mensaje recibido del proceso MAIN
+electron.ipcRenderer.on('print', (event, message) => {
+    console.log("Recibido: " + message);
+    print.textContent = message;
+  });
+```
+
+* **Fichero:** main.js (versión 11)
+
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
+
+console.log("Arrancando electron...");
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,   //-- Anchura 
+        height: 600,  //-- Altura
+
+        //-- Permitir que la ventana tenga ACCESO AL SISTEMA
+        webPreferences: {
+          nodeIntegration: true,
+          contextIsolation: false
+        }
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  //win.setMenuBarVisibility(false)
+
+  //-- Cargar contenido web en la ventana
+  //-- La ventana es en realidad.... ¡un navegador!
+  //win.loadURL('https://www.urjc.es/etsit');
+
+  //-- Cargar interfaz gráfica en HTML
+  win.loadFile("index.html");
+
+  //-- Esperar a que la página se cargue y se muestre
+  //-- y luego enviar el mensaje al proceso de renderizado para que 
+  //-- lo saque por la interfaz gráfica
+  win.on('ready-to-show', () => {
+    win.webContents.send('print', "MENSAJE ENVIADO DESDE PROCESO MAIN");
+  });
+
+  //-- Enviar un mensaje al proceso de renderizado para que lo saque
+  //-- por la interfaz gráfica
+  win.webContents.send('print', "MENSAJE ENVIADO DESDE PROCESO MAIN");
+
+});
+
+
+//-- Esperar a recibir los mensajes de botón apretado (Test) del proceso de 
+//-- renderizado. Al recibirlos se escribe una cadena en la consola
+electron.ipcMain.handle('test', (event, msg) => {
+  console.log("-> Mensaje: " + msg);
+});
+```
+
+Al **ejecutarlo** y darle al **botón de Test** vemos que en la **consola** aparecen los **mensajes** recibiso del proceso de renderizado
+
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-20.png)
+
 
 TODO
 

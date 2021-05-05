@@ -369,9 +369,53 @@ En esta asignatura no nos estamos preocupando demasiado por la securidad. Nos es
 
 Si ejecutamos el ejemplo anterior (versión 5) y abrimos la **consola del navegador** dentro de las **herramientas del desarrollador**, veremos un **aviso de seguridad** (warning)
 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-11.png)
+
+(NOTA: El contenido de la página se ve en fondo negro porque tengo activado el tema **dark** en Chrome)
+
+Esta es la cabecera del mensaje:
+
+```
+⚠️ Electron Security Warning (Insecure Content-Security-Policy)
+```
+
+Nos está avisando de que no hemos establecido ninguna [política de seguridad de contenidos](https://developer.mozilla.org/es/docs/Web/HTTP/CSP). Y por tanto se podría inyectar código malicioso en nuestra aplicación, si sufrimos un ataque
+
+Vamos a establecer la **política** de que el navegador sólo pueda mostrar y ejecutar **ficheros que estén en nuestra máquina**. Eso lo hacemos con la siguente **cabecera** en el fichero html:
+
+```html
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+```
+
+El fichero html nuevo nos queda como el siguiente:
+
+* **Fichero: index.html** (version 6)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Only scripts and files from the local machine are allowed -->
+    <!-- It removes the security Warning: Insecure Content-Security-Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+
+    <title>Mi APP (version 6)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+   <input type="button" value="Test" id="btn_test">
+    <p>Display</p>
+</body>
+</html>
+```
+
 TODO
 
-https://developer.mozilla.org/es/docs/Web/HTTP/CSP
+
 
 
 

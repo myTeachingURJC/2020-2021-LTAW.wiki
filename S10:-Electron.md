@@ -556,6 +556,24 @@ Sin embargo, desde los procesos asociados a las interfaces gráficas (los proces
 
 ### Proceso de renderización con permisos
 
+Para poder acceder a la **API de node** (y por tanto al Sistema) desde la **página web de la interfaz**, tenemos que establecer los valores de las propiedades `nodeIntegration` y `contextIsolation` del objeto `webPreferences` de la ventana. Esto se hace desde el proceso principal al crear la ventana con `electron.BrowserWindow()' 
+
+```js
+//-- Crear la ventana principal de nuestra aplicación
+  win = new electron.BrowserWindow({
+      //-- Dar valores a las propiedades: altura, anchura...
+      //-- .........
+     
+      //-- Permitir que la ventana tenga ACCESO AL SISTEMA
+      webPreferences: {
+        nodeIntegration: true,
+        contextIsolation: false
+      }
+  });
+```
+
+
+
 TODO
 
 * Ejemplo de acceso al sistema. Por ejemplo para leer el directorio actual o información sobre la máquina... Hay que hablar sobre la exposición de la api de node en el proceso renderes

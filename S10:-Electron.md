@@ -546,6 +546,10 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Acceso al sistema desde las aplicaciones de Electron
 
+El **proceso principal** de Electron (main.js) es una aplicación nativa de node.js, por lo que se tiene acceso a **TODOS** los recursos de la máquina, a través de las **bibliotecas** de Node**
+
+
+
 TODO
 
 * Ejemplo de acceso al sistema. Por ejemplo para leer el directorio actual o información sobre la máquina... Hay que hablar sobre la exposición de la api de node en el proceso renderes

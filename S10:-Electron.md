@@ -571,12 +571,79 @@ Para poder acceder a la **API de node** (y por tanto al Sistema) desde la **pág
       }
   });
 ```
+Como **ejemplo** vamos a ampliar nuestra aplicación de Electron desarrollada en los apartados anteriores para incluir **información del sistema**: Arquitectura, plataforma y directorio de trabajo. Esto se optiene a través de las propiedades y métodos de `process`, que está accesible en las aplicaciones node:  `process.arch`, `process.platform` y `process.cwd()`
+
+Primero lo probamos **SIN tener permisos de acceso**, para ver lo que ocurre. En la interfaz añadimos un lista con los elementos que queremos obtener del sistema. Esta información se situará en los bloques `span` identificados como `info1`, `info2` e `info3`. Estos bloques pertecenen todos a la clase `blue` a la que se le ha asociado el color azúl. De esta manera la información saldrá resaltada en azúl
+
+* **Fichero:** index.html (versión 9)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Permitir sólo scripts y ficheros de la máquina local -->
+    <!-- Con esto se elimina el aviso de seguridad: Insecure Content-Security-Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';" />
+
+    <!-- Hoja de estilo de la interfaz -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Cargar el proceso asociado a esta página -->
+    <script src="index.js" defer></script>
+
+    <title>Mi APP (version 9)</title>
+</head>
+<body>
+    <h1>INTERFAZ GRÁFICA</h1>
+    <img src="logo-urjc.png" alt="Logo-URJC" width=150px>
+
+    <hr>
+    <h2>Información:</h2>
+    <ul>
+        <li>Arquitectura: <span id="info1" class="blue"></span> </li>
+        <li>Plataforma: <span id="info2" class="blue"></span></li>
+        <li>Diretorio: <span id="info3" class="blue"></span></li>
+    </ul>
+
+    <hr>
+    <p>   <input type="button" value="Test" id="btn_test"> </p>
+   <p>Display:</p>
+    <p id="display"></p>
+</body>
+</html>
+```
+
+Este es el nuevo fichero de estilo:
+
+* **Fichero: style.css** (versión 9)
+
+```css
+h1 {
+    width: 93%;
+    padding: 20px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+.blue {
+    color: blue;
+}
+
+  #display {
+      border: 2px solid lightblue;
+      padding: 10px;
+  }
+```
 
 
 
 TODO
 
-* Ejemplo de acceso al sistema. Por ejemplo para leer el directorio actual o información sobre la máquina... Hay que hablar sobre la exposición de la api de node en el proceso renderes
 * Ejemplo de comunicación entre procesos... main y renderer.....
 
 # Autor

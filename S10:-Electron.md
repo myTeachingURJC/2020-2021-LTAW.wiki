@@ -1064,6 +1064,6 @@ TODO
 # Enlaces
 
 * [API de electron](https://www.electronjs.org/docs/api)
-* [Arquitectura de electron](https://www.electronjs.org/docs/tutorial/quick-start#application-architecture (Inglés)
+* [Arquitectura de electron](https://www.electronjs.org/docs/tutorial/quick-start#application-architecture) (Inglés)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

@@ -26,6 +26,7 @@
 * [Acceso al sistema desde las aplicaciones de Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron#acceso-al-sistema-desde-las-aplicaciones-de-electron)  
   * [Proceso de renderización con permisos](#proceso-de-renderizaci%C3%B3n-con-permisos)  
   * [Comunicción entre el proceso princpal y el de renderizado de la interfaz gráfica](#comunicaci%C3%B3n-entre-el-proceso-principal-y-el-de-renderizado-de-la-interfaz-gr%C3%A1fica)  
+    * [Pao de mensajes del proceso principal al de renderizado](#paso-de-mensajes-del-proceso-principal-al-de-renderizado)  
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)

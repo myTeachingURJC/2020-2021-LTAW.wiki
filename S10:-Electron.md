@@ -203,17 +203,49 @@ Esto crea una **ventana** en blanco, ya que todavía **no hemos añadido nada**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-06.png)
 
-Nuestra aplicación todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!**
+Todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!** 😀️
 
 ### Desactivando el menú por defecto
 
 El **menú por defecto** que sale lo podemos **eliminar** llamando al método [setMenuBarVisibility()](https://www.electronjs.org/docs/api/browser-window#winsetmenubarvisibilityvisible-windows-linux) del objeto `win`
 
-(Código)  
+```js
+//-- Cargar el módulo de electron
+const electron = require('electron');
 
-(Pantallazo-1)  
+console.log("Arrancando electron...");
 
-(Pantallazo-2)  
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,  //-- Anchura 
+        height: 400  //-- Altura
+    });
+
+  //-- En la parte superior se nos ha creado el menu
+  //-- por defecto
+  //-- Si lo queremos quitar, hay que añadir esta línea
+  win.setMenuBarVisibility(false)
+});
+```
+
+Ahora, al lanzar la aplicación nos aparecerá una **ventana en blanco**, de tamaño 600x400, sin ningún menú
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-07.png)
+
+Sin embargo, en los siguientes ejemplos dejaremos **activado el menú** porque utilizamos **las herramientas del desarrollador**, que se encuentran en la pestaña de **view**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S10/Images/electron-08.png)
+
+
 
 TODO
 

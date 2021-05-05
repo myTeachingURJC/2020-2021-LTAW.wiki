@@ -294,6 +294,8 @@ Al arrancar la app vemos la página de la escuela. El **título** de la ventana 
 
 ### Nuestra primera interfaz gráfica en HTML
 
+En vez de cargar una URL externa podemos abrir un **fichero html local**, con nuestra **interfaz gráfica** de la aplicación
+
 TODO
 
 

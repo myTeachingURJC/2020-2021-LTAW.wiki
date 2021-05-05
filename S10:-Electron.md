@@ -250,7 +250,7 @@ Sin embargo, en los siguientes ejemplos dejaremos **activado el menú** porque u
 
 Las **ventanas** que abrimos en Electron en realidad son... **¡Navegadores!** Por lo que en ellos metemos **contenido web** (html, css, javascript). Estas páginas web pueden ser **externas** (descargadas de una URL de internet) o bien **internas**: nuestras propias páginas locales
 
-En este ejemplo cargamos la página de la Escuela: `https://www.urjc.es/etsit`, utilizando el métido [win.loadURL()](https://www.electronjs.org/docs/api/browser-window#winloadurlurl-options)
+En este ejemplo cargamos la página de la Escuela: `https://www.urjc.es/etsit`, utilizando el método [win.loadURL()](https://www.electronjs.org/docs/api/browser-window#winloadurlurl-options)
 
 TODO
 

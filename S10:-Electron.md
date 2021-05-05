@@ -23,6 +23,7 @@
   * [Activando la política de seguridad de contenido CSP](#activando-la-pol%C3%ADtica-de-seguridad-de-contenido-csp)  
   * [Añadiendo imágenes y estilo a la interfaz](#a%C3%B1adiendo-im%C3%A1genes-y-estilo-a-la-interfaz)  
   * [Proceso de renderizado asociado a la interfaz](#proceso-de-renderizado-asociado-a-la-interfaz)  
+* [Acceso al sistema desde las aplicaciones de Electron](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron#acceso-al-sistema-desde-las-aplicaciones-de-electron)
 * TODO
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -543,7 +544,7 @@ En esta **animación** lo vemos en funcionamiento
 
 **¡Nuestra primera aplicación en Electron funciona!!**
 
-## Acceso al sistema desde las aplicaciones Electron
+## Acceso al sistema desde las aplicaciones de Electron
 
 TODO
 

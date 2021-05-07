@@ -55,6 +55,15 @@ Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L11/Images/intro-02.png)
 
+## Arquitectura
+
+La aplicación está dividida en **dos partes**. Por un lado está el **motor del servidor**, que se ejecutará como el **proceso principal** de Electron (main.js). Y es prácticamente igual que el que has hecho en la práctica 3, con la salvedad de que deberá lanzar una ventana con la GUI.  
+
+La otra parte es la **interfaz gráfica**, formada por una ventana con sus elementos html, css y javascript
+
+El **proceso principal** llevará la cuenta de los clientes que están conectados, y esta información se la enviará al **proceso de renderizado** para que la muestre en la interfaz gráfica. Lo mismo con los **mensajes recibidos de los usuarios**: El proceso main.js los envía al proceso de rendizado para sacarlos por la interfaz gráfica
+
+Cuando se apriete el botón de **Enviar mensaje de prueba** el proceso de renderizado se lo comunicará al proceso principal, que enviará los mensajes a los usuarios
 
 ## Actividades NO guiadas
 
@@ -62,6 +71,39 @@ Para desarrollar esta práctica se proponen los siguientes ejercicios:
 
 ### Ejercicio 1
  
+Prueba todas las versiones de la aplicación de prueba (versión 1 - versión 10) mostradas en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron). El objeto es que pruebes y aprendas cómo funciona Electron
+
+### Ejercicio 2
+
+Parte del **servidor de la práctica 3**. Añade el `package.json` y haz que arranque como una **aplicación de electron** (con npm start). Haz que se abra una ventana en blanco. Debería funcionar exactamente igual, pero con la diferencia de que aparece una ventana gráfica sin nada. La creación de la ventana estará dentro de la función de callback electron.app.on(), pero el resto del servidor NO
+
+```
+electron.app.on('ready', () => {
+  //-- Aquí se crea la ventana y se hace lo relacionado con la gui
+  //-- Pero el servidor no va aquí dentro, si no fuera, como en la práctica 3
+}
+```
+
+### Ejercicio 3
+
+Crea la interfaz mínima, y haz que se muestre la información del sistema en la ventana gráfica: vesión de node, de Chrome, la ip....
+
+Las vesiones las encontrarás en el atributo `process.versions`. Busca en la documentación de node cómo obtener las versiones pedidas  
+La dirección IP de tu máquina la obtienes con el paquete "ip", llamando al método `ip.address()`. Deberás instalar el paquete correspondiente e importarlo en tu aplicación
+
+Impleméntalo primero en el proceso pricipal, y muestra la información en la consola, para comprobar que funcione. Una vez que lo tengas controlado, piensa en cómo incluirlo en tu interfaz gráfica. Hay dos enfoques: uno es hacerlo directamente desde el proceso de renderizado. La otra es obtener la info en el proceso principal y comunicárselo al de renderizado mendiante mensajes
+
+### Ejercicio 4
+
+Implementa los mecanismos de comunicación entre proceso principal y proceso de renderizado, para que en la interfaz gráfica aparezcan el número de usuarios conectados y los mensajes de los clientes del chat
+
+### Ejercicio 5
+
+Implementa los mecanismos de comunicación para que el proceso de renderizado le comunique al proceso principal que se ha pulsado el botón de enviar un mensaje de test
+
+### Ejercicio 6
+
+Ya lo tienes todo listo. Haz los retoques finales e implementa las mejoras optativas si quieres subir nota
 
 ## Resumen de tareas a realizar
 

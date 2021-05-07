@@ -26,7 +26,7 @@ Para practicar con Electron vamos a convertir el **servidor de chat** de la prá
 
 El servidor tiene una **interfaz gráfica** donde nos muestra información los últimos mensajes que se han enviado, el número de usuarios conectados, etc...  Este es el aspecto de un prototipo de ejemplo:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L11/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L11/Images/intro-01.png)
 
 ## Práctica 4 (ESPECIFICACIONES)
 
@@ -50,6 +50,11 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 * Empaquetado de la app, para el sistema operativo que uses
 * Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada
 * Mostrar más información del sistema: arquitectura, máquina, directorios...
+
+Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un código QR:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L11/Images/intro-02.png)
+
 
 ## Actividades NO guiadas
 

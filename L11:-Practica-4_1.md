@@ -22,7 +22,9 @@
 
 ## Introducción
 
-TODO
+Para practicar con Electron vamos a convertir el **servidor de chat** de la práctica 3 en una **aplicación nativa**. El objetivo será que personas sin muchos conocimientos puedan descargarse esta app para sus plataformas, ejecutarla y ya tendrán el chat disponible para conectarse desde los dispositivos de su red privada: móviles, portátiles, tablets... y chatear entre ellos en su casa
+
+Imagen (TODO)
 
 ## Práctica 4 (ESPECIFICACIONES)
 TODO

@@ -81,9 +81,9 @@ Prueba todas las versiones de la aplicación de prueba (versión 1 - versión 10
 
 ### Ejercicio 2
 
-Parte del **servidor de la práctica 3**. Añade el `package.json` y haz que arranque como una **aplicación de electron** (con npm start). Haz que se abra una ventana en blanco. Debería funcionar exactamente igual, pero con la diferencia de que aparece una ventana gráfica sin nada. La creación de la ventana estará dentro de la función de callback electron.app.on(), pero el resto del servidor NO
+Parte del **servidor de la práctica 3**. Añade el `package.json` y haz que arranque como una **aplicación de electron** (con npm start). Haz que se abra una ventana en blanco. Debería funcionar exactamente igual, pero con la diferencia de que aparece una ventana gráfica sin nada. La creación de la ventana estará dentro de la función de callback `electron.app.on()`, pero el resto del servidor NO
 
-```
+```js
 electron.app.on('ready', () => {
   //-- Aquí se crea la ventana y se hace lo relacionado con la gui
   //-- Pero el servidor no va aquí dentro, si no fuera, como en la práctica 3

@@ -6,7 +6,7 @@
 * **Fecha**: Martes, 11 de Mayo de 2021
 * **Objetivos de la sesión**: 
   * Enunciado práctica 4
-  * TODO
+  * Practicar con Electron
 
 ## Contenido 
 

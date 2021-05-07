@@ -20,7 +20,6 @@
   * [Ejercicio 4](#ejercicio-4)
   * [Ejercicio 5](#ejercicio-5)
   * [Ejercicio 6](#ejercicio-6)
-
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)

@@ -113,12 +113,16 @@ Ya lo tienes todo listo. Haz los retoques finales e implementa las mejoras optat
 
 ## Resumen de tareas a realizar
 
-- [ ] 
+- [ ] Haz todos los ejemplos mostrados en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S10:-Electron)  
+- [ ] Haz los ejercicios 2 - 6 de esta sesión de prácticas
 
 ## Conclusiones
 
-TODO
+Con esta práctica ya tienes una visión del funcionamiento de Electron. Es una herramienta muy potente y muy útil
 
+**¡Esta es la última práctica de LTAW!** Espero que te haya resultado interesante el laboratorio y que hayas disfrutado aprendiendo los conoceptos y las herramientas mostradas 😀️
+
+Recuerda que toda la documentación que has usado permanecerá en **abierto** y accesible, para que en cualquier momento de tu carrera profesional la puedas consular. Y por supuesto para que te puedas renovar con los nuevos contenidos que iremos creando en los siguientes años. Yo me comprometo a dejarlo todo en abierto, siempre
 
 # Autores
 

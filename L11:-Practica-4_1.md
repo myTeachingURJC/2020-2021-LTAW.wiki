@@ -22,9 +22,9 @@
 
 ## Introducción
 
-Para practicar con Electron vamos a convertir el **servidor de chat** de la práctica 3 en una **aplicación nativa**. El objetivo será que personas sin muchos conocimientos puedan descargarse esta app para sus plataformas, ejecutarla y ya tendrán el chat disponible para conectarse desde los dispositivos de su red privada: móviles, portátiles, tablets... y chatear entre ellos en su casa
+Para **practicar con Electron** vamos a convertir el **servidor de chat** de la **práctica 3** en una **aplicación nativa**. El objetivo será que personas sin muchos conocimientos puedan descargarse esta app para sus plataformas, ejecutarla y ya tendrán el chat disponible para conectarse desde los dispositivos de su red privada: móviles, portátiles, tablets... y chatear entre ellos en su casa
 
-El servidor tiene una **interfaz gráfica** donde nos muestra información los últimos mensajes que se han enviado, el número de usuarios conectados, etc...  Este es el aspecto de un prototipo de ejemplo:
+El servidor tiene una **interfaz gráfica** donde nos muestra información: los últimos mensajes que se han enviado, el número de usuarios conectados, etc...  Este es el aspecto de un prototipo de ejemplo:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L11/Images/intro-01.png)
 

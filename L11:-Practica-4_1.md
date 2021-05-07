@@ -11,7 +11,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n)
-* [Práctica 4 (ESPECIFICACIONES)](#pr%C3%A1ctica-3-especificaciones)  
+* [Práctica 4 (ESPECIFICACIONES)](#pr%C3%A1ctica-4-especificaciones)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  

@@ -45,7 +45,7 @@ Prácticas y sesiones de laboratorio
 
 ### Practica 4: Electron
 
-* [L11: Home chat](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L11:-Practica-4_1)(11-Mayo)
+* [L11: Home chat](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L11:-Practica-4_1)
 * L12: Laboratorio puro. NO hay contenido nuevo (17-Mayo)
 * L13: Laboratorio/Tutorias. No hay contenido nuevo (18-Mayo)
 

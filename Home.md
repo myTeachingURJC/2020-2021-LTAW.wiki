@@ -43,7 +43,7 @@
 * [SANDRA BLEDA FERNANDEZ](https://github.com/sbleda) ([Repo](https://github.com/sbleda/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/sbleda/2020-2021-LTAW-Practicas/wiki))  
 * [JOSÉ MANUEL BONOKO BIJERI](https://github.com/JoseBonoko) ([Repo](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/JoseBonoko/2020-2021-LTAW-Practicas/wiki)))  
 * [NIEVES CANAS MARTIN](https://github.com/nievescanas) ([Repo](https://github.com/nievescanas/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nievescanas/2020-2021-LTAW-Practicas/wiki))  
-* [VICTOR CORREA RUIZ](https://github.com/victor4correa)  ([Repo](https://github.com/victor4correa/2020-2021-LTAW-Practicas))  
+* [VICTOR CORREA RUIZ](https://github.com/victor4correa)  ([Repo](https://github.com/victor4correa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/victor4correa/2020-2021-LTAW-Practicas/wiki)) 
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru) ([Repo](https://github.com/nachocru/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nachocru/2020-2021-LTAW-Practicas/wiki))  
 * [MARÍA DE LA OSA MARTÍNEZ](https://github.com/mdelaosa) ([Repo](https://github.com/mdelaosa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki))  
 * [ELENA MARIA DEL RIO GALERA](https://github.com/Elenadr) ([Repo](https://github.com/Elenadr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/wiki))  

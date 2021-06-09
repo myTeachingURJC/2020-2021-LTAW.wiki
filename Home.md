@@ -47,7 +47,7 @@
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru) ([Repo](https://github.com/nachocru/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nachocru/2020-2021-LTAW-Practicas/wiki))  
 * [MARÍA DE LA OSA MARTÍNEZ](https://github.com/mdelaosa) ([Repo](https://github.com/mdelaosa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki))  
 * [ELENA MARIA DEL RIO GALERA](https://github.com/Elenadr) ([Repo](https://github.com/Elenadr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/wiki))  
-* [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl) 
+* [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl) ([Repo](https://github.com/ediezbl/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/ediezbl/2020-2021-LTAW-Practicas/wiki))
 
 ------
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr) ([Repo](https://github.com/cvillarr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki))

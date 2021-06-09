@@ -58,13 +58,14 @@
 * [JORGE LUIS GRANDE GONZALEZ](https://github.com/jorgegragon) ([Repo](https://github.com/jorgegragon/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/jorgegragon/2020-2021-LTAW-Practicas/wiki))  
 * [JAVIER JIMENEZ RAMIRO](https://github.com/jjimenezr) ([Repo](https://github.com/jjimenezr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki))  
 * [LORENA LAGO JAIME](https://github.com/llago2017)  ([Repo](https://github.com/llago2017/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/llago2017/2020-2021-LTAW-Practicas/wiki))  
+* [LUCIA LEO GARCIA](https://github.com/lleo-32) ([Repo](https://github.com/lleo-32/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/lleo-32/2020-2021-LTAW-Practicas/wiki))  
+* [YOLANDA LILLO MATA](https://github.com/yolandalillo) ([Repo](https://github.com/yolandalillo/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/wiki))  
+* [ANDREA LOPEZ RECIO](https://github.com/andrealpezr) ([Repo](https://github.com/andrealpezr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki)) 
 ------
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr) ([Repo](https://github.com/cvillarr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki))
 * [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti) ([Repo](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas))  ([Wiki](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas/wiki))
 * [JONATHAN ALEXANDER TOCTAGUANO QUEZADA](https://github.com/tqjonathan) ([Repo](https://github.com/tqjonathan/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki)) 
-* [LUCIA LEO GARCIA](https://github.com/lleo-32) ([Repo](https://github.com/lleo-32/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/lleo-32/2020-2021-LTAW-Practicas/wiki))
 * [IVÁN MIGUEL MOLINERO](https://github.com/ivanmiguelmolinero) ([Repo](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/ivanmiguelmolinero/2020-2021-LTAW-Practicas/wiki))
-* [YOLANDA LILLO MATA](https://github.com/yolandalillo) ([Repo](https://github.com/yolandalillo/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/wiki))
 * [CRISTINA TABOADA MAYO](https://github.com/TinaTabo) ([Repo](https://github.com/TinaTabo/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/wiki))
 * [MANUEL SALCEDO ALONSO](https://github.com/SalcedoManuel) ([Repo](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki))
 * [JORGE PRADO FERNANDEZ](https://github.com/jprado1999)  ([Repo](https://github.com/jprado1999/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/jprado1999/2020-2021-LTAW-Practicas/wiki))
@@ -74,7 +75,6 @@
 * [RAUL MESONERO FERNANDEZ](https://github.com/RaulMesoneroFernandezz) ([Repo](https://github.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas/wiki/LTAW-20-21))
 -----
 * [EDUARDO JESUS ZEBALLOS CABALA](https://github.com/eduzc)  ([Repo](https://github.com/eduzc/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/eduzc/2020-2021-LTAW-Practicas/wiki)) 2021-marzo-15: No tiene el panel lateral
-* [ANDREA LOPEZ RECIO](https://github.com/andrealpezr) ([Repo](https://github.com/andrealpezr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki)) 2021-Marzo-15: Wiki con plantilla inicial
 * [ALFONSO MEJUTO GRACIA](https://github.com/Fonchi98) ([Repo](https://github.com/Fonchi98/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Fonchi98/2020-2021-LTAW-Practicas/wiki)) 2021-Marzo-15: Wiki en blanco
 
 

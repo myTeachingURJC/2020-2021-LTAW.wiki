@@ -47,8 +47,8 @@
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru) ([Repo](https://github.com/nachocru/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nachocru/2020-2021-LTAW-Practicas/wiki))  
 * [MARÍA DE LA OSA MARTÍNEZ](https://github.com/mdelaosa) ([Repo](https://github.com/mdelaosa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki))  
 * [ELENA MARIA DEL RIO GALERA](https://github.com/Elenadr) ([Repo](https://github.com/Elenadr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/wiki))  
-* [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl) ([Repo](https://github.com/ediezbl/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/ediezbl/2020-2021-LTAW-Practicas/wiki))
-
+* [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl) ([Repo](https://github.com/ediezbl/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/ediezbl/2020-2021-LTAW-Practicas/wiki))  
+* [ENRIQUE ESTEBARANZ REDONDO](https://github.com/EnriqueEstebaranz) ([Repo](https://github.com/EnriqueEstebaranz/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/EnriqueEstebaranz/2020-2021-LTAW-Practicas/wiki)) 
 ------
 * [CARMEN VILLAR ROMERO](https://github.com/cvillarr) ([Repo](https://github.com/cvillarr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki))
 * [JAIME MORALEDA GUTIERREZ](https://github.com/JaimeGuti) ([Repo](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas))  ([Wiki](https://github.com/JaimeGuti/2020-2021-LTAW-Practicas/wiki))
@@ -75,7 +75,6 @@
 * [ALEJANDRO FERNANDEZ PEREZ](https://github.com/a-fernandezp-2016) ([Repo](https://github.com/a-fernandezp-2016/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/a-fernandezp-2016/2020-2021-LTAW-Practicas/wiki)) 2021-Marzo-15: wiki con plantilla inicial
 * [ALFONSO MEJUTO GRACIA](https://github.com/Fonchi98) ([Repo](https://github.com/Fonchi98/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Fonchi98/2020-2021-LTAW-Practicas/wiki)) 2021-Marzo-15: Wiki en blanco
 * [RAQUEL GALÁN MONTES](https://github.com/raquelgalan) ([Repositorio](https://github.com/raquelgalan/2020-2021-LTAW-Practicas)) 2021-Marzo-15: Wiki no creada  
-* [ENRIQUE ESTEBARANZ REDONDO](https://github.com/EnriqueEstebaranz) ([Repo](https://github.com/EnriqueEstebaranz/2020-2021-LTAW-Practicas)) 2021-Marzo-15: Wiki no creada
 * [ALBERTO GARCIA ZAFRA](https://github.com/perto97) ([Repo](https://github.com/perto97/2020-2021-LTAW-Practicas)) 2021-Marzo-15: Wiki no creada
 
 ### Erasmus

@@ -46,7 +46,7 @@
 * [VICTOR CORREA RUIZ](https://github.com/victor4correa)  ([Repo](https://github.com/victor4correa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/victor4correa/2020-2021-LTAW-Practicas/wiki)) 
 * [IGNACIO CRUZ DE LA HAZA](https://github.com/nachocru) ([Repo](https://github.com/nachocru/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/nachocru/2020-2021-LTAW-Practicas/wiki))  
 * [MARÍA DE LA OSA MARTÍNEZ](https://github.com/mdelaosa) ([Repo](https://github.com/mdelaosa/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mdelaosa/2020-2021-LTAW-Practicas/wiki))  
-* [ELENA MARIA DEL RIO GALERA](https://github.com/Elenadr) ([Repo](https://github.com/Elenadr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/wiki))  
+* [ELENA MARIA DEL RIO GALERA](https://github.com/Elenadr) ([Repo](https://github.com/Elenadr/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/Elenadr/2020-2021-LTAW-Practicas/wiki/Presentaci%C3%B3n))  
 * [EDUARDO ROGELIO DÍEZ BLANCO](https://github.com/ediezbl) ([Repo](https://github.com/ediezbl/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/ediezbl/2020-2021-LTAW-Practicas/wiki))  
 * [ENRIQUE ESTEBARANZ REDONDO](https://github.com/EnriqueEstebaranz) ([Repo](https://github.com/EnriqueEstebaranz/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/EnriqueEstebaranz/2020-2021-LTAW-Practicas/wiki))  
 * [ALEJANDRO FERNANDEZ PEREZ](https://github.com/a-fernandezp-2016) ([Repo](https://github.com/a-fernandezp-2016/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/a-fernandezp-2016/2020-2021-LTAW-Practicas/wiki))  

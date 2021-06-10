@@ -68,7 +68,7 @@
 * [ALEJANDRO NUÑEZ DONIGA](https://github.com/anunezd) ([Repo](https://github.com/anunezd/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki))  
 * [WILLIANS PAUL PICO QUIROZ](https://github.com/paulpq15) ([Repo](https://github.com/paulpq15/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/paulpq15/2020-2021-LTAW-Practicas/wiki))  
 * [JORGE PRADO FERNANDEZ](https://github.com/jprado1999)  ([Repo](https://github.com/jprado1999/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/jprado1999/2020-2021-LTAW-Practicas/wiki))  
-* [MIGUEL ROJAS BARBERO](https://github.com/mrojbar)  ([Repo](https://github.com/mrojbar/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mrojbar/2020-2021-LTAW-Practicas/wiki)) ([Repo]()) ([Wiki]())
+* [MIGUEL ROJAS BARBERO](https://github.com/mrojbar)  ([Repo](https://github.com/mrojbar/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/mrojbar/2020-2021-LTAW-Practicas/wiki))
 * [MANUEL SALCEDO ALONSO](https://github.com/SalcedoManuel) ([Repo](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/SalcedoManuel/2020-2021-LTAW-Practicas/wiki))  
 * [CRISTINA TABOADA MAYO](https://github.com/TinaTabo) ([Repo](https://github.com/TinaTabo/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/TinaTabo/2020-2021-LTAW-Practicas/wiki))  
 * [JONATHAN ALEXANDER TOCTAGUANO QUEZADA](https://github.com/tqjonathan) ([Repo](https://github.com/tqjonathan/2020-2021-LTAW-Practicas)) ([Wiki](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki)) 
